@@ -46,14 +46,18 @@ const linkButtons = items => `<div class="d-flex flex-wrap gap-2">
 // ---------- header ----------
 function renderHeader(site) {
   const user = Store.currentUser();
+  // One header button: the icon sits in a soft circle, a small label sits under it (computers only).
+  // `extra` = attributes for the link, `badge` = the little number on cart / wishlist.
+  const button = (l, label, extra = '', badge = '') => `
+    <a href="${href(l.href)}" ${extra} class="head-link ${l.desktopOnly ? 'd-none d-lg-flex' : 'd-flex'}" title="${esc(label)}">
+      <span class="head-icon"><i class="fa-solid ${l.icon}"></i>${badge}</span><span class="head-label">${esc(label)}</span>
+    </a>`;
   const icon = l => {
-    const hide = l.desktopOnly ? 'd-none d-lg-inline-flex' : 'd-inline-flex';
+    // Signed in: the account button opens a small menu instead.
     if (l.id === 'account' && user) {
       return `
-        <div class="dropdown ${hide}">
-          <a href="#" class="dropdown-toggle align-items-center gap-1 d-inline-flex" data-bs-toggle="dropdown" aria-expanded="false" title="Account">
-            <i class="fa-solid ${l.icon}"></i> <span class="d-none d-md-inline">${t('hi')}, ${esc(user.firstName)}</span>
-          </a>
+        <div class="dropdown">
+          ${button({ ...l, href: '#' }, `${SITE.text.hi}, ${user.firstName}`, 'data-bs-toggle="dropdown" aria-expanded="false"')}
           <ul class="dropdown-menu dropdown-menu-end shadow-sm">
             <li><a class="dropdown-item" href="${href('Track Your Order.html')}">${t('myOrders')}</a></li>
             <li><a class="dropdown-item" href="${href('Cart.html#wishlist')}">${t('myWishlist')}</a></li>
@@ -62,13 +66,11 @@ function renderHeader(site) {
           </ul>
         </div>`;
     }
-    const count = l.id === 'cart' || l.id === 'wishlist'
-      ? `<span class="count badge rounded-pill text-bg-danger" data-count="${l.id}"></span>` : '';
-    // The cart icon opens the slide-in drawer instead of leaving the page.
+    const badge = l.id === 'cart' || l.id === 'wishlist'
+      ? `<span class="count badge rounded-pill" data-count="${l.id}"></span>` : '';
+    // The cart button opens the slide-in drawer instead of leaving the page.
     const drawer = l.id === 'cart' ? 'data-bs-toggle="offcanvas" data-bs-target="#cartDrawer"' : '';
-    return `<a href="${href(l.href)}" ${drawer} class="${hide} align-items-center gap-1" title="${esc(l.label)}">
-              <i class="fa-solid ${l.icon}"></i><span class="d-none d-xl-inline">${esc(l.label)}</span>${count}
-            </a>`;
+    return button(l, l.label, drawer, badge);
   };
 
   const menu = each(site.menu, (item, i) => `

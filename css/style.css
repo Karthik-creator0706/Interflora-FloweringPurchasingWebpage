@@ -64,10 +64,27 @@ a, .btn-link { transition: color .15s; }
 }
 .brand:hover { background-position: 100% center; }  /* the colour slides on hover */
 
-.header-icons { gap: clamp(.9rem, .5rem + 1.5vw, 1.6rem); }
-.header-icons a { color: var(--brand-dark); position: relative; font-size: 1.05rem; }
-.header-icons a:hover { color: var(--brand-brown); }
-.header-icons .count { position: absolute; top: -8px; right: -12px; font-size: .65rem; min-width: 1.2rem; }
+/* Header buttons: icon in a soft circle, small label underneath (renderHeader in render.js) */
+.header-icons { gap: clamp(.1rem, .4vw, .5rem); }
+.head-link { flex-direction: column; align-items: center; gap: .15rem; min-width: 3.6rem; color: var(--brand-dark); }
+.head-icon {
+  position: relative; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 1.05rem;
+  transition: background .2s, color .2s, transform .2s var(--ease);
+}
+.head-label { font-size: .72rem; font-weight: 600; letter-spacing: .03em; color: #555; white-space: nowrap; transition: color .2s; }
+.head-link:hover .head-icon, .head-link[aria-expanded="true"] .head-icon { background: var(--brand-cream); color: var(--brand-logo); transform: translateY(-2px); }
+.head-link:hover .head-label { color: var(--brand-logo); }
+.head-link.dropdown-toggle::after, .head-link[data-bs-toggle="dropdown"]::after { display: none; }
+.header-icons .count {
+  position: absolute; top: -1px; right: -3px; min-width: 1.15rem; padding: .2em .4em;
+  font-size: .6rem; background: var(--brand-logo-2); color: #fff; border: 2px solid #fff;
+}
+@media (max-width: 991.98px) {
+  .head-label { display: none; }
+  .head-link { min-width: 0; }
+  .head-icon { width: 2.3rem; height: 2.3rem; }
+}
 
 /* Mega menu: the dropdown stretches across the whole navbar */
 .navbar .dropdown-mega { position: static; }
