@@ -9,6 +9,53 @@
   "filters": [],
   "blocks": [
     {
+      "type": "slides",
+      "items": [
+        {
+          "image": "images/Aboutinterflora1.jpeg",
+          "kicker": "Same-day flower delivery",
+          "heading": "Flowers that say it for you",
+          "text": "Hand-arranged by local florists and delivered fresh - today.",
+          "button": {
+            "text": "Shop Best Sellers",
+            "href": "All Best Sellers.html"
+          },
+          "link": {
+            "text": "Same Day Delivery",
+            "href": "Same Day Delivery.html"
+          }
+        },
+        {
+          "image": "images/Aboutinterflora2.jpeg",
+          "kicker": "Modern bouquets",
+          "heading": "Make every table bloom",
+          "text": "Fresh, stylish arrangements for birthdays, dinners and just-because moments.",
+          "button": {
+            "text": "Shop Modern Bouquets",
+            "href": "Must Have Modern Bouquets.html"
+          },
+          "link": {
+            "text": "Birthday Flowers",
+            "href": "Birthday Flowers.html"
+          }
+        },
+        {
+          "image": "images/boximage9.jpeg",
+          "kicker": "Gifts & bundles",
+          "heading": "Gifts they will remember",
+          "text": "Flowers, plants and sweet treats - wrapped and delivered with love.",
+          "button": {
+            "text": "Shop All Gifts",
+            "href": "All Gifts.html"
+          },
+          "link": {
+            "text": "Plants",
+            "href": "All Plants.html"
+          }
+        }
+      ]
+    },
+    {
       "type": "hero",
       "heading": "Start Here",
       "text": "Tell us where and when - we will show you what can be delivered.",
@@ -19,6 +66,9 @@
         "text": "SHOP NOW",
         "href": "Shop All.html"
       }
+    },
+    {
+      "type": "trust"
     },
     {
       "type": "heading",
@@ -99,7 +149,7 @@
     },
     {
       "type": "banner",
-      "image": "images/boximage9.jpeg",
+      "image": "images/boximage17.jpeg.png",
       "heading": "Bursting With Pride",
       "text": "Pride gifts and flowers fullm of color that they'll love.",
       "button": {

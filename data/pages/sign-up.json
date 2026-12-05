@@ -48,5 +48,7 @@
     "href": "Sign In.html"
   },
   "emailTaken": "An account with this email already exists.",
-  "created": "Account created! Taking you to Sign In..."
+  "created": "Account created! Taking you to Sign In...",
+  "image": "images/Aboutinterflora6.jpeg",
+  "quote": "Join us for faster checkout, order tracking and members-only offers."
 }

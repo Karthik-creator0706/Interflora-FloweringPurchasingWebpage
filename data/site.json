@@ -807,7 +807,14 @@
       "ProPerks Terms & Conditions",
       "Privacy Policy"
     ],
-    "copyright": "© 2025 Interflora (learning project) - Tamilnadu, India"
+    "copyright": "© 2025 Interflora (learning project) - Tamilnadu, India",
+    "newsletter": {
+      "heading": "Get 10% off your first order",
+      "text": "Fresh ideas, seasonal blooms and members-only offers. No spam.",
+      "placeholder": "Your email address",
+      "button": "Subscribe",
+      "thanks": "Thank you! Check your inbox for your 10% code."
+    }
   },
   "productOptions": {
     "sizes": [
@@ -823,11 +830,6 @@
         "label": "Premium",
         "extra": 400
       }
-    ],
-    "highlights": [
-      "Hand-arranged by a local florist",
-      "Same-day delivery when ordered before 2 PM",
-      "Guaranteed fresh for 7 days"
     ]
   },
   "text": {
@@ -901,6 +903,28 @@
     {
       "rule": "[^A-Za-z0-9]",
       "text": "1 special character"
+    }
+  ],
+  "trust": [
+    {
+      "icon": "fa-truck-fast",
+      "title": "Same-Day Delivery",
+      "text": "Order before 2 PM"
+    },
+    {
+      "icon": "fa-seedling",
+      "title": "Fresh For 7 Days",
+      "text": "Or we replace it free"
+    },
+    {
+      "icon": "fa-hand-holding-heart",
+      "title": "Hand-Arranged",
+      "text": "By local florists"
+    },
+    {
+      "icon": "fa-headset",
+      "title": "24/7 Support",
+      "text": "We are always here"
     }
   ]
 }

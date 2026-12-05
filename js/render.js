@@ -131,8 +131,23 @@ function renderFooter(site) {
         ${each(g.links, l => `<li><a href="${href(l.href)}" ${newTab(l.href)}>${esc(l.label)}</a></li>`)}
       </ul>
     </div>`;
+  const n = f.newsletter;
   return `
     <footer class="site-footer mt-5">
+      ${n ? `<div class="newsletter"><div class="container py-4 py-lg-5">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-6">
+            <h2 class="newsletter-title"><i class="fa-regular fa-envelope-open me-2"></i>${esc(n.heading)}</h2>
+            <p class="mb-0 text-white-50">${esc(n.text)}</p>
+          </div>
+          <div class="col-lg-6">
+            <form class="newsletter-form" id="newsletterForm" novalidate data-thanks="${esc(n.thanks)}">
+              <input class="form-control form-control-lg" type="email" name="email" required placeholder="${esc(n.placeholder)}" aria-label="${esc(n.placeholder)}">
+              <button class="btn btn-light btn-lg px-4">${esc(n.button)}</button>
+            </form>
+          </div>
+        </div>
+      </div></div>` : ''}
       <div class="container py-4 py-lg-5">
         <div class="row g-4 g-lg-5">
           <div class="col-lg-4">
@@ -298,8 +313,45 @@ let faqCounter = 0;
 let bannerCounter = 0; // every second banner puts its photo on the right
 const renderBlocks = blocks => each(groupFaq(groupLinkCards(blocks || [])), renderBlock);
 
+// The 4 promises (same-day, fresh, hand-arranged, support) from site.json "trust".
+// Used on the home page (a strip of cards) and the product page (compact grid).
+const trustStrip = (compact = false) => `
+  <div class="trust ${compact ? 'trust-compact' : 'reveal'}">
+    ${each(SITE.trust, x => `<div class="trust-item">
+      <span class="trust-icon"><i class="fa-solid ${esc(x.icon)}"></i></span>
+      <span><strong>${esc(x.title)}</strong><small>${esc(x.text)}</small></span>
+    </div>`)}
+  </div>`;
+
+let slidesCounter = 0;
+
 // One function per block type. Add a new type = add one line here.
 const BLOCKS = {
+  // Full-width photo slider (Bootstrap carousel): { items: [{ image, kicker, heading, text, button, link }] }
+  slides: b => {
+    const id = 'slides' + (++slidesCounter);
+    const many = b.items.length > 1;
+    return `<section class="slides full-bleed carousel slide carousel-fade" id="${id}" ${many ? 'data-bs-ride="carousel" data-bs-interval="6000"' : ''}>
+      ${many ? `<div class="carousel-indicators">${each(b.items, (s, i) => `<button type="button" data-bs-target="#${id}" data-bs-slide-to="${i}" ${i ? '' : 'class="active" aria-current="true"'} aria-label="${esc(s.heading)}"></button>`)}</div>` : ''}
+      <div class="carousel-inner">
+        ${each(b.items, (s, i) => `<div class="carousel-item ${i ? '' : 'active'}">
+          <img src="${href(s.image)}" alt="" class="slide-img" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>
+          <div class="slide-caption"><div class="container"><div class="slide-text">
+            ${s.kicker ? `<span class="slide-kicker">${esc(s.kicker)}</span>` : ''}
+            ${i ? `<h2 class="slide-title">${esc(s.heading)}</h2>` : `<h1 class="slide-title">${esc(s.heading)}</h1>`}
+            ${s.text ? `<p class="slide-lead">${esc(s.text)}</p>` : ''}
+            <div class="d-flex flex-wrap gap-2">
+              ${s.button ? `<a class="btn btn-light btn-lg px-4" href="${href(s.button.href)}">${esc(s.button.text)}</a>` : ''}
+              ${s.link ? `<a class="btn btn-outline-light btn-lg px-4" href="${href(s.link.href)}">${esc(s.link.text)}</a>` : ''}
+            </div>
+          </div></div></div>
+        </div>`)}
+      </div>
+      ${many ? `<button class="carousel-control-prev" type="button" data-bs-target="#${id}" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#${id}" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>` : ''}
+    </section>`;
+  },
+  trust: () => trustStrip(),
   heading: b => (b.level <= 2 ? `<h2 class="section-title reveal">${esc(b.text)}</h2>` : `<h3 class="content-heading">${esc(b.text)}</h3>`),
   subheading: b => `<h4 class="h6 fw-bold mt-4 mb-2">${esc(b.text)}</h4>`,
   paragraph: b => `<p class="${b.lead ? 'lead text-center text-secondary mx-auto readable-narrow' : ''}">${esc(b.text)}</p>`,
@@ -355,7 +407,7 @@ const BLOCKS = {
     </div>`;
   },
   hero: b => `<section class="hero p-4 p-md-5 mb-4">
-    <h1 class="h3 mb-1">${esc(b.heading)}</h1>
+    <h2 class="h3 mb-1 page-title">${esc(b.heading)}</h2>
     <p class="text-secondary">${esc(b.text)}</p>
     <form id="heroForm" class="row g-3 align-items-end" novalidate>
       <div class="col-sm-6 col-md-5">

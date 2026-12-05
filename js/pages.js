@@ -14,13 +14,14 @@ const Templates = {
     // Remember the zip + date typed into the "Start Here" box, then go shopping.
     const form = document.getElementById('heroForm');
     if (!form) return;
+    const hero = page.blocks.find(b => b.type === 'hero');
     const saved = Store.delivery();
     form.zip.value = saved.zip || '';
     form.date.value = saved.date || '';
     form.date.min = todayISO();
     onValidSubmit(form, () => {
       Store.setDelivery({ zip: form.zip.value, date: form.date.value });
-      location.href = encodeURI(page.blocks[0].button.href);
+      location.href = encodeURI(hero.button.href);
     });
   },
 
@@ -367,7 +368,7 @@ const emptyCart = page => emptyState({ icon: 'fa-bag-shopping', title: esc(page.
 
 // Name, price, size, quantity and buttons - used by the product page AND quick view.
 function productBuyBox(p, prefix, full) {
-  const { sizes, highlights } = SITE.productOptions;
+  const { sizes } = SITE.productOptions;
   return `
     <h1 class="page-title ${full ? '' : 'h3'}">${esc(p.name)}</h1>
     <p class="text-secondary">${esc(p.description)}</p>
@@ -382,7 +383,7 @@ function productBuyBox(p, prefix, full) {
       <button class="btn btn-outline-dark btn-lg flex-fill" data-buy="now">${t('buyNow')}</button>
     </div>
     ${full
-      ? `<ul class="list-unstyled mt-4 small">${each(highlights, h => `<li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>${esc(h)}</li>`)}</ul>`
+      ? trustStrip(true)
       : `<a class="d-inline-block mt-3" href="${esc(productUrl(p.id))}">${t('fullDetails')}</a>`}`;
 }
 
@@ -448,13 +449,19 @@ function orderStep(order) {
   return Date.now() - order.created > 60 * 60 * 1000 ? 1 : 0;
 }
 
+// Sign In + Sign Up share this layout: a photo on the left (computers only), the form on the right.
 const authCard = (page, inner) => `
-  <div class="row justify-content-center"><div class="col-sm-10 col-md-7 col-lg-5">
-    <div class="card shadow-sm border-0 my-2 my-md-4 fade-in"><div class="card-body p-4 p-md-5">
+  <div class="auth-card card border-0 shadow-sm my-2 my-md-4 fade-in"><div class="row g-0">
+    ${page.image ? `<div class="col-lg-6 d-none d-lg-block auth-photo">
+      <img src="${href(page.image)}" alt="">
+      ${page.quote ? `<p class="auth-quote">${esc(page.quote)}</p>` : ''}
+    </div>` : ''}
+    <div class="col-lg-6"><div class="p-4 p-md-5">
       <h1 class="h3 text-center mb-1 auth-title">${esc(page.heading)}</h1>
       <p class="text-center text-secondary mb-4">${esc(page.subheading)}</p>
       <form novalidate>${inner}</form>
-    </div></div></div></div>`;
+    </div></div>
+  </div></div>`;
 
 function showError(message) {
   const box = document.getElementById('authError');

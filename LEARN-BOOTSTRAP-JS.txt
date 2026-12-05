@@ -330,3 +330,29 @@ EXERCISE
 EXERCISE
  15) In data/site.json change "addToCart" to "Add To Bag". Refresh any
      page with products. Then change it back.
+
+
+14. UPDATE: NEW LOOK (home slider, trust strip, newsletter, sign-in)
+-------------------------------------------------------------------
+  New block types you can use in any page JSON:
+  { "type": "slides", "items": [ { "image": "...", "kicker": "...",
+      "heading": "...", "text": "...", "button": {...}, "link": {...} } ] }
+        Full-width photo slider (Bootstrap "carousel"). See the top of
+        data/pages/index.json. Add a 4th slide by copying one item.
+  { "type": "trust" }
+        The 4 promises (Same-Day, Fresh 7 Days ...). Their words are in
+        data/site.json -> "trust", so you edit them in ONE place and
+        they change on the home page AND every product page.
+
+  data/site.json -> footer -> "newsletter"   the pink band in the footer.
+  data/pages/sign-in.json "image" + "quote"   the photo beside the form.
+
+  CSS ideas to look up in style.css (section 7b):
+    .full-bleed      100vw wide - breaks out of the centred container
+    @keyframes kenburns   the slow zoom on the slider photos
+    .slides + .hero  "+" means "the .hero right after .slides" - that is
+                     how the Start Here box floats over the slider
+
+EXERCISE
+ 16) Change the heading of the first slide in data/pages/index.json.
+ 17) Change "24/7 Support" in site.json "trust" and check a product page.

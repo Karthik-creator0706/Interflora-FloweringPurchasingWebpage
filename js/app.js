@@ -51,6 +51,7 @@ async function start() {
   updateCounts();
   drawCartDrawer();
   setupLiveSearch();
+  setupNewsletter();
   setupScrollEffects();
   revealOnScroll();
 }
@@ -193,6 +194,16 @@ function setupLiveSearch() {
   });
   input.addEventListener('blur', () => setTimeout(() => box.classList.add('d-none'), 150));
   input.addEventListener('keydown', e => { if (e.key === 'Escape') box.classList.add('d-none'); });
+}
+
+// ---------- footer newsletter (practice: the email is only kept in this browser) ----------
+function setupNewsletter() {
+  const form = document.getElementById('newsletterForm');
+  if (!form) return;
+  onValidSubmit(form, () => {
+    Store.write('if_newsletter', form.email.value.trim());
+    form.innerHTML = `<p class="newsletter-thanks fade-in mb-0"><i class="fa-solid fa-circle-check me-2"></i>${esc(form.dataset.thanks)}</p>`;
+  });
 }
 
 // ---------- scroll effects: header shadow + back-to-top button ----------
