@@ -829,5 +829,78 @@
       "Same-day delivery when ordered before 2 PM",
       "Guaranteed fresh for 7 days"
     ]
-  }
+  },
+  "text": {
+    "cartTitle": "Your Cart",
+    "goToCart": "Go to Cart & Checkout",
+    "cartEmpty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "view": "View",
+    "added": "Added",
+    "addToCart": "Add To Cart",
+    "buyNow": "Buy Now",
+    "addedToCart": "added to cart",
+    "wishAdded": "Saved to your wishlist",
+    "wishRemoved": "Removed from your wishlist",
+    "linkCopied": "Link copied to clipboard",
+    "quickView": "Quick view",
+    "share": "Share",
+    "wishlist": "Wishlist",
+    "readMore": "Read more",
+    "readLess": "Read less",
+    "noFilterMatch": "No products match these filters.",
+    "clearAll": "Clear all",
+    "emptyCategoryTitle": "Fresh blooms are on their way",
+    "emptyCategoryText": "This collection is being restocked. Meanwhile, try one of these:",
+    "bestSellers": "Our Best Sellers",
+    "shopAll": "Shop All",
+    "orderSummary": "Order Summary",
+    "checkout": "Checkout",
+    "yourOrders": "Your orders",
+    "track": "Track",
+    "trackOrder": "Track Your Order",
+    "items": "item(s)",
+    "taxes": "Inclusive of all taxes",
+    "chooseSize": "Choose a size",
+    "fullDetails": "See full details →",
+    "recentlyViewed": "Recently Viewed",
+    "myOrders": "My Orders",
+    "myWishlist": "My Wishlist",
+    "signOut": "Sign Out",
+    "hi": "Hi",
+    "remove": "Remove",
+    "each": "each",
+    "subtotal": "Subtotal",
+    "youSave": "You save",
+    "delivery": "Delivery",
+    "free": "FREE",
+    "freeDeliveryLeft": "Add {amount} more for FREE delivery",
+    "freeDeliveryDone": "You get FREE delivery!",
+    "total": "Total",
+    "zipError": "Enter a 5 or 6 digit code.",
+    "fillIn": "Please fill in",
+    "searchPlaceholder": "Search flowers...",
+    "seeAllResults": "See all {count} results",
+    "noMatches": "No matches for",
+    "productsCount": "{shown} of {total} products",
+    "loadMore": "Load more ({left} left)"
+  },
+  "passwordRules": [
+    {
+      "rule": ".{8,18}",
+      "text": "8-18 characters"
+    },
+    {
+      "rule": "[a-z]",
+      "text": "1 lowercase letter"
+    },
+    {
+      "rule": "[A-Z]",
+      "text": "1 uppercase letter"
+    },
+    {
+      "rule": "[^A-Za-z0-9]",
+      "text": "1 special character"
+    }
+  ]
 }

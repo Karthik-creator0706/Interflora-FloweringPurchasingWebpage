@@ -21,7 +21,8 @@ async function start() {
       loadJSON('data/site.json'),
       loadJSON('data/pages.json'),
       loadJSON('data/products.json'),
-      loadJSON(`data/pages/${document.body.dataset.page}.json`)
+      loadJSON(`data/pages/${document.body.dataset.page}.json`),
+      window.STYLES_READY // from boot.js: wait for the CSS too
     ]);
   } catch (err) {
     main.innerHTML = `
@@ -73,13 +74,9 @@ function drawCartDrawer() {
     <div class="flex-grow-1 overflow-auto">${cartLines(summary, true)}</div>
     <div class="border-top p-3 bg-body-tertiary">
       ${cartTotals(summary)}
-      <a class="btn btn-dark btn-lg w-100 mt-3" href="Cart.html">Go to Cart &amp; Checkout</a>
-    </div>` : `
-    <div class="text-center my-auto p-4">
-      <i class="fa-solid fa-bag-shopping display-4 text-secondary"></i>
-      <p class="lead mt-3">Your cart is empty</p>
-      <button class="btn btn-dark" data-bs-dismiss="offcanvas">Continue Shopping</button>
-    </div>`;
+      <a class="btn btn-dark btn-lg w-100 mt-3" href="Cart.html">${t('goToCart')}</a>
+    </div>` : emptyState({ icon: 'fa-bag-shopping', title: t('cartEmpty'), cls: 'my-auto mx-3',
+      buttons: `<button class="btn btn-dark" data-bs-dismiss="offcanvas">${t('continueShopping')}</button>` });
 }
 
 document.addEventListener('store-changed', () => { updateCounts(); drawCartDrawer(); });
@@ -97,7 +94,7 @@ function showToast(message, link) {
   el.className = 'toast align-items-center text-bg-dark border-0';
   el.setAttribute('role', 'status');
   el.innerHTML = `<div class="d-flex"><div class="toast-body">${esc(message)}
-      ${link ? ` <a class="text-white fw-semibold ms-2" href="${href(link)}">View</a>` : ''}</div>
+      ${link ? ` <a class="text-white fw-semibold ms-2" href="${href(link)}">${t('view')}</a>` : ''}</div>
       <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button></div>`;
   box.appendChild(el);
   new bootstrap.Toast(el, { delay: 2500 }).show();
@@ -107,7 +104,7 @@ function showToast(message, link) {
 // Turn an "Add To Cart" button into "Added ✓" for a moment.
 function flashAdded(btn) {
   if (btn.dataset.label === undefined) btn.dataset.label = btn.innerHTML;
-  btn.innerHTML = '<i class="fa-solid fa-check me-1"></i> Added';
+  btn.innerHTML = `<i class="fa-solid fa-check me-1"></i> ${t('added')}`;
   btn.classList.add('btn-success', 'added');
   clearTimeout(btn._timer);
   btn._timer = setTimeout(() => { btn.innerHTML = btn.dataset.label; btn.classList.remove('btn-success', 'added'); }, 1500);
@@ -133,19 +130,19 @@ const CLICKS = {
   '[data-add]': btn => {
     Store.addToCart(btn.dataset.add);
     flashAdded(btn);
-    showToast(`${PRODUCTS_BY_ID[btn.dataset.add].name} added to cart`, 'Cart.html');
+    showToast(`${PRODUCTS_BY_ID[btn.dataset.add].name} ${SITE.text.addedToCart}`, 'Cart.html');
   },
   '[data-wish]': btn => {
     const id = btn.dataset.wish;
     const added = Store.toggleWish(id);
     document.querySelectorAll(`[data-wish="${CSS.escape(id)}"]`).forEach(b => b.classList.toggle('active', added));
-    showToast(added ? 'Saved to your wishlist' : 'Removed from your wishlist', added ? 'Cart.html#wishlist' : null);
+    showToast(SITE.text[added ? 'wishAdded' : 'wishRemoved'], added ? 'Cart.html#wishlist' : null);
   },
   '[data-quick]': btn => openQuickView(btn.dataset.quick),
   '[data-share]': async btn => {
     const url = new URL(btn.dataset.share, location.href).href;
     if (navigator.share) navigator.share({ title: btn.dataset.name, url }).catch(() => {});
-    else { await navigator.clipboard?.writeText(url); showToast('Link copied to clipboard'); }
+    else { await navigator.clipboard?.writeText(url); showToast(SITE.text.linkCopied); }
   },
   // + / - on a cart line (cart page and drawer)
   '[data-line]': btn => {
@@ -189,8 +186,8 @@ function setupLiveSearch() {
         <a class="list-group-item list-group-item-action d-flex align-items-center gap-2" href="${esc(productUrl(p.id))}">
           <img src="${href(p.image)}" alt="" width="40" height="40" class="rounded object-fit-cover">
           <span class="flex-grow-1 text-truncate">${esc(p.name)}</span><small class="price">${money(p.price)}</small>
-        </a>`) + `<a class="list-group-item list-group-item-action small text-center" href="search.html?q=${encodeURIComponent(q)}">See all ${products.length} results</a>`
-        : `<div class="list-group-item small text-secondary">No matches for "${esc(q)}"</div>`;
+        </a>`) + `<a class="list-group-item list-group-item-action small text-center" href="search.html?q=${encodeURIComponent(q)}">${t('seeAllResults', { count: products.length })}</a>`
+        : `<div class="list-group-item small text-secondary">${t('noMatches')} "${esc(q)}"</div>`;
       box.classList.remove('d-none');
     }, 200);
   });

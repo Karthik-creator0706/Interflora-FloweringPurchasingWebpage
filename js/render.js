@@ -28,6 +28,10 @@ const percentOff = p => (p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 10
 // Link to a product's own page.
 const productUrl = id => `ProductDetails.html?id=${encodeURIComponent(id)}`;
 
+// t('cartTitle') -> "Your Cart". All words shown on screen live in data/site.json "text".
+// Words in {curly} are filled in: t('seeAllResults', { count: 5 }) -> "See all 5 results".
+const t = (key, fill = {}) => esc((SITE.text[key] ?? key).replace(/\{(\w+)\}/g, (_, k) => fill[k]));
+
 // Map over a list and glue the HTML pieces together (used everywhere).
 const each = (list, fn) => (list || []).map(fn).join('');
 
@@ -48,13 +52,13 @@ function renderHeader(site) {
       return `
         <div class="dropdown ${hide}">
           <a href="#" class="dropdown-toggle align-items-center gap-1 d-inline-flex" data-bs-toggle="dropdown" aria-expanded="false" title="Account">
-            <i class="fa-solid ${l.icon}"></i> <span class="d-none d-md-inline">Hi, ${esc(user.firstName)}</span>
+            <i class="fa-solid ${l.icon}"></i> <span class="d-none d-md-inline">${t('hi')}, ${esc(user.firstName)}</span>
           </a>
           <ul class="dropdown-menu dropdown-menu-end shadow-sm">
-            <li><a class="dropdown-item" href="${href('Track Your Order.html')}">My Orders</a></li>
-            <li><a class="dropdown-item" href="${href('Cart.html#wishlist')}">My Wishlist</a></li>
+            <li><a class="dropdown-item" href="${href('Track Your Order.html')}">${t('myOrders')}</a></li>
+            <li><a class="dropdown-item" href="${href('Cart.html#wishlist')}">${t('myWishlist')}</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><button class="dropdown-item" id="signOutBtn">Sign Out</button></li>
+            <li><button class="dropdown-item" id="signOutBtn">${t('signOut')}</button></li>
           </ul>
         </div>`;
     }
@@ -104,7 +108,7 @@ function renderHeader(site) {
             <ul class="navbar-nav mx-auto">${menu}${mobileExtras}</ul>
             <form class="header-search position-relative my-2 my-lg-0" role="search" action="search.html" autocomplete="off">
               <i class="fa-solid fa-magnifying-glass"></i>
-              <input class="form-control form-control-sm" type="search" name="q" id="headerSearch" placeholder="Search flowers..." aria-label="Search">
+              <input class="form-control form-control-sm" type="search" name="q" id="headerSearch" placeholder="${t('searchPlaceholder')}" aria-label="Search">
               <div class="list-group shadow search-suggest d-none" id="searchSuggest"></div>
             </form>
           </div>
@@ -156,7 +160,7 @@ function renderFooter(site) {
 // ---------- products ----------
 const priceTag = p => `${p.oldPrice ? `<del>${money(p.oldPrice)}</del>` : ''}${money(p.price)}`;
 const offBadge = (p, cls = '') => (percentOff(p) ? `<span class="badge text-bg-danger ${cls}">${percentOff(p)}% OFF</span>` : '');
-const wishButton = (p, cls = '') => `<button class="btn btn-wish ${cls} ${Store.isWished(p.id) ? 'active' : ''}" data-wish="${esc(p.id)}" aria-label="Add to wishlist" title="Wishlist"><i class="fa-solid fa-heart"></i></button>`;
+const wishButton = (p, cls = '') => `<button class="btn btn-wish ${cls} ${Store.isWished(p.id) ? 'active' : ''}" data-wish="${esc(p.id)}" aria-label="${t('wishlist')}" title="${t('wishlist')}"><i class="fa-solid fa-heart"></i></button>`;
 
 function productCard(p) {
   const url = productUrl(p.id);
@@ -168,8 +172,8 @@ function productCard(p) {
           ${offBadge(p, 'badge-off')}
           <div class="card-actions">
             ${wishButton(p)}
-            <button class="btn" data-quick="${esc(p.id)}" aria-label="Quick view" title="Quick view"><i class="fa-solid fa-eye"></i></button>
-            <button class="btn" data-share="${esc(url)}" data-name="${esc(p.name)}" aria-label="Share" title="Share"><i class="fa-solid fa-share-nodes"></i></button>
+            <button class="btn" data-quick="${esc(p.id)}" aria-label="${t('quickView')}" title="${t('quickView')}"><i class="fa-solid fa-eye"></i></button>
+            <button class="btn" data-share="${esc(url)}" data-name="${esc(p.name)}" aria-label="${t('share')}" title="${t('share')}"><i class="fa-solid fa-share-nodes"></i></button>
           </div>
         </div>
         <div class="card-body px-1 pb-2">
@@ -178,7 +182,7 @@ function productCard(p) {
           <div class="price">${priceTag(p)}</div>
         </div>
         <div class="px-1 pb-2 mt-auto">
-          <button class="btn btn-dark btn-sm w-100 btn-add" data-add="${esc(p.id)}"><i class="fa-solid fa-bag-shopping me-1"></i> Add To Cart</button>
+          <button class="btn btn-dark btn-sm w-100 btn-add" data-add="${esc(p.id)}"><i class="fa-solid fa-bag-shopping me-1"></i> ${t('addToCart')}</button>
         </div>
       </div>
     </div>`;
@@ -212,7 +216,7 @@ function cartLines(summary, compact = false) {
         <a href="${esc(productUrl(l.id))}"><img class="cart-thumb" src="${href(l.product.image)}" alt=""></a>
         <div class="min-w-0">
           <a class="fw-semibold d-block text-truncate" href="${esc(productUrl(l.id))}">${esc(l.product.name)}</a>
-          <div class="small text-secondary">${esc(l.size)} &middot; ${money(l.unit)} each</div>
+          <div class="small text-secondary">${esc(l.size)} &middot; ${money(l.unit)} ${t('each')}</div>
           <div class="input-group input-group-sm mt-2 qty-mini">
             <button class="btn btn-outline-dark" data-line="${l.index}" data-change="-1" aria-label="Less">-</button>
             <span class="form-control text-center">${l.qty}</span>
@@ -221,7 +225,7 @@ function cartLines(summary, compact = false) {
         </div>
         <div class="text-end">
           <div class="price">${money(l.unit * l.qty)}</div>
-          <button class="btn btn-sm btn-link text-danger px-0" data-remove="${l.index}" aria-label="Remove"><i class="fa-solid fa-trash"></i><span class="d-none d-sm-inline"> Remove</span></button>
+          <button class="btn btn-sm btn-link text-danger px-0" data-remove="${l.index}" aria-label="${t('remove')}"><i class="fa-solid fa-trash"></i><span class="d-none d-sm-inline"> ${t('remove')}</span></button>
         </div>
       </li>`)}
   </ul>`;
@@ -231,13 +235,13 @@ function cartTotals(summary) {
   const toFree = SITE.freeDeliveryOver - summary.subtotal;
   const pct = Math.min(100, Math.round(summary.subtotal / SITE.freeDeliveryOver * 100));
   return `
-    ${row('Subtotal', money(summary.subtotal))}
-    ${summary.savings ? row('You save', money(summary.savings), 'text-success') : ''}
-    ${row('Delivery', summary.delivery ? money(summary.delivery) : 'FREE')}
-    <div class="small text-secondary mt-2">${toFree > 0 ? `Add ${money(toFree)} more for FREE delivery` : 'You get FREE delivery!'}</div>
+    ${row(t('subtotal'), money(summary.subtotal))}
+    ${summary.savings ? row(t('youSave'), money(summary.savings), 'text-success') : ''}
+    ${row(t('delivery'), summary.delivery ? money(summary.delivery) : t('free'))}
+    <div class="small text-secondary mt-2">${toFree > 0 ? t('freeDeliveryLeft', { amount: money(toFree) }) : t('freeDeliveryDone')}</div>
     <div class="progress my-2" style="height: 6px" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar bg-success" style="width: ${pct}%"></div></div>
     <hr>
-    ${row('Total', money(summary.total), 'fw-bold fs-5 cart-total')}`;
+    ${row(t('total'), money(summary.total), 'fw-bold fs-5 cart-total')}`;
 }
 
 // Empty containers for the drawer and the quick-view popup; app.js fills them.
@@ -245,7 +249,7 @@ function renderOverlays() {
   return `
     <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerTitle">
       <div class="offcanvas-header border-bottom">
-        <h2 class="offcanvas-title h5" id="cartDrawerTitle"><i class="fa-solid fa-bag-shopping me-2"></i>Your Cart</h2>
+        <h2 class="offcanvas-title h5" id="cartDrawerTitle"><i class="fa-solid fa-bag-shopping me-2"></i>${t('cartTitle')}</h2>
         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
       </div>
       <div class="offcanvas-body p-0 d-flex flex-column" id="cartDrawerBody"></div>
@@ -357,7 +361,7 @@ const BLOCKS = {
       <div class="col-sm-6 col-md-5">
         <label class="form-label" for="heroZip">${esc(b.zipLabel)}</label>
         <input class="form-control form-control-lg" id="heroZip" name="zip" placeholder="${esc(b.zipPlaceholder)}" inputmode="numeric" pattern="[0-9]{5,6}" title="5 or 6 digits">
-        <div class="invalid-feedback">Enter a 5 or 6 digit code.</div>
+        <div class="invalid-feedback">${t('zipError')}</div>
       </div>
       <div class="col-sm-6 col-md-4">
         <label class="form-label" for="heroDate">${esc(b.dateLabel)}</label>
@@ -368,6 +372,16 @@ const BLOCKS = {
   </section>`
 };
 const renderBlock = b => (BLOCKS[b.type] ? BLOCKS[b.type](b) : '');
+
+// The soft box shown when there is nothing to list (empty cart, product not found, empty page).
+// title / text / buttons are HTML (already escaped by the caller).
+const emptyState = ({ icon, title, text = '', buttons = '', cls = 'my-4' }) => `
+  <div class="empty-state text-center p-4 p-md-5 ${cls} fade-in">
+    <span class="action-icon mx-auto"><i class="fa-solid ${icon}"></i></span>
+    <h2 class="h4 mt-3 page-title">${title}</h2>
+    ${text ? `<p class="text-secondary">${text}</p>` : ''}
+    ${buttons ? `<div class="d-flex flex-wrap justify-content-center gap-2 mt-3">${buttons}</div>` : ''}
+  </div>`;
 
 // Breadcrumb from [{label, href}]
 function renderBreadcrumb(items) {
@@ -390,7 +404,7 @@ function formField(f, value = '') {
   const input = f.type === 'textarea'
     ? `<textarea ${attrs} rows="2">${esc(value)}</textarea>`
     : `<input type="${esc(f.type)}" ${attrs} value="${esc(value)}">`;
-  const feedback = `<div class="invalid-feedback">${f.help ? esc(f.help) : `Please fill in ${esc(f.label.toLowerCase())}.`}</div>`;
+  const feedback = `<div class="invalid-feedback">${f.help ? esc(f.help) : `${t('fillIn')} ${esc(f.label.toLowerCase())}.`}</div>`;
   // Password fields get an "eye" button to show / hide what you typed.
   const field = f.type === 'password'
     ? `<div class="input-group has-validation">${input}<button class="btn btn-outline-secondary" type="button" data-toggle-password="f_${esc(f.name)}" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>${feedback}</div>`

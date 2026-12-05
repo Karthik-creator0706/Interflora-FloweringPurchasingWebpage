@@ -307,3 +307,26 @@ EXERCISE
      rename one of the results, save, and refresh the search.
  14) On Roses.html tick Color -> Yellow. Which word in the product
      description makes it match? (Hint: matchesFilter() in js/pages.js)
+
+
+13. UPDATE: LESS REPEATED CODE
+------------------------------
+  * Every .html page is now 12 lines. They all link ONE file: js/boot.js.
+    boot.js adds Bootstrap, the icons, css/style.css and our scripts.
+    Before, those lines were copied into 115 pages. Now, to upgrade
+    Bootstrap, you change one number in boot.js.
+  * All words shown on screen are in data/site.json -> "text".
+    In the code you will see  t('addToCart')  which reads that list.
+    Change "Add To Cart" to "Add To Bag" in site.json and every button
+    on the site changes. {amount} / {count} are filled in by the code.
+  * The password rules on Sign Up are in site.json -> "passwordRules".
+  * emptyState() in render.js draws every "nothing here" box
+    (empty cart, product not found, empty collection).
+  * In style.css the "card lifts on hover" effect is written once and
+    shared by product cards, photo cards and icon cards (--shadow-lift).
+  * tools/migrate-html-to-json.js was deleted: it was a one-time
+    converter and is no longer needed (old copy: _backup-original-site).
+
+EXERCISE
+ 15) In data/site.json change "addToCart" to "Add To Bag". Refresh any
+     page with products. Then change it back.

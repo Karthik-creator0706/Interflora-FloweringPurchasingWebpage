@@ -43,7 +43,7 @@ const Templates = {
       ${renderBreadcrumb(page.breadcrumb)}
       ${pageTitle(page.heading)}
       ${page.intro ? `<p class="text-secondary intro clamp" id="intro">${esc(page.intro)}</p>
-        <button class="btn btn-link btn-sm p-0 mb-2" id="introToggle">Read more</button>` : ''}
+        <button class="btn btn-link btn-sm p-0 mb-2" id="introToggle">${t('readMore')}</button>` : ''}
 
       ${all.length ? `
       <div class="filter-bar d-flex flex-wrap gap-2 align-items-center border-top border-bottom py-3 my-3">
@@ -71,13 +71,9 @@ const Templates = {
       <div class="d-flex flex-wrap gap-2 mb-3" id="chips"></div>
       <div id="grid"></div>
       <div class="text-center mt-4" id="more"></div>` : `
-      <div class="empty-state text-center my-4 p-4 p-md-5 reveal">
-        <span class="action-icon mx-auto"><i class="fa-solid fa-seedling"></i></span>
-        <h2 class="h4 mt-3 page-title">Fresh blooms are on their way</h2>
-        <p class="text-secondary">This collection is being restocked. Meanwhile, try one of these:</p>
-        ${page.suggestions?.length ? `<div class="d-flex flex-wrap justify-content-center gap-2">${each(page.suggestions, s => `<a class="btn btn-outline-dark rounded-pill px-4" href="${href(s.href)}">${esc(s.label)}</a>`)}</div>` : ''}
-      </div>
-      <h2 class="section-title">Our Best Sellers</h2>
+      ${emptyState({ icon: 'fa-seedling', title: t('emptyCategoryTitle'), text: t('emptyCategoryText'),
+        buttons: each(page.suggestions, s => `<a class="btn btn-outline-dark rounded-pill px-4" href="${href(s.href)}">${esc(s.label)}</a>`) })}
+      <h2 class="section-title">${t('bestSellers')}</h2>
       ${productGrid(PRODUCTS.filter(x => x.category === 'all-best-sellers').slice(0, 4))}`}
 
       <div class="mt-5 mx-auto readable">${renderBlocks(page.blocks)}</div>`;
@@ -85,7 +81,7 @@ const Templates = {
     // "Read more" for long intros
     document.getElementById('introToggle')?.addEventListener('click', e => {
       const open = document.getElementById('intro').classList.toggle('clamp');
-      e.target.textContent = open ? 'Read more' : 'Read less';
+      e.target.textContent = SITE.text[open ? 'readMore' : 'readLess'];
     });
     if (!all.length) return;
 
@@ -100,16 +96,16 @@ const Templates = {
 
       document.getElementById('grid').innerHTML = list.length
         ? productGrid(list.slice(0, state.shown))
-        : `<p class="text-center text-secondary py-5">No products match these filters.</p>`;
-      document.getElementById('resultCount').textContent = `${list.length} of ${all.length} products`;
+        : `<p class="text-center text-secondary py-5">${t('noFilterMatch')}</p>`;
+      document.getElementById('resultCount').innerHTML = t('productsCount', { shown: list.length, total: all.length });
       document.getElementById('more').innerHTML = list.length > state.shown
-        ? `<button class="btn btn-outline-dark px-5" id="loadMore">Load more (${list.length - state.shown} left)</button>` : '';
+        ? `<button class="btn btn-outline-dark px-5" id="loadMore">${t('loadMore', { left: list.length - state.shown })}</button>` : '';
 
       // Little removable "chips" for every active filter
       const active = Object.entries(state.chosen).flatMap(([label, opts]) => opts.map(o => ({ label, o })));
       document.getElementById('chips').innerHTML = active.length ? each(active, c => `
         <button class="btn btn-sm btn-light border rounded-pill chip" data-chip="${esc(c.label)}" data-value="${esc(c.o)}">
-          ${esc(c.o)} <i class="fa-solid fa-xmark ms-1"></i></button>`) + `<button class="btn btn-sm btn-link" data-chip="*">Clear all</button>` : '';
+          ${esc(c.o)} <i class="fa-solid fa-xmark ms-1"></i></button>`) + `<button class="btn btn-sm btn-link" data-chip="*">${t('clearAll')}</button>` : '';
       main.querySelectorAll('[data-fcount]').forEach(badge => {
         const n = (state.chosen[badge.dataset.fcount] || []).length;
         badge.textContent = n;
@@ -143,7 +139,8 @@ const Templates = {
   product(main, page) {
     const p = PRODUCTS_BY_ID[new URLSearchParams(location.search).get('id')];
     if (!p) {
-      main.innerHTML = `<div class="text-center py-5"><p class="lead">${esc(page.notFound)}</p><a class="btn btn-dark" href="Shop%20All.html">Shop All</a></div>`;
+      main.innerHTML = emptyState({ icon: 'fa-magnifying-glass', title: esc(page.notFound), cls: 'my-4',
+        buttons: `<a class="btn btn-dark" href="Shop%20All.html">${t('shopAll')}</a>` });
       return;
     }
     document.title = `${p.name} | ${SITE.brand}`;
@@ -185,9 +182,9 @@ const Templates = {
           <div class="col-lg-8">${cartLines(summary)}</div>
           <div class="col-lg-4">
             <div class="card border-0 bg-body-tertiary sticky-lg-top summary-card"><div class="card-body">
-              <h2 class="h5">Order Summary</h2>
+              <h2 class="h5">${t('orderSummary')}</h2>
               ${cartTotals(summary)}
-              <button class="btn btn-dark btn-lg w-100 mt-3" data-bs-toggle="modal" data-bs-target="#checkoutModal">Checkout</button>
+              <button class="btn btn-dark btn-lg w-100 mt-3" data-bs-toggle="modal" data-bs-target="#checkoutModal">${t('checkout')}</button>
               <a class="btn btn-link w-100" href="${href(page.emptyButton.href)}">${esc(page.emptyButton.text)}</a>
             </div></div>
           </div>
@@ -238,10 +235,7 @@ const Templates = {
       <div class="row"><div class="col-sm-6">${formField(first)}</div><div class="col-sm-6">${formField(last)}</div></div>
       ${each(rest, f => formField(f))}
       <ul class="list-unstyled small mb-3 pw-rules" id="pwRules">
-        <li data-rule=".{8,18}">8-18 characters</li>
-        <li data-rule="[a-z]">1 lowercase letter</li>
-        <li data-rule="[A-Z]">1 uppercase letter</li>
-        <li data-rule="[^A-Za-z0-9]">1 special character</li>
+        ${each(SITE.passwordRules, r => `<li data-rule="${esc(r.rule)}">${esc(r.text)}</li>`)}
       </ul>
       <div class="form-check mb-3">
         <input class="form-check-input" type="checkbox" id="terms" required>
@@ -312,9 +306,9 @@ const Templates = {
             <h2 class="h5">${esc(page.hoursHeading)}</h2>
             <dl class="mb-0">${each(page.hours, h => `<dt>${esc(h.label)}</dt><dd class="text-secondary">${esc(h.value)}</dd>`)}</dl>
           </div></div>
-          ${mine.length ? `<h2 class="h5 mt-4">Your orders</h2><ul class="list-group">${each(mine, o => `
-            <li class="list-group-item d-flex justify-content-between gap-2"><span><strong>${esc(o.id)}</strong><br><small>${esc(o.date)} &middot; ${o.items.length} item(s)</small></span>
-            <button class="btn btn-sm btn-outline-dark align-self-center" data-track="${esc(o.id)}" data-last="${esc(o.lastName)}">Track</button></li>`)}</ul>` : ''}
+          ${mine.length ? `<h2 class="h5 mt-4">${t('yourOrders')}</h2><ul class="list-group">${each(mine, o => `
+            <li class="list-group-item d-flex justify-content-between gap-2"><span><strong>${esc(o.id)}</strong><br><small>${esc(o.date)} &middot; ${o.items.length} ${t('items')}</small></span>
+            <button class="btn btn-sm btn-outline-dark align-self-center" data-track="${esc(o.id)}" data-last="${esc(o.lastName)}">${t('track')}</button></li>`)}</ul>` : ''}
         </div>
       </div>`;
 
@@ -368,12 +362,8 @@ function cartSummary() {
   return { lines, subtotal, savings, delivery, total: subtotal + delivery };
 }
 
-const emptyCart = page => `
-  <div class="text-center py-5 bg-body-tertiary rounded-4">
-    <i class="fa-solid fa-bag-shopping display-4 text-secondary"></i>
-    <p class="lead mt-3">${esc(page.emptyText)}</p>
-    <a class="btn btn-dark" href="${href(page.emptyButton.href)}">${esc(page.emptyButton.text)}</a>
-  </div>`;
+const emptyCart = page => emptyState({ icon: 'fa-bag-shopping', title: esc(page.emptyText),
+  buttons: `<a class="btn btn-dark" href="${href(page.emptyButton.href)}">${esc(page.emptyButton.text)}</a>` });
 
 // Name, price, size, quantity and buttons - used by the product page AND quick view.
 function productBuyBox(p, prefix, full) {
@@ -383,17 +373,17 @@ function productBuyBox(p, prefix, full) {
     <p class="text-secondary">${esc(p.description)}</p>
     <p class="fs-3 price mb-1"><span data-price>${money(p.price)}</span>
       ${p.oldPrice ? `<del class="fs-5">${money(p.oldPrice)}</del> ${offBadge(p, 'fs-6')}` : ''}</p>
-    <p class="small text-success">Inclusive of all taxes</p>
-    <h2 class="h6 mt-3">Choose a size</h2>
+    <p class="small text-success">${t('taxes')}</p>
+    <h2 class="h6 mt-3">${t('chooseSize')}</h2>
     ${sizePicker(sizes, prefix)}
     <div class="d-flex gap-2 align-items-center mb-3">${qtyStepper(prefix + 'qty')}${wishButton(p, 'btn-outline-dark')}</div>
     <div class="d-grid gap-2 d-sm-flex">
-      <button class="btn btn-dark btn-lg flex-fill" data-buy="add"><i class="fa-solid fa-bag-shopping me-2"></i>Add To Cart</button>
-      <button class="btn btn-outline-dark btn-lg flex-fill" data-buy="now">Buy Now</button>
+      <button class="btn btn-dark btn-lg flex-fill" data-buy="add"><i class="fa-solid fa-bag-shopping me-2"></i>${t('addToCart')}</button>
+      <button class="btn btn-outline-dark btn-lg flex-fill" data-buy="now">${t('buyNow')}</button>
     </div>
     ${full
       ? `<ul class="list-unstyled mt-4 small">${each(highlights, h => `<li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>${esc(h)}</li>`)}</ul>`
-      : `<a class="d-inline-block mt-3" href="${esc(productUrl(p.id))}">See full details &rarr;</a>`}`;
+      : `<a class="d-inline-block mt-3" href="${esc(productUrl(p.id))}">${t('fullDetails')}</a>`}`;
 }
 
 // Wire up the buy box inside `root` (price follows the chosen size, buttons add to cart).
@@ -408,14 +398,14 @@ function setupBuyBox(root, p, prefix) {
     Store.addToCart(p.id, qty(), size().label, size().extra);
     if (btn.dataset.buy === 'now') { location.href = 'Cart.html'; return; }
     flashAdded(btn);
-    showToast(`${p.name} added to cart`, 'Cart.html');
+    showToast(`${p.name} ${SITE.text.addedToCart}`, 'Cart.html');
   }));
 }
 
 // A strip of the products this visitor looked at recently.
 function recentlyViewed(heading, skipId) {
   const list = Store.recent().filter(id => id !== skipId).map(id => PRODUCTS_BY_ID[id]).filter(Boolean).slice(0, 4);
-  return list.length ? `<h2 class="section-title">${esc(heading || 'Recently Viewed')}</h2>${productGrid(list)}` : '';
+  return list.length ? `<h2 class="section-title">${heading ? esc(heading) : t('recentlyViewed')}</h2>${productGrid(list)}` : '';
 }
 
 // Search products + collections. Used by search.html AND the header suggestions.
@@ -509,7 +499,7 @@ function setupCheckout(c, summary) {
         <i class="fa-solid fa-circle-check text-success display-4 pop"></i>
         <p class="mt-3">${esc(c.success)}</p>
         <p class="fs-3 fw-bold">${esc(order.id)}</p>
-        <a class="btn btn-outline-dark" href="Track%20Your%20Order.html">Track Your Order</a>
+        <a class="btn btn-outline-dark" href="Track%20Your%20Order.html">${t('trackOrder')}</a>
       </div>`;
     form.querySelector('.modal-footer').remove();
     document.getElementById('checkoutModal').addEventListener('hidden.bs.modal', () => location.reload());

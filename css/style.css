@@ -17,6 +17,7 @@
   --serif: Georgia, "Times New Roman", serif;
   --radius: .75rem;
   --ease: cubic-bezier(.2, .7, .3, 1);
+  --shadow-lift: 0 .75rem 1.5rem rgba(0, 0, 0, .08); /* the soft shadow under lifted cards */
 
   /* Tell Bootstrap to use our colours for links */
   --bs-link-color: var(--brand-dark);
@@ -49,13 +50,11 @@ a, .btn-link { transition: color .15s; }
 .site-header { transition: box-shadow .2s; }
 .site-header.scrolled { box-shadow: 0 .25rem 1rem rgba(0, 0, 0, .08); }
 
-.brand {
-  font-family: var(--serif); font-weight: 700; color: var(--brand-dark);
-  letter-spacing: .3em; font-size: clamp(1.1rem, .8rem + 1.4vw, 1.75rem);
-  white-space: nowrap;
-}
 /* The logo has its own colour: a wine-to-rose gradient painted inside the letters */
 .brand {
+  font-family: var(--serif); font-weight: 700;
+  letter-spacing: .3em; font-size: clamp(1.1rem, .8rem + 1.4vw, 1.75rem);
+  white-space: nowrap;
   background: linear-gradient(90deg, var(--brand-logo), var(--brand-logo-2), var(--brand-logo));
   background-size: 200% auto;
   -webkit-background-clip: text; background-clip: text;
@@ -73,7 +72,7 @@ a, .btn-link { transition: color .15s; }
 .navbar .dropdown-mega { position: static; }
 .navbar .dropdown-mega .dropdown-menu {
   width: 100%; left: 0; right: 0; border: 0; border-top: 2px solid var(--brand-pink);
-  border-radius: 0; box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .08);
+  border-radius: 0; box-shadow: var(--shadow-lift);
 }
 .mega-title { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #777; }
 .mega-link { display: block; padding: .25rem 0; color: var(--brand-dark); transition: transform .15s, color .15s; }
@@ -92,8 +91,10 @@ a, .btn-link { transition: color .15s; }
 .search-suggest .list-group-item { font-size: .9rem; }
 
 /* ---- 4. Product cards ---- */
-.product-card { border: 0; transition: transform .2s var(--ease), box-shadow .2s; }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .08); }
+/* Cards that rise a little on hover: product cards, photo cards (.lift), clickable icon cards */
+.product-card, .lift, .action-card { transition: transform .2s var(--ease), box-shadow .2s, border-color .2s; }
+.product-card:hover, .lift:hover, .action-card.clickable:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+.product-card { border: 0; }
 .product-card .img-wrap { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--brand-cream); }
 .product-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: transform .4s var(--ease); }
 .product-card:hover img { transform: scale(1.06); }
@@ -136,8 +137,6 @@ a, .btn-link { transition: color .15s; }
   background: linear-gradient(transparent, rgba(0, 0, 0, .65));
   color: #fff; font-weight: 600; text-align: center;
 }
-.lift { transition: transform .2s var(--ease), box-shadow .2s; }
-.lift:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .08); }
 
 .hero { background: var(--brand-cream); border-radius: 1rem; }
 
@@ -161,16 +160,17 @@ a, .btn-link { transition: color .15s; }
 .link-cards .card { border-radius: var(--radius); }
 
 /* Icon cards (help options, membership benefits ...) */
-.action-card { border: 1px solid #eee; border-radius: var(--radius); transition: transform .2s var(--ease), box-shadow .2s, border-color .2s; }
-.action-card.clickable:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .08); border-color: var(--brand-pink); }
+.action-card { border: 1px solid #eee; border-radius: var(--radius); }
+.action-card.clickable:hover { border-color: var(--brand-pink); }
 .action-card a { color: var(--brand-dark); }
 .action-icon {
   width: 3rem; height: 3rem; border-radius: 50%; display: flex; align-items: center; justify-content: center;
   background: var(--brand-cream); color: var(--brand-brown); font-size: 1.2rem;
 }
 
-/* Empty category */
+/* Empty cart / nothing found / empty category (emptyState() in render.js) */
 .empty-state { background: var(--brand-cream); border-radius: 1rem; }
+.empty-state .action-icon { background: #fff; width: 4rem; height: 4rem; font-size: 1.6rem; }
 
 /* Category page */
 .intro { max-width: 900px; }
@@ -274,10 +274,7 @@ a, .btn-link { transition: color .15s; }
   .cart-thumb { width: 64px; height: 64px; }
   .order-steps .step { font-size: .7rem; }
   .section-title { margin: 2rem 0 1rem; }
-}
-.empty-state .action-icon { background: #fff; width: 4rem; height: 4rem; font-size: 1.6rem; }
-/* phones: icon cards lie flat (icon left, text right) so they take half the height */
-@media (max-width: 575.98px) {
+  /* icon cards lie flat (icon left, text right) so they take half the height */
   .action-card .card-body { display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center; padding: .85rem 1rem; }
   .action-card .action-icon { grid-row: span 2; width: 2.6rem; height: 2.6rem; font-size: 1rem; }
   .action-card h3 { margin-top: 0 !important; }
