@@ -1,0 +1,113 @@
+{
+  "slug": "white-flowers",
+  "file": "White Flowers.html",
+  "template": "category",
+  "title": "White Flowers & Flower Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "White Flowers",
+      "href": null
+    }
+  ],
+  "heading": "White Flowers & Flower Bouquets",
+  "intro": "The clean and elegant look of white flowers makes them a perfect choice as a gift for formal occasions, as well as being a popular choice for men. Browse Proflowers’ selection of white floral bouquets and order the right arrangement for your recipient today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "White Flowers & Flower Bouquets"
+    },
+    {
+      "type": "paragraph",
+      "text": "The clean and elegant look of white flowers makes them a perfect choice as a gift for formal occasions, as well as being a popular choice for men. Browse Proflowers’ selection of white floral bouquets and order the right arrangement for your recipient today."
+    },
+    {
+      "type": "subheading",
+      "text": "Sending White Flower Arrangements"
+    },
+    {
+      "type": "paragraph",
+      "text": "White is the color of innocence, purity, and reverence, and therefore can be considered a great color for zen flowers. Send white flower bouquets online from Proflowers’ wide selection of bouquets and live plants. White flowers are a popular choice for weddings because they traditionally symbolize purity and innocence. White flowers can also be combined with other colors to complement any style of wedding dress."
+    },
+    {
+      "type": "paragraph",
+      "text": "When you order a whit flower delivery from Interflora, you can trust that they will arrive fresh and ready to bloom."
+    }
+  ],
+  "productIds": [
+    "white-flowers-1",
+    "white-flowers-2",
+    "white-flowers-3",
+    "white-flowers-4",
+    "white-flowers-5",
+    "white-flowers-6",
+    "white-flowers-7",
+    "white-flowers-8",
+    "white-flowers-9",
+    "white-flowers-10",
+    "white-flowers-11",
+    "white-flowers-12",
+    "white-flowers-13",
+    "white-flowers-14",
+    "white-flowers-15"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "best-selling-flowers",
+  "file": "Best Selling Flowers.html",
+  "template": "category",
+  "title": "Best Selling Flower Bouquets & Arrangements",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Best Selling Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Best Selling Flower Bouquets & Arrangements",
+  "intro": "Looking for an arrangement of flowers to send for any occasion? Here at Proflowers, we have a great selection of best selling flower bouquets, some of which you can even schedule for same day delivery! Choose from a variety of blooms including roses, lilies, and tulips, and then place your order for a bouquet of best selling flowers today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "best-selling-flowers-1",
+    "best-selling-flowers-2",
+    "best-selling-flowers-3",
+    "best-selling-flowers-4",
+    "best-selling-flowers-5",
+    "best-selling-flowers-6",
+    "best-selling-flowers-7",
+    "best-selling-flowers-8",
+    "best-selling-flowers-9",
+    "best-selling-flowers-10",
+    "best-selling-flowers-11",
+    "best-selling-flowers-12",
+    "best-selling-flowers-13",
+    "best-selling-flowers-14",
+    "best-selling-flowers-15",
+    "best-selling-flowers-16",
+    "best-selling-flowers-17",
+    "best-selling-flowers-18",
+    "best-selling-flowers-19",
+    "best-selling-flowers-20"
+  ]
+}

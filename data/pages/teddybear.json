@@ -1,0 +1,103 @@
+{
+  "slug": "teddybear",
+  "file": "Teddybear.html",
+  "template": "category",
+  "title": "Teddy Bears & Teddy Bear Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Teddy Bears & Stuffed Animals",
+      "href": null
+    }
+  ],
+  "heading": "Teddy Bears & Teddy Bear Gifts",
+  "intro": "Teddy bears. They're cute, they're cuddly, and everybody loves them. That's why Proflowers offers these special gifts for special occasions. Send your little one a teddy bear to show them you’re proud of their hard work at school, or send your sweetheart a teddy with a bouquet of red roses to make this Valentine’s Day stand out! Whatever you’re celebrating, teddy bears are the ideal gift to complement your heartfelt message.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Gift Baskets & Teddy Bear Delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "Teddy bears are plush and huggable, but sometimes you just want to send a little more than a sweet stuffed animal! Proflowers has an exciting array of gift options for every occasion. Spice up your bear hug with any of these fabulous gift baskets. Browse our top-selling gourmet eats in one place. The food gift baskets at Proflowers feature the highest quality snacks and treats, and are delivered in a beautiful hamper."
+    },
+    {
+      "type": "paragraph",
+      "text": "A big teddy bear with chocolates and sweets is a great way to celebrate! Our candy gift baskets will sate their cravings and are a smart choice for birthdays, congratulations, or just because! Charcuterie gifts have been trending lately, so if you want to wow the foodie in your life, you can’t go wrong with our meat and cheese baskets that are overflowing with gourmet products like roasted nuts, olives, savory crackers and sea salt almonds."
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to finding gift baskets for her, we have something for every special woman in your life. Sisters, mothers, best friends and colleagues will adore our selection of amazing confections—both savory and sweet. Think chocolate-dipped pretzels, decadent brownies, and freshly-baked cookies – a nice addition to a snuggly teddy bear gift. Give her – or him – the royal treatment with a spa gift basket that promises hours of soothing indulgence. Artisanal bath bombs, body butters, scented candles, and other pampering essentials are included in these 5-star hampers."
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, you’ll find a great assortment of gifts to express your warmest wishes. Browse our shop from the comfort of home and order your teddy bear gift delivery!"
+    }
+  ],
+  "productIds": [
+    "teddybear-1",
+    "teddybear-2",
+    "teddybear-3",
+    "teddybear-4"
+  ]
+}

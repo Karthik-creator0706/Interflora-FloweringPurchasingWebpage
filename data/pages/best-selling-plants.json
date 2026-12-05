@@ -1,0 +1,101 @@
+{
+  "slug": "best-selling-plants",
+  "file": "Best Selling Plants.html",
+  "template": "category",
+  "title": "Best Selling Plants",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Most Popular",
+      "href": null
+    },
+    {
+      "label": "Best Selling Plants",
+      "href": null
+    }
+  ],
+  "heading": "Best Selling Plants",
+  "intro": "Shop Proflowers collection of best selling plants, and choose a great gift for any occasion. Whether you need to schedule a delivery for a friend's birthday or want to send your sympathies for a lost loved one, we have you covered. Just schedule your delivery, and find the perfect gift no matter the event. You can also spruce up your home or office decor with one of our beautiful plants! Order from our plant best sellers today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "best-selling-plants-1",
+    "best-selling-plants-2",
+    "best-selling-plants-3",
+    "best-selling-plants-4",
+    "best-selling-plants-5",
+    "best-selling-plants-6",
+    "best-selling-plants-7",
+    "best-selling-plants-8",
+    "best-selling-plants-9",
+    "best-selling-plants-10",
+    "best-selling-plants-11",
+    "best-selling-plants-12",
+    "best-selling-plants-13",
+    "best-selling-plants-14",
+    "best-selling-plants-15",
+    "best-selling-plants-16",
+    "best-selling-plants-17",
+    "best-selling-plants-18",
+    "best-selling-plants-19",
+    "best-selling-plants-20",
+    "best-selling-plants-21",
+    "best-selling-plants-22",
+    "best-selling-plants-23",
+    "best-selling-plants-24"
+  ]
+}

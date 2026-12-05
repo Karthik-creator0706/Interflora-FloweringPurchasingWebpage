@@ -1,0 +1,187 @@
+{
+  "slug": "index",
+  "file": "index.html",
+  "template": "home",
+  "title": "Flowers, Plants & Gifts Delivered",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "hero",
+      "heading": "Start Here",
+      "text": "Tell us where and when - we will show you what can be delivered.",
+      "zipLabel": "Sending to",
+      "zipPlaceholder": "Delivery Pin / Zip Code",
+      "dateLabel": "Delivery Date",
+      "button": {
+        "text": "SHOP NOW",
+        "href": "Shop All.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Summer Collection Is Here"
+    },
+    {
+      "type": "products",
+      "productIds": [
+        "index-1",
+        "index-2",
+        "index-3",
+        "index-4"
+      ]
+    },
+    {
+      "type": "button",
+      "text": "Shop Summer",
+      "href": "Summer Flowers.html"
+    },
+    {
+      "type": "banner",
+      "image": "images/boximage.jpeg.png",
+      "heading": "Birthday Blooms",
+      "text": "Deliver a bouquet of happiness of their big day.",
+      "button": {
+        "text": "Shop Birthday",
+        "href": "Birthday Flowers.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Must-Have Modern Bouquet"
+    },
+    {
+      "type": "products",
+      "productIds": [
+        "index-5",
+        "index-6",
+        "index-7",
+        "index-8"
+      ]
+    },
+    {
+      "type": "button",
+      "text": "Shop Modern Bouquet",
+      "href": "Must Have Modern Bouquets.html"
+    },
+    {
+      "type": "banner",
+      "image": "images/boximage5.jpeg",
+      "heading": "Happiest Of Dad's Day",
+      "text": "Say thanks to the dad with a special gift this Father's Day, June 15th.",
+      "button": {
+        "text": "Shop Father's Day",
+        "href": "Fathers Day.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Local Florist Delivery"
+    },
+    {
+      "type": "products",
+      "productIds": [
+        "index-9",
+        "index-10",
+        "index-11",
+        "index-12"
+      ]
+    },
+    {
+      "type": "button",
+      "text": "Local Shop",
+      "href": "Local Florist Delivery.html"
+    },
+    {
+      "type": "banner",
+      "image": "images/boximage9.jpeg",
+      "heading": "Bursting With Pride",
+      "text": "Pride gifts and flowers fullm of color that they'll love.",
+      "button": {
+        "text": "Shop Pride",
+        "href": "Pride Month.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Shop By Occasion"
+    },
+    {
+      "type": "tiles",
+      "items": [
+        {
+          "label": "Birthday",
+          "image": "images/birthday.jpeg",
+          "href": "Birthday Flowers.html"
+        },
+        {
+          "label": "Sympathy",
+          "image": "images/sympathy.jpeg",
+          "href": "Sympathy Flowers.html"
+        },
+        {
+          "label": "Get-Well",
+          "image": "images/getwell.jpeg",
+          "href": "Get Well.html"
+        },
+        {
+          "label": "Anniversary",
+          "image": "images/anniversary.jpeg",
+          "href": "Anniversary.html"
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "image": "images/boximage13.jpeg.png",
+      "heading": "Congrats To The Glad",
+      "text": "As they get their diploma, gift them a beautiful arrangement.",
+      "button": {
+        "text": "Shop Graduation",
+        "href": "Graduation.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Flower Delivery from the Pros"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers is a leader in online gift-giving and flower delivery, providing customers around the world with a marketplace of beautiful bouquets, long-lasting plants, and gourmet gift baskets. Shop our collections to find the right gift for any occasion, and give them something unforgettable today. From birthdays to holidays to the moments you want to give a thoughtful gift just because, Proflowers has you covered.",
+      "lead": true
+    },
+    {
+      "type": "actions",
+      "items": [
+        {
+          "icon": "fa-seedling",
+          "title": "Fresh Blooms & Modern Style",
+          "text": "From joyful birthday bouquets to elegant sympathy arrangements, we craft beautiful flowers that blend timeless elegance with contemporary flair. Our local florists select the freshest seasonal blooms for designs that make a statement. Whether marking life's big moments or offering comfort, we deliver style without the premium price tag."
+        },
+        {
+          "icon": "fa-truck-fast",
+          "title": "Pro Service",
+          "text": "Count on same-day delivery and genuine customer care. Our network of trusted local florists ensures your flowers arrive fresh and fabulous, backed by our satisfaction guarantee. Need help? Our team is here 24/7."
+        },
+        {
+          "icon": "fa-gift",
+          "title": "Beyond the Bouquet",
+          "text": "Explore our curated collection of modern gifts. From sleek bonsai to artisanal gift baskets, we've got options for every taste. Visit our Florapedia for seasonal inspiration and expert tips to keep your blooms looking their best."
+        },
+        {
+          "icon": "fa-indian-rupee-sign",
+          "title": "Delivery Costs",
+          "text": "We offer flower, gift, and plant delivery services to almost 100% of the United States. Within the US, our specialty gifts, flower bouquets, and plants are delivered by local florists in your recipient's area or shipped by a variety of carriers. Standard shipping or delivery charges start as low as $19.99, though prices may vary by delivery location, shipping time, or calendar day. Delivery is available Monday through Saturday, with Sunday delivery available for select areas. Send flowers with Proflowers today!"
+        }
+      ]
+    }
+  ],
+  "recentHeading": "Recently Viewed"
+}

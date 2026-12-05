@@ -1,0 +1,130 @@
+{
+  "slug": "pet-sympathy",
+  "file": "Pet Sympathy.html",
+  "template": "category",
+  "title": "Pet Loss Gifts, Flowers & Plants",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Loss of Pet",
+      "href": null
+    }
+  ],
+  "heading": "Pet Loss Gifts, Flowers & Plants",
+  "intro": "Do you know someone who recently lost their furry best friend? We offer a selection of pet memorial gifts for when words simply won’t suffice. Show your sympathies with one of our thoughtful bouquets of bereavement flowers. Pet loss gifts are the perfect way to let someone know you care when times are tough, so select your favorite arrangement and have it sent straight to their door for a much-needed pick-me-up!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Pet Memorial Day Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pet Memorial Day lands on the second Sunday of September every year. If you know someone who has lost their pet this past year, think about sending them a pet loss gift from Proflowers. We have appropriate sympathy bouquets, memorial plants, and more, some of which can even be delivered the day you order. Send something thoughtful for Pet Memorial Day and get delivery in time for the holiday this year."
+    },
+    {
+      "type": "subheading",
+      "text": "Send Pet Bereavement Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "The bond between animal and human can be incredibly profound, and the loss experienced at the death of a pet can cause immeasurable pain. A sentimental bouquet of sympathy flowers makes for a wonderful gesture and can help brighten any gloomy day. Pick out a bouquet with white blossoms in memoriam for pet loss gifts; dendrobium orchids, fragrant lilies, and delicate roses are all fitting choices. For a more permanent display of kindness, consider purchasing sympathy plants instead. Potted azaleas, gardenias, and hydrangeas accompanied by lush foliage can be tended to and nursed all year for a long-lasting pet sympathy gift. Many of our plants come with a ceramic angel for an extra dose of sentiment."
+    },
+    {
+      "type": "subheading",
+      "text": "Gifts for Someone Who Lost a Pet"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can never go wrong by ordering flowers as a pet bereavement gift, but assorted baskets also make wonderful gifts for someone who has recently lost a pet. At Proflowers, we have a thoughtful sympathy collection that includes flowers, plants, and gifts, any of which is sure to send the right message of love and remembrance."
+    },
+    {
+      "type": "subheading",
+      "text": "Order Pet Loss Gifts for Delivery Today"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers can help convey your compassion whenever it’s needed most – whether it’s for pet loss gifts or to remember anyone else who may have recently passed. White blossoms speak messages of purity, light, goodness, and peace; bestow a beautiful bouquet to someone in memoriam of their loved one. Or, opt for a sympathy gift instead. No matter which option you choose, our expedited delivery service allows you to send your well wishes to anyone near or far."
+    }
+  ],
+  "productIds": [
+    "pet-sympathy-1",
+    "pet-sympathy-2",
+    "pet-sympathy-3",
+    "pet-sympathy-4",
+    "pet-sympathy-5",
+    "pet-sympathy-6",
+    "pet-sympathy-7",
+    "pet-sympathy-8",
+    "pet-sympathy-9",
+    "pet-sympathy-10",
+    "pet-sympathy-11",
+    "pet-sympathy-12",
+    "pet-sympathy-13",
+    "pet-sympathy-14",
+    "pet-sympathy-15",
+    "pet-sympathy-16",
+    "pet-sympathy-17",
+    "pet-sympathy-18",
+    "pet-sympathy-19",
+    "pet-sympathy-20"
+  ]
+}

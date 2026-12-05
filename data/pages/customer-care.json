@@ -1,0 +1,165 @@
+{
+  "slug": "customer-care",
+  "file": "Customer Care.html",
+  "template": "content",
+  "title": "Customer Service",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "banner",
+      "image": "images/customerservice1.jpeg",
+      "heading": "Customer Service",
+      "text": "Interflora your satisfaction is our top priority",
+      "button": {
+        "text": "Call 1.800.580.2913",
+        "href": "tel:18005802913"
+      }
+    },
+    {
+      "type": "actions",
+      "items": [
+        {
+          "icon": "fa-truck-fast",
+          "title": "Track an Order",
+          "text": "Enter your order number to see its progress.",
+          "href": "Track Your Order.html"
+        },
+        {
+          "icon": "fa-triangle-exclamation",
+          "title": "Issue With My Order",
+          "text": "Want to change or cancel? Contact us before it is delivered.",
+          "href": "help.html"
+        },
+        {
+          "icon": "fa-user",
+          "title": "My Account",
+          "text": "Sign in to see your orders and details.",
+          "href": "Sign In.html"
+        },
+        {
+          "icon": "fa-key",
+          "title": "Forgot My Password",
+          "text": "Get back into your account.",
+          "href": "Sign In.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "subheading",
+      "text": "Inclement Weather Deliveries"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our delivery partners may contact the recipient to advise them that their gift is on the way. They may reschedule delivery if the product cannot be left in a safe location due to severe weather conditions."
+    },
+    {
+      "type": "paragraph",
+      "text": "If your order is being delivered via national carrier (UPS, FedEx), please track your order through the link in your shipment confirmation email. The carrier will have the most up-to-date delivery status."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our flowers are packed to withstand a long transit so they arrive in great condition even with a 1-2 day delay. Of course, they’ll need water and care according to the instructions packed with them. Within a few hours to a couple days, your flowers should be looking vibrant and cheerful."
+    },
+    {
+      "type": "subheading",
+      "text": "Payment Options And Fees"
+    },
+    {
+      "type": "subheading",
+      "text": "What do the delivery fees cover?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our delivery fees cover all costs associated with the delivery and servicing of your gift."
+    },
+    {
+      "type": "subheading",
+      "text": "How do I request tax exemption?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are a tax exempt organization, please fax the necessary documents to our Finance team at 630-724-6019 ATTN: Emily. If you do not have access to a fax machine, please call or email us."
+    },
+    {
+      "type": "subheading",
+      "text": "How do I apply my Groupon or gift card?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select desired item(s), options, and date. Click \"Checkout\". On the Payment or Delivery page, enter your 16 digit code in the “Promo or gift card” field and click “Apply”. Complete your information and Place Your Order."
+    },
+    {
+      "type": "subheading",
+      "text": "Policies"
+    },
+    {
+      "type": "subheading",
+      "text": "Delivery Policy"
+    },
+    {
+      "type": "paragraph",
+      "text": "View the Proflowers Delivery Policy."
+    },
+    {
+      "type": "paragraph",
+      "text": "My order doesn’t look like the photo."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our partners fill each order according to a recipe and make their arrangements as similar as possible, with respect to our substitution policy. However, there are times when further substitutions are required in order to ensure the timely delivery of your gift."
+    },
+    {
+      "type": "paragraph",
+      "text": "If, for some reason, you or your recipient are not satisfied with the quality of your arrangement, please reach out to us so that we can schedule a fresh re-delivery or full refund."
+    },
+    {
+      "type": "subheading",
+      "text": "Anonymous Flower Delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "If there is no signature on the gift message, the sender may have accidentally left the card unsigned or they may have wanted to remain anonymous. As per our company policy, we do not release our customer's information without their consent. Please contact us and we will reach out to the sender to request the release of their information."
+    },
+    {
+      "type": "subheading",
+      "text": "What If I’m Not Satisfied With My Order?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your perishable flowers and plants are guaranteed to last seven days. If, for any reason, you are not satisfied with your delivery, please contact us within that timeframe, and we will make it right."
+    },
+    {
+      "type": "subheading",
+      "text": "Important Warnings"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not Fit For Consumption – Flowers and Plants are not fit for consumption. Please keep them out of reach of children or animals."
+    },
+    {
+      "type": "paragraph",
+      "text": "Choking Hazard – Children under 12 years can choke or suffocate on uninflated or broken balloons. Adult supervision required. Keep uninflated balloons from children. Discard broken balloons at once."
+    },
+    {
+      "type": "paragraph",
+      "text": "Choking Hazard – Small parts not for children under 3 years testing."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Additional Questions?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our Customer Service is available 24/7. You may call 1 (800) 580-2913 or chat with a live agent by clicking the ‘chat’ icon in the lower right-hand corner of your screen"
+    }
+  ]
+}

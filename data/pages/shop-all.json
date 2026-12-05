@@ -1,0 +1,101 @@
+{
+  "slug": "shop-all",
+  "file": "Shop All.html",
+  "template": "category",
+  "title": "Interflora Products for Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Most Popular",
+      "href": null
+    },
+    {
+      "label": "Interflora Products for Delivery",
+      "href": null
+    }
+  ],
+  "heading": "Interflora Products for Delivery",
+  "intro": "Do you want to send flowers to congratulate a friend on their new job or let a loved one know you're thinking of them? Are you looking for a unique gift basket to send for a coworker’s new baby or to celebrate a birthday or holiday? Whatever the reason you want to show someone you care, Proflowers is sure to have an amazing gift for any and every occasion.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "shop-all-1",
+    "shop-all-2",
+    "shop-all-3",
+    "shop-all-4",
+    "shop-all-5",
+    "shop-all-6",
+    "shop-all-7",
+    "shop-all-8",
+    "shop-all-9",
+    "shop-all-10",
+    "shop-all-11",
+    "shop-all-12",
+    "shop-all-13",
+    "shop-all-14",
+    "shop-all-15",
+    "shop-all-16",
+    "shop-all-17",
+    "shop-all-18",
+    "shop-all-19",
+    "shop-all-20",
+    "shop-all-21",
+    "shop-all-22",
+    "shop-all-23",
+    "shop-all-24"
+  ]
+}

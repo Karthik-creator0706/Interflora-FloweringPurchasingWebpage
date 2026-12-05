@@ -1,0 +1,132 @@
+{
+  "slug": "fruitbasket",
+  "file": "Fruitbasket.html",
+  "template": "category",
+  "title": "Fruit Baskets & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Fruit Baskets",
+      "href": null
+    }
+  ],
+  "heading": "Fruit Baskets & Gifts",
+  "intro": "A fruit basket is the perfect gift for many occasions. Whether it’s for a birthday gift or just to tell someone you’re thinking of them, you really can’t go wrong with a fruit basket delivery. At Proflowers, you can find a fresh fruit gift fit for any occasion, taste, or dietary restriction. We offer a variety of fruit options such as apples, mandarins, pears, or dried fruit. Our fruits are ideal for friends and families, special occasions, or just anyone who you want to make smile. A fruit basket is also the perfect complement to a flower delivery.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Fruit Baskets FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "When should I send a fruit basket delivery to a friend or family member?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are many occasions when you can send a fruit basket to a loved one. A fruit basket delivery is a great way to celebrate a life milestone, like the birth of a child or a graduation. But a fruit bouquet delivery is also a good way to cheer someone up when they're going through something difficult. Fruit baskets are also good corporate gifts to give to employees. Regardless of the situation, Proflowers has a wide variety of fruit baskets so you can show your loved ones you're thinking of them."
+    },
+    {
+      "type": "subheading",
+      "text": "Is a fruit basket a thoughtful gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A fruit basket is a very meaningful gift that anyone would enjoy. A fruit arrangement delivery is a thoughtful gift to send to someone you know who just lost a loved one. It shows that you care about them and want to make sure they are well-fed during a difficult time. It is also a thoughtful gift for any celebration to make someone's day even more special. Just choose a fruit basket that fits the occasion, like chocolate covered strawberries for Valentine's Day."
+    },
+    {
+      "type": "subheading",
+      "text": "What does it mean to send someone a fruit basket?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A fruit basket is a healthy gift anyone can enjoy. Sending a fruit gift basket has meaning depending upon the situation. As noted, it’s a thoughtful gift for those experiencing loss, but’s also appropriate for anyone experiencing joy. Send a fruit basket for a birthday, a holiday, celebration of the birth of a child or any other happy event. It’s also a gift you know will be put to good use. It’s a present the recipient can share with guests."
+    },
+    {
+      "type": "subheading",
+      "text": "What other gifts can I send with my fruit arrangement delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "With Proflowers, you can customize your fruit gift basket delivery to include additional gifts as well. You can add on a variety of snacks in your delivery, such as meat and cheese. You can also send housewarming flowers or birthday flowers with your fruit basket delivery. Or, you can add on azalea plants that make for a great housewarming gift."
+    },
+    {
+      "type": "subheading",
+      "text": "Does Proflowers offer same day fruit basket delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers offers same day delivery for many of our items, but not our fruit baskets. If you need same day flower delivery, you just have to make sure you place your order by 2pm on weekdays and 1pm on weekends and your gift will be hand delivered that very same day."
+    }
+  ],
+  "productIds": [
+    "fruitbasket-1",
+    "fruitbasket-2",
+    "fruitbasket-3",
+    "fruitbasket-4",
+    "fruitbasket-5",
+    "fruitbasket-6",
+    "fruitbasket-7",
+    "fruitbasket-8",
+    "fruitbasket-9"
+  ]
+}

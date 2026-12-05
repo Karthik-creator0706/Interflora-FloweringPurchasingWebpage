@@ -1,0 +1,199 @@
+{
+  "slug": "baby",
+  "file": "Baby.html",
+  "template": "category",
+  "title": "New Baby Flowers, Plants & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "New Baby",
+      "href": null
+    }
+  ],
+  "heading": "New Baby Flowers, Plants & Gifts",
+  "intro": "Say \"way to go, brand new parents'' with a big bouquet of new baby flowers. In addition to our appropriate new baby flower bouquets, we have gift baskets, fresh fruit, and snacks—all great gifts for new parents. So, what are you waiting for? Order a new baby flower delivery to be sent to the hospital or to the home of those new bright-eyed and bushy tailed parents.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "New Baby Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "Can you send flowers for a new baby?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! Flowers make a perfect gift to say congratulations to the new proud parents. After all, who doesn't love receiving a gorgeous fresh bouquet, particularly after such a life-changing and memorable event? Plan a delivery for when mom and baby return home. It will be a welcome surprise that offers support and love to the new family. For first-time parents, you can let them know you're available to help out if they need any assistance and that you're thinking of them during this special time. New baby flowers are also a representation of a blossoming new life."
+    },
+    {
+      "type": "subheading",
+      "text": "What can I send with a new baby flower delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are many things new parents would love to receive along with their new baby flower delivery, but since we can't bottle and sell a full night's sleep, we have a few other ideas of things they will enjoy during their time as new parents. A balloon delivery is a special addition to make the new parents feel celebrated and cared for, and a gift basket full of sweet treats is a way to make them feel comforted and full after those late night feedings."
+    },
+    {
+      "type": "subheading",
+      "text": "What are good new baby flower arrangements to send?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though we think that all of our Proflowers flower arrangements are perfect for a new mom, new dad, or new parents combined. Our Congratulations flowers are a go-to for any sort of celebratory event. When it comes to celebrating the birth of a baby, you want to do your best to choose a bouquet that is full of life, color, and vivacity! And the good news is that all of our hand-arranged floral bouquets do just that."
+    },
+    {
+      "type": "subheading",
+      "text": "Is a baby flower delivery a nice gift for a new parent?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A baby flower delivery is a thoughtful, nice, positive gift to congratulate the new parents on the birth of their newborn baby, and the growth of their family. They will most likely have people dropping off diapers and food, but not everyone remembers flowers. Flowers make a nice addition to a space with a newborn, because it is highly likely that the new parents won't be spending too much time outside until the baby finds their rhythm and proper schedule."
+    },
+    {
+      "type": "subheading",
+      "text": "Are there gender-neutral baby flower arrangement options?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are unsure of the baby's gender, or you prefer a more gender-neutral color palette, Proflowers has something perfect for you! Even though we have beautiful pink flowers and blue flowers, we also have bouquets of all colors to keep things gender-neutral and bias-less. You can choose from our yellow sunflowers and daisies, or our white lilies and orange mums. Know that whatever you pick, it is bound to make the new parents feel extra special."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are looking specifically for baby girl flowers for delivery, we recommend choosing hues of pink, or pastel shades. Beautiful soft colors are available in tulips, carnations, roses, and lilies. If you're looking for new baby boy flowers for delivery, we love yellow and blue blooms. Flowers like iris, freesia, or delphinium are all great options."
+    },
+    {
+      "type": "subheading",
+      "text": "What kind of flowers do you send for a new baby?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether they're having their first baby or their third, every single one is a true blessing. If you're looking for a baby bouquet to send to the proud parents, you're in the right place. At Proflowers, we have a variety of bouquets of flowers to choose from, featuring all kinds of blooms that are perfect for any expecting or new parents."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our most popular baby flowers include carnations, roses, daisies, daffodils, and hydrangeas. It's also important to consider where you're having the flowers delivered. If the blooms are going to the hospital, and you know mom will be there for a few days, choose bright colors that help make the room feel homier. But equally important, don't go too large. Think about something compact, so it doesn't take too much space."
+    },
+    {
+      "type": "paragraph",
+      "text": "Waiting to send flowers home can also be a lovely surprise as the new parents settle into their new lives with their bundle of joy. To help make it easier to care for the flowers, why not send a floral arrangement that includes a vase? It's one less thing for the new parents to worry about when bringing their newborn home for the first time."
+    },
+    {
+      "type": "subheading",
+      "text": "What flowers are safe for new babies and children?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Babies and children are curious by nature. There's so much to learn and explore, which is why you have to keep a watchful eye on them at all times. One second they'll be sound asleep, and the next they'll be wandering around thinking a colorful flower is a delicious treat! While some flowers, like tulips, may simply cause skin irritation to newborns, others are more concerning, such as larkspur, which are poisonous. Here are some safe flowers you can keep around new babies and children:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Daisies",
+        "Sunflowers",
+        "Sweet Peas",
+        "Marigold",
+        "Purple Cone Flower",
+        "Ferns"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Do you offer same day new baby flower delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! Our flowers for new baby delivery can arrive on the same day the order’s placed and can be sent either to the hospital or home. We work with a range of local florists who have great relationships with hospitals to ensure that your delivery will turn up on time to make the new parent's day!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Check out our extensive range of flowers available for same day flower delivery. Jump online, shop all flowers and order your baby flowers delivery today to surprise the lucky parents. Combine your flowers with some of our precious baby gifts that show how much you care."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want to surprise the parents before their new baby is born, we also offer a wide range of stunning baby shower flowers perfect for making the new mom or parents feel extra cherished before their new baby arrives."
+    }
+  ],
+  "productIds": [
+    "baby-1",
+    "baby-2",
+    "baby-3",
+    "baby-4",
+    "baby-5",
+    "baby-6",
+    "baby-7",
+    "baby-8",
+    "baby-9",
+    "baby-10",
+    "baby-11",
+    "baby-12",
+    "baby-13",
+    "baby-14",
+    "baby-15",
+    "baby-16",
+    "baby-17",
+    "baby-18",
+    "baby-19",
+    "baby-20",
+    "baby-21"
+  ]
+}

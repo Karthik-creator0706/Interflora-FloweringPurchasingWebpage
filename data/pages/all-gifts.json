@@ -1,0 +1,150 @@
+{
+  "slug": "all-gifts",
+  "file": "All Gifts.html",
+  "template": "category",
+  "title": "Gifts for Every Occasion",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts/",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "All Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Gifts for Every Occasion",
+  "intro": "Gifts make every occasion more special. They offer a thoughtful sentiment and remind loved ones how much you appreciate them. With everything from birthday gifts, gourmet treats, and more, send a gift from Proflowers to make their day.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Shop for Gifts for your Loved Ones"
+    },
+    {
+      "type": "paragraph",
+      "text": "For any occasion, person, or message, our gifts collection is second to none! Our curated selection is hand-selected, so we offer a wide variety to delight them on their special days. Even for sending gifts just because, you can find the perfect basket, hand-dipped chocolate treat, or bouquet pairing to send. No matter the sentiment you want to send, delight them with a gift from Proflowers. Your loved ones will be so happy when their one-of-a-kind surprise arrives at their door!"
+    },
+    {
+      "type": "subheading",
+      "text": "Celebrate Any Occasion with a Great Gift"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every occasion is worth celebrating. Milestone birthdays, anniversaries, graduations, and more are made more special with a gift from our collection. Many of our gifts come tailored for certain occasions with ribbons, wrappings, decorations, and unique baskets. Sending a gift that says “Happy Birthday” all over it is a guaranteed way to bring a smile to their face on their big day. With our collection of gifts online, you can find the perfect present to delight them."
+    },
+    {
+      "type": "subheading",
+      "text": "All Types of Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "What’s in a gift basket from Proflowers? There are many incredible options to choose from with treats and goodies galore. Do you know someone who could use a little pampering? Send a spa gift basket stocked with lotions, teas, soaps, and treats –everything needed to refresh and rewind!"
+    },
+    {
+      "type": "paragraph",
+      "text": "How about someone with a sweet tooth? They’ll appreciate our chocolate gift baskets, packed with top quality chocolates and cookies. Our chocolate-covered strawberries make a great birthday surprise! Of course, sending chocolate, along with red roses, is a classic romantic gesture. Check out our candy gift baskets with a wide range of scrumptious delights, from caramels to daisy cake pops!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our food gift baskets feature all sorts of gourmet items. Who can resist a meat and charcuterie gift basket, perfect for picnics or tailgating? Enjoy cheese, sausages, nuts, and dried fruit. We also offer fresh fruit gift baskets, gift baskets full of delicious pastries, and so much more!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many of our baskets are designed for specific purposes, such as our sympathy gift baskets. Those in mourning appreciate receiving a gift basket letting them know you care and that they are in your thoughts and prayers. Our Happy Birthday baskets have something for everyone, no matter their age. Looking for a great Mother’s Day or Father’s Day gift? Proflowers has exactly what you need."
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether it’s a new baby, graduation, wedding, anniversary, or just to say thanks or congratulations, you can’t go wrong with a gift basket delivery from Proflowers. If you’re looking for corporate gifts, consider us your one-stop shopping site. Keep in mind that flowers complement any type of gift."
+    },
+    {
+      "type": "subheading",
+      "text": "Gifts Delivered from Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every gift from Proflowers is made with high-quality ingredients by expert artisans. We curated our collection to offer a wide variety of treats just for them. Once you select your hand-crafted item, it is carefully shipped and delivered right to their door. The best way to make their day is with gifts delivered to wherever they are! Even if you can’t make it to be there for them on their special day, Proflowers has you covered. Same day delivery is available on many items. That means we are the ideal choice for any last-minute gifts or spontaneous gestures, no matter the occasion. Shop All Gift Baskets to find the perfect gift for your recipients!"
+    }
+  ],
+  "productIds": [
+    "all-gifts-1",
+    "all-gifts-2",
+    "all-gifts-3",
+    "all-gifts-4",
+    "all-gifts-5",
+    "all-gifts-6",
+    "all-gifts-7",
+    "all-gifts-8",
+    "all-gifts-9",
+    "all-gifts-10",
+    "all-gifts-11",
+    "all-gifts-12",
+    "all-gifts-13",
+    "all-gifts-14",
+    "all-gifts-15",
+    "all-gifts-16",
+    "all-gifts-17",
+    "all-gifts-18",
+    "all-gifts-19",
+    "all-gifts-20",
+    "all-gifts-21",
+    "all-gifts-22",
+    "all-gifts-23",
+    "all-gifts-24"
+  ]
+}

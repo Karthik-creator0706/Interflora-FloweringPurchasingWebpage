@@ -1,0 +1,105 @@
+{
+  "slug": "red-flowers",
+  "file": "Red Flowers.html",
+  "template": "category",
+  "title": "Red Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Red Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Red Flowers",
+  "intro": "From our popular crimson roses to our selection of red tulips, it’s no question that red flowers showcase the power of love. Send your love with a fresh bouquet of fresh red flowers from Proflowers today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Send Red Flowers & More"
+    },
+    {
+      "type": "paragraph",
+      "text": "Brighten up someone's day by ordering a gorgeous red flower bouquet. Proflowers makes it easy to send red flowers anywhere across the country to that special someone on your mind. Red flowers exude love, romance, and timeless charm. They're beautiful signs of affection that look just as exquisite as they smell. From classic long-stemmed red roses to sprawling arrangements featuring daisies, carnations, and alstroemerias, our collection of red flower bouquets is a beauty to behold."
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter who’s next on your to-buy list or what occasion you have coming up on your calendar, choosing Proflowers for your red flower delivery ensures you’re getting the most bang for your buck. From graduations and baby showers to recitals and retirement parties, our beautiful arrangements are the bright and colorful pieces that tie everything all together! Shop all flowers to find the right flowers in every shade! Whatever type of bouquets you want, you’ll find them at Proflowers – many with same day flower delivery. We feature the most beautiful floral arrangements you’ll find anywhere, all delivered promptly by local florists."
+    }
+  ],
+  "productIds": [
+    "red-flowers-1",
+    "red-flowers-2",
+    "red-flowers-3",
+    "red-flowers-4",
+    "red-flowers-5",
+    "red-flowers-6",
+    "red-flowers-7",
+    "red-flowers-8",
+    "red-flowers-9",
+    "red-flowers-10",
+    "red-flowers-11",
+    "red-flowers-12",
+    "red-flowers-13",
+    "red-flowers-14",
+    "red-flowers-15"
+  ]
+}

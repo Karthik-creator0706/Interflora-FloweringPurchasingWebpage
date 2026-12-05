@@ -1,0 +1,62 @@
+{
+  "slug": "shop-by-color",
+  "file": "Shop By Color.html",
+  "template": "content",
+  "title": "Shop By Color",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Shop Flower By Color"
+    },
+    {
+      "type": "tiles",
+      "items": [
+        {
+          "label": "Yellow Flower",
+          "image": "images/yellow.jpg",
+          "href": "Yellow Flowers.html"
+        },
+        {
+          "label": "Orange Flower",
+          "image": "images/orange.jpg",
+          "href": "Orange Flowers.html"
+        },
+        {
+          "label": "Purple Flower",
+          "image": "images/purple.jpg",
+          "href": "Purple Flowers.html"
+        },
+        {
+          "label": "Red Flower",
+          "image": "images/red.jpg",
+          "href": "Red Flowers.html"
+        },
+        {
+          "label": "Pink Flower",
+          "image": "images/pink.flower.webp",
+          "href": "Pink Flowers.html"
+        },
+        {
+          "label": "White Flower",
+          "image": "images/white.jpg",
+          "href": "White Flowers.html"
+        },
+        {
+          "label": "Blue Flower",
+          "image": "images/blue.jpg",
+          "href": "Blue Flowers.html"
+        },
+        {
+          "label": "Multi-Color Flower",
+          "image": "images/multi.jpg",
+          "href": "Mixed Flower.html"
+        }
+      ]
+    }
+  ]
+}

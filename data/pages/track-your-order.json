@@ -1,0 +1,22 @@
+{
+  "slug": "track-your-order",
+  "file": "Track Your Order.html",
+  "template": "track",
+  "title": "Track Your Order",
+  "heading": "Track Your Order",
+  "intro": "Enter the order number from your confirmation and the recipient's last name.",
+  "fields": [
+    { "name": "orderId", "label": "Order Number", "type": "text", "required": true },
+    { "name": "lastName", "label": "Recipient Last Name", "type": "text", "required": true }
+  ],
+  "button": "Track Your Order",
+  "notFound": "No order matches that number and last name.",
+  "statuses": ["Order placed", "Being arranged by florist", "Out for delivery", "Delivered"],
+  "signInNote": { "text": "Sign in to view order history and account details.", "href": "Sign In.html" },
+  "hoursHeading": "Delivery Hours",
+  "hours": [
+    { "label": "Residential", "value": "9:00 AM - 8:00 PM (or as late as 9:00 PM during holidays)" },
+    { "label": "Business", "value": "9:00 AM - 6:00 PM" },
+    { "label": "Funeral", "value": "Delivery will occur before requested time of service" }
+  ]
+}

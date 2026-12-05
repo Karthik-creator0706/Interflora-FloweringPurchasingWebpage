@@ -1,0 +1,196 @@
+{
+  "slug": "fathers-day",
+  "file": "Fathers Day.html",
+  "template": "category",
+  "title": "Father's Day Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Father’s Day",
+      "href": null
+    }
+  ],
+  "heading": "Father's Day Gifts",
+  "intro": "As June rolls around, it's time to begin looking for the perfect Father's Day gifts. At Proflowers, we provide Father's Day gift delivery so you can send your dad a thoughtful present on his special day.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Make it a celebration to remember"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we have a plethora of Father's Day gifts that are perfect for any of the important men in your life. We even have same day Father's Day gifts you can send to your dad if time caught you by surprise. Get a Father's Day gift delivered from Proflowers today to make it a celebration to remember."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Father’s Day Gifts FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What is the best Father's Day delivery gift to send?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The best gifts for Father's Day are ones that come from the heart. Sure, your dad may say he has everything he needs, but that doesn't mean you should leave him empty-handed on this special day commemorating his love and care for raising his children. Here’s our round-up of the best gifts you can send to the dad in your life this Father's Day:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Father's Day gift baskets, such as our Meat & Cheese Charcuterie Gift Crate and Belgian Chocolate Deluxe Gift Basket.",
+        "Father's Day food gifts, such as our decadent Belgian Chocolate Sandwich Cookies or chocolate-covered pretzel assortment.",
+        "Father's Day flowers and plants, such as a bouquet of lilies and irises or a potted tropical peace lily that will add a pop of color to his desk."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter what Father's Day delivery gift idea you go with, he's sure to appreciate your thoughtful gesture. At Proflowers, we specialize in Father's Day delivery, so you can surprise dad with a one-of-a-kind Father's Day gift, whether that be an edible arrangement like our chocolate-covered strawberries or a present he can cherish for years to come like our elegant Juniper Bonsai Tree."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are no set rules when it comes to Father's Day gifts. Check out our extensive range of Father's Day gift ideas to find something unique for your dad."
+    },
+    {
+      "type": "subheading",
+      "text": "Do you send flowers on Father's Day?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! Flowers are one of the most versatile gifts you can send someone. At Proflowers, we're confident you'll find the perfect flowers for your dad. Who doesn't love receiving a fresh floral arrangement on a special occasion? Surprise your dad, husband, or father-in-law this year and brighten up their home with delicious smelling, fresh, and locally sourced flowers."
+    },
+    {
+      "type": "subheading",
+      "text": "We recommend incorporating his favorite colors into a flower arrangement to personalize it. For example, our Clear Skies bouquet is a winning choice if he loves blue, featuring hydrangea blooms and vibrant blue belladonna delphinium. And why not pair your Father's Day flowers with something unique to make it an extra special Father's Day gift this year?"
+    },
+    {
+      "type": "subheading",
+      "text": "Do plants make a good Father's Day gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to Father's Day flowers, plants are another excellent choice for a special and thoughtful gift. While each one has different meanings, giving a plant as a gift shows you care, and plants are also known as an excellent way to wish someone luck."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our selections include both indoor and outdoor plants -- such as our simple and easy-to-care-for succulents, which are great if your dad doesn't have a large garden. Or our stunning Majesty Palm, which can add tropical elegance to any room in the house. Whether your father loves to garden or is a novice, we've got plenty of options for you to choose from this Father's Day."
+    },
+    {
+      "type": "subheading",
+      "text": "Can your Father's Day gifts be delivered on time for Father's Day?"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we offer same day Father's Day gift delivery on select items to ensure your gift arrives in time for the special day. Rest assured that if you purchase a gift with us, it'll arrive on time for your dad, husband, or father-in-law. Order online today to organize your Father's Day gift basket delivery."
+    },
+    {
+      "type": "paragraph",
+      "text": "We work with local florists to ensure the flowers you send are super fresh when they arrive. And we can organize delivery to a range of different places, including homes or offices."
+    },
+    {
+      "type": "subheading",
+      "text": "How do I choose a Father's Day gift delivery that's special?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The best way to make Father's Day special is by showing the patriarch of your family just how special he is to you. Showing the love and admiration you have for your dad depends on his interests. Does he like exploring the great outdoors? Take him on a hike or to a local lake for a day of fishing. Or, does he prefer something quaint and relaxed? If so, take him out to lunch or dinner at his favorite restaurant. Other ideas to make Father's Day special include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bringing him breakfast in bed",
+        "Giving him a day off from household chores",
+        "Washing his car",
+        "Setting up a backyard BBQ"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to showing your dad how special he is, the possibilities are endless. However, don't forget that the perfect present can go a long way."
+    }
+  ],
+  "productIds": [
+    "fathers-day-1",
+    "fathers-day-2",
+    "fathers-day-3",
+    "fathers-day-4",
+    "fathers-day-5",
+    "fathers-day-6",
+    "fathers-day-7",
+    "fathers-day-8",
+    "fathers-day-9",
+    "fathers-day-10",
+    "fathers-day-11",
+    "fathers-day-12",
+    "fathers-day-13",
+    "fathers-day-14",
+    "fathers-day-15",
+    "fathers-day-16",
+    "fathers-day-17",
+    "fathers-day-18",
+    "fathers-day-19",
+    "fathers-day-20",
+    "fathers-day-21",
+    "fathers-day-22",
+    "fathers-day-23",
+    "fathers-day-24"
+  ]
+}

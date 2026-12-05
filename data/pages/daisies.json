@@ -1,0 +1,126 @@
+{
+  "slug": "daisies",
+  "file": "Daisies.html",
+  "template": "category",
+  "title": "Daisies and Daisy Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Daisies",
+      "href": null
+    }
+  ],
+  "heading": "Daisies and Daisy Bouquets",
+  "intro": "Sweet yet simple, daisies bring smiles for days! These gorgeous flowers make a subtle statement in any bouquet they’re placed in, with their iconic petal shape and accented center. For the perfect way to brighten their mood, send them a gorgeous bouquet of daisies today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Send Daisy Flower Bouquets to their Door"
+    },
+    {
+      "type": "paragraph",
+      "text": "Make their daisy with a whole bouquet of these gorgeous beauties. There’s something about this sweet bloom that just radiates happiness. It may be their bright colors or how these sun-kissed blooms always put their best petal forward. Daisy flowers bring a smile to everyone’s face as soon as they arrive at their doorstep, home, or office. The best way to brighten someone’s day is with our collection of daisies online."
+    },
+    {
+      "type": "subheading",
+      "text": "Make Them Happy with a Daisy Bouquet"
+    },
+    {
+      "type": "paragraph",
+      "text": "Like most flowers, daisy bouquets have different meanings based on their unique colors. The shared meaning among all daisy flower is innocence, purity, and true love. This flower has such a powerful impact, its move from the blooming gardens to our vocabulary, with daisy flower saying like “oppy daisy” or “whoops-a-daisy” when someone makes a mistake or trips up."
+    },
+    {
+      "type": "subheading",
+      "text": "Daisy Bouquets Delivered"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unsure what bouquet to send them? We have a vast collection of daisies for sale, so there’s plenty of options to choose from to find their favorite bouquet. If they like everything colorful, pick out a bouquet of bright and bold gerbera daisies to delight them. If they love an array of texture, our mixed daisy bouquets come with plenty of blooms that complement each other. Daisy may be their favorite flower, and who can blame them?! Get a bouquet of daisies delivered right to their door to make it super special. For occasions like birthday, anniversaries, and everything in between, send a thoughtful gesture with a daisy bouquet from Proflowers."
+    }
+  ],
+  "productIds": [
+    "daisies-1",
+    "daisies-2",
+    "daisies-3",
+    "daisies-4",
+    "daisies-5",
+    "daisies-6",
+    "daisies-7",
+    "daisies-8",
+    "daisies-9",
+    "daisies-10",
+    "daisies-11",
+    "daisies-12",
+    "daisies-13",
+    "daisies-14",
+    "daisies-15",
+    "daisies-16",
+    "daisies-17",
+    "daisies-18",
+    "daisies-19",
+    "daisies-20",
+    "daisies-21",
+    "daisies-22",
+    "daisies-23",
+    "daisies-24"
+  ]
+}

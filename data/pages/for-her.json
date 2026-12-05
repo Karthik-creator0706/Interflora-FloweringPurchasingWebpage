@@ -1,0 +1,118 @@
+{
+  "slug": "for-her",
+  "file": "For Her.html",
+  "template": "category",
+  "title": "Birthday Gift Delivery for Her",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Gifts for Her",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Gift Delivery for Her",
+  "intro": "Order perfect birthday gifts for her fast! Proflowers’ unique products for women range from caring and platonic to slightly sensual, and all are loving. When the best presents materialize right at your door, why bother with the mall or downtown? Order today for delivery nationwide!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Birthday Gift Ideas for Her"
+    },
+    {
+      "type": "paragraph",
+      "text": "Get meaningful birthday delivery gifts for her from Proflowers’ extensive selection of spa kits, floral bouquets and tasty gourmet desserts. Shop our unique birthday gift ideas to make your wife, mom or best friend’s birthday a memorable one. Send flowers for your daughter's birthday or choose from elegant jewelry, premium fresh fruit and coffee or tea gift baskets. Don’t struggle to find the perfect birthday gift for your wife, when Proflowers has all kinds of options to spark your creativity. Who can resist our mouthwatering hand-dipped strawberries? Pair them with a bouquet of multi-colored roses to make her birthday truly special."
+    },
+    {
+      "type": "paragraph",
+      "text": "We have put together all kinds of incredible birthday gift ideas for her. From colorful bouquets of her favorite flowers to delicious chocolate treats and relaxing spa baskets, Proflowers will turn you into a gifting hero with thoughtful birthday flowers for mom. Don't be the one that forgot your girlfriend's birthday either! Shop surprise gifts for girlfriends that can be delivered straight to her house. Browse Proflowers’ variety of gifts for her birthday and get the best presents shipped in minutes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Don’t give the same old thing again this year; not when you can give unique birthday gifts for her from Proflowers. Birthday plants are a wonderful unique birthday gift option to quickly spruce up a home or office and deliver beauty to a space month after month. Know a coffee lover? Treat her to a gift basket filled with high quality Starbucks coffee. Show your love with beautiful romantic gifts for her like engraved keepsakes, jewelry or extravagant bouquets that say exactly what’s in your heart."
+    }
+  ],
+  "productIds": [
+    "for-her-1",
+    "for-her-2",
+    "for-her-3",
+    "for-her-4",
+    "for-her-5",
+    "for-her-6",
+    "for-her-7",
+    "for-her-8",
+    "for-her-9",
+    "for-her-10",
+    "for-her-11",
+    "for-her-12",
+    "for-her-13",
+    "for-her-14",
+    "for-her-15",
+    "for-her-16",
+    "for-her-17",
+    "for-her-18",
+    "for-her-19",
+    "for-her-20",
+    "for-her-21",
+    "for-her-22",
+    "for-her-23",
+    "for-her-24"
+  ]
+}

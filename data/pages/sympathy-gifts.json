@@ -1,0 +1,160 @@
+{
+  "slug": "sympathy-gifts",
+  "file": "Sympathy Gifts.html",
+  "template": "category",
+  "title": "Sympathy Gifts: Condolence and Remembrance Gifts Delivered",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Sympathy Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Sympathy Gifts: Condolence and Remembrance Gifts Delivered",
+  "intro": "Sympathy gifts are hardly ever simple. Our selection of sympathy gifts includes everything from gorgeous arrangements and sprays to gift baskets specially made to show your support for those you love.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Sympathy Gifts FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What is an appropriate sympathy gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The right sympathy gift should not only bring a little light into a loved one’s day, but also honor the person that you lost. Sympathy plants make for a beautiful and long-lasting testament to those who have recently passed; succulents and lilies are low-maintenance, yet stunning choices. Or, select a sympathy gift basket filled with healthy snacks as well as a few indulgent treats to show your support for grieving loved ones. Don’t forget to leave a thoughtful note and check in on them from time to time!"
+    },
+    {
+      "type": "subheading",
+      "text": "What can you send besides flowers for sympathy?"
+    },
+    {
+      "type": "paragraph",
+      "text": "While flowers are beautifully traditional bereavement gifts, there are plenty of other options to choose from, including:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sympathy plants: Lasting longer than standard funeral flowers, sympathy plants serve as a gorgeous gift to honor the memory of a loved one. Succulents, flowering plants, and house plants are a few of the options available in our inventory.",
+        "Gift baskets: Continuing through the motions of life after losing someone can be difficult. Everything from eating to relaxing seems to feel like a task too big to handle; make it easy on your loved ones with our selection of sorry for your loss gifts. Choose from spa and Starbucks baskets to fruit, cheese, meat, and gourmet-filled goodies."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "What is a good remembrance gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Remembrance gifts are a meaningful way to celebrate the life and memories of your loved one, but choosing one gift to sum up a lifetime worth of emotions isn’t easy to do. At Proflowers, we do our best to curate beautiful flowers and gifts to help you convey the right message. Some of the best remembrance gifts we have to offer include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sympathy flowers — same-day sympathy flowers available",
+        "Funeral sprays",
+        "Gift baskets",
+        "Sympathy plants"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "What are examples of condolences messages?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Along with your sympathy gift delivery, you’ll also want to include a heartfelt message extending your condolences. Finding the right words can be difficult to do, but it’s important to speak from the heart. Here are a few examples of condolences messages to get you started:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "“I am so sorry for your loss”",
+        "“With deepest sympathy as you remember (Name)”",
+        "“Please accept our warmest condolences”",
+        "“Sending you love and support”"
+      ]
+    }
+  ],
+  "productIds": [
+    "sympathy-gifts-1",
+    "sympathy-gifts-2",
+    "sympathy-gifts-3",
+    "sympathy-gifts-4",
+    "sympathy-gifts-5",
+    "sympathy-gifts-6",
+    "sympathy-gifts-7",
+    "sympathy-gifts-8",
+    "sympathy-gifts-9",
+    "sympathy-gifts-10",
+    "sympathy-gifts-11",
+    "sympathy-gifts-12",
+    "sympathy-gifts-13",
+    "sympathy-gifts-14",
+    "sympathy-gifts-15",
+    "sympathy-gifts-16",
+    "sympathy-gifts-17",
+    "sympathy-gifts-18",
+    "sympathy-gifts-19",
+    "sympathy-gifts-20"
+  ]
+}

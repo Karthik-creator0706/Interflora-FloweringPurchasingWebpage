@@ -1,0 +1,146 @@
+{
+  "slug": "funeral-flowers",
+  "file": "Funeral Flowers.html",
+  "template": "category",
+  "title": "Funeral Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Funeral Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Funeral Flowers",
+  "intro": "Losing someone you love isn’t easy. And though sending funeral flowers or having arrangements made for the funeral or memorial service doesn’t make it easier, they make the ceremony more beautiful and can help bring comfort to those that are grieving. Let us at Proflowers help you make this difficult time a little easier to navigate and bear. We make sending a funeral flower delivery as simple as possible.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Funeral Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What are appropriate funeral flowers to send?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are plenty of respectful, appropriate, and stunning flowers to choose from for a funeral. Some common choices are funeral roses, lilies, carnations, and daisies. But if the person that passed loved chrysanthemums or orchids, those are great choices as well. Don't be afraid to choose the flower that you think best represents them, their life, and what they found beauty in. For instance, if the deceased loved yellow roses in life, sending such a bouquet is perfectly appropriate."
+    },
+    {
+      "type": "subheading",
+      "text": "What color flowers should you use in a funeral bouquet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "With each individual funeral, memorial service, and celebration of life being so unique, there is an equally special color of flower to match. For more traditional services, white bouquets and funeral sprays are a choice that is bound to bring feelings of hope, comfort, and peace. For more vivacious celebrations of life, pinks, reds, and yellows will fit the mood of the occasion and remind the guests of the beautiful and bright life that was led. When it comes to sending sympathy flowers, much depends on how the person wanted to be remembered."
+    },
+    {
+      "type": "subheading",
+      "text": "When someone passes should I send funeral flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Since we at Proflowers have been in the flower business for so long, we know the comfort and thoughtfulness that comes with the gesture of sending flowers for the loss of a loved one. It is a great way to celebrate their life and to also console those that are mourning. Sending bouquets, sprays, plants, or funeral wreaths brings comfort and light during dark, difficult times."
+    },
+    {
+      "type": "subheading",
+      "text": "Along with funeral flowers arrangements, what are other ways to honor someone who has passed?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though flowers are our first choice, there are so many ways to honor someone that has passed. Planting a tree in their memory or donating to a charity of their choosing are both special ways to help their memory live on through life and through helping others."
+    },
+    {
+      "type": "subheading",
+      "text": "Send flowers for funeral delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "Browse our Sympathy Collection to view a wide range of floral arrangements suitable for funerals or sympathy flowers. We also offer sympathy gifts, remembrance, and condolence gifts for delivery. Send a sympathy plant to offer comfort. Your kindness at this difficult time will be appreciated. That’s true whether the deceased was a family member, friend, neighbor, or business associate."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes, you may not find out until the day of the funeral that someone you know has died. It is not too late to send a same-day funeral flowers delivery to the funeral home. If you find out about the death after the funeral, sending sympathy flowers to the bereaved is a thoughtful gesture. It is often hard to find the right words to say after someone dies. A simple “I’m so sorry for your loss,” is all a grieving family needs to hear. Sending funeral or sympathy flowers lets the family know they are in your thoughts and prayers."
+    }
+  ],
+  "productIds": [
+    "funeral-flowers-1",
+    "funeral-flowers-2",
+    "funeral-flowers-3",
+    "funeral-flowers-4",
+    "funeral-flowers-5",
+    "funeral-flowers-6",
+    "funeral-flowers-7",
+    "funeral-flowers-8",
+    "funeral-flowers-9",
+    "funeral-flowers-10",
+    "funeral-flowers-11",
+    "funeral-flowers-12",
+    "funeral-flowers-13",
+    "funeral-flowers-14",
+    "funeral-flowers-15",
+    "funeral-flowers-16",
+    "funeral-flowers-17",
+    "funeral-flowers-18",
+    "funeral-flowers-19"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "pride-month",
+  "file": "Pride Month.html",
+  "template": "category",
+  "title": "Celebrate Pride with Flowers and Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Pride Month",
+      "href": null
+    }
+  ],
+  "heading": "Celebrate Pride with Flowers and Gifts",
+  "intro": "Share your pride with the world and celebrate all LGBTQ+ identities with an array of stunning floral arrangements from Proflowers. Whether you’re looking for colorful floral creations, perfect potted plants, gorgeous gift baskets or delicious sweets and treats, you can find your perfect Pride gifts online and get them delivered right to your home all month long. Let creativity take the reins when shopping for Pride gifts online by mixing and matching florals that speak to you—the only rules are that there are no rules!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "pride-month-1",
+    "pride-month-2",
+    "pride-month-3",
+    "pride-month-4",
+    "pride-month-5",
+    "pride-month-6",
+    "pride-month-7",
+    "pride-month-8",
+    "pride-month-9",
+    "pride-month-10",
+    "pride-month-11",
+    "pride-month-12",
+    "pride-month-13",
+    "pride-month-14",
+    "pride-month-15",
+    "pride-month-16",
+    "pride-month-17",
+    "pride-month-18",
+    "pride-month-19",
+    "pride-month-20",
+    "pride-month-21",
+    "pride-month-22",
+    "pride-month-23",
+    "pride-month-24"
+  ]
+}

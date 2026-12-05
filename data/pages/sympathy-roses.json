@@ -1,0 +1,114 @@
+{
+  "slug": "sympathy-roses",
+  "file": "Sympathy Roses.html",
+  "template": "category",
+  "title": "Sympathy Roses",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Sympathy Roses",
+      "href": null
+    }
+  ],
+  "heading": "Sympathy Roses",
+  "intro": "Sympathy roses convey the deepest respect for those passed away. The peaceful serenity of white roses are unmatched, making them the traditional flower of choice for funerals, tributes, and chapel ceremonies for decades.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Giving Sympathy Roses"
+    },
+    {
+      "type": "paragraph",
+      "text": "Knowing what to do following the loss of a loved one is hard. One small gesture that makes a big impact is to send a beautiful flower arrangement to let the loved ones know you are thinking of them. Choosing what type of flowers to send is easy when you shop Proflowers first. We offer a wonderful variety of elegant and tasteful sympathy arrangements, including roses. One might think it’s unusual to send sympathy roses in times of grief; however, history and statistics from large flower wholesalers show that yellow, white and red roses, which stand for friendship, peace/innocence, and love respectfully, are the most commonly bought color sympathy roses delivered to saddened loved ones in the U.S."
+    },
+    {
+      "type": "paragraph",
+      "text": "The most popular use for a single sympathy rose is actually during a funeral ceremony. Those in mourning buy a sympathy rose and place it in the casket. Of course, there doesn’t have to be a death in the family to buy or deliver a sympathy rose bouquet, a sympathy rose bush or even a detailed multi-colored rose arrangement. Many occasions cause grief and sadness: a severely ill friend, the loss of a pet, a tough divorce, or the more and more common reason -- job loss."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sympathy rose colors are actually fun to research and learn about, so if you’re sending or delivering a vase with different sympathy rose colors, try to change it up a bit and personalize it for your recipient. For example, you could send sympathy rose colors in a bouquet including: peach (to show sincerity), white (to represent purity), yellow (to represent friendship and caring), and maybe throw some red roses in. The latter are often associated with love, but sending red sympathy rose colors along with the others represents courage and respect as well."
+    }
+  ],
+  "productIds": [
+    "sympathy-roses-1",
+    "sympathy-roses-2",
+    "sympathy-roses-3",
+    "sympathy-roses-4",
+    "sympathy-roses-5",
+    "sympathy-roses-6",
+    "sympathy-roses-7",
+    "sympathy-roses-8",
+    "sympathy-roses-9",
+    "sympathy-roses-10",
+    "sympathy-roses-11",
+    "sympathy-roses-12",
+    "sympathy-roses-13",
+    "sympathy-roses-14",
+    "sympathy-roses-15",
+    "sympathy-roses-16",
+    "sympathy-roses-17",
+    "sympathy-roses-18",
+    "sympathy-roses-19",
+    "sympathy-roses-20"
+  ]
+}

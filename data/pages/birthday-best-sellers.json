@@ -1,0 +1,122 @@
+{
+  "slug": "birthday-best-sellers",
+  "file": "Birthday Best Sellers.html",
+  "template": "category",
+  "title": "Birthday Best Sellers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Best Sellers",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Best Sellers",
+  "intro": "Festive and fabulous! Nothing wows more than a delivery of best selling birthday flowers to surprise your special someone. Commemorate your favorite birthday honoree with a stunning selection from our joyful best selling birthday bouquets - a remarkable way to make an unforgettable day!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Show Stopping Style with our Best Selling Birthday Flowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bright and bold or soft or subtle, Proflowers offers a beautiful array of best selling birthday flowers with breathtaking options perfect for anyone’s personal style. Celebrating with sophistication? Elevate your birthday dinner with an elegant centerpiece featuring one of our best selling birthday bouquets of roses. Partying with a picnic in the park? Add some Simple Charm with peach spray roses and lavender cushion pompons. Or honor your fun and quirky friend with our Unicorn Roses that are nothing short of magical!"
+    },
+    {
+      "type": "subheading",
+      "text": "Say it with Flowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Happy B-day! HBD! Let’s party! There are many ways to say Happy Birthday, but nothing says it quite as beautifully as our spectacular best selling birthday flowers. Orange roses exude the true essence of birthday, symbolizing life, energy and passion. While, sunflowers connote vitality and happiness. Send love and adoration with a delightful mix of pink and purple freshly cut blooms, or deliver warm wishes right to their door with a best selling birthday bouquet with bright orange lilies. Say it all with a colorful 21st birthday bouquet from Proflowers, and you’ll be sure to leave them speechless."
+    },
+    {
+      "type": "subheading",
+      "text": "Gifts for All of the Senses"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flowers and chocolate go together like cake and ice cream. Make them feel special with a full sensory experience by pairing one of our brilliant best selling aromatic arrangements with a delightful gift from Proflowers. Get the party started with Time to Celebrate Dipped Strawberries or blow out the candles with a Mrs. Fields ® Happy Birthday Cookie Cake. Speaking of candles, Proflowers has partnered with Homesick to offer celebratory candles - the perfect addition to any best selling birthday bouquet to carry the special occasion well beyond just one day a year. Order a Proflowers gift basket along with one of our best selling birthday bouquets, and they will be singing your praises!"
+    }
+  ],
+  "productIds": [
+    "birthday-best-sellers-1",
+    "birthday-best-sellers-2",
+    "birthday-best-sellers-3",
+    "birthday-best-sellers-4",
+    "birthday-best-sellers-5",
+    "birthday-best-sellers-6",
+    "birthday-best-sellers-7",
+    "birthday-best-sellers-8",
+    "birthday-best-sellers-9",
+    "birthday-best-sellers-10",
+    "birthday-best-sellers-11",
+    "birthday-best-sellers-12",
+    "birthday-best-sellers-13",
+    "birthday-best-sellers-14",
+    "birthday-best-sellers-15",
+    "birthday-best-sellers-16",
+    "birthday-best-sellers-17",
+    "birthday-best-sellers-18",
+    "birthday-best-sellers-19",
+    "birthday-best-sellers-20"
+  ]
+}

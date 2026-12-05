@@ -1,0 +1,185 @@
+{
+  "slug": "same-day-delivery",
+  "file": "Same Day Delivery.html",
+  "template": "category",
+  "title": "Same Day Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Same Day Flower Delivery",
+      "href": null
+    }
+  ],
+  "heading": "Same Day Delivery",
+  "intro": "With Proflowers, sending same-day flowers has never been easier! We've all been there — you're driving to work and realize that you forgot a special occasion. If that sounds familiar, don't worry — we offer same-day flower delivery throughout the U.S. on many of our arrangements. That means that — the next time you're scrambling and wondering, “Where can I order flowers near me?” — you can come to Proflowers, choose the perfect bouquet and let us handle the rest. By sending your loved ones a radiant and fresh bouquet of flowers delivered right to their doorstep, you won't have to worry about those pesky forgotten birthdays and anniversaries!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Same Day Flower Delivery You Can Count On"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shop all flowers to view our complete selection, and find the perfect bouquet or floral arrangement for your purposes. A rose delivery suits almost any occasion and is sure to bring happiness to the recipient! Everyone admires and appreciates a rose bouquet. For more somber occasions, choose the right sympathy flowers to send to the home or office of someone who has recently suffered a loss. No matter the occasion or recipient, you can score same-day flower delivery with ease when you shop with Proflowers."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Same Day Flower Delivery FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "How Much Do Proflowers Online Flower Delivery Services Cost?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Within the United States, our specialty gifts, flowers, and plants can be shipped with FedEx®, UPS®, USPS®, or even be delivered by local florists in your recipient's area. Standard shipping and delivery charges start as low as $19.99, though prices may vary by delivery location, shipping time, or calendar day. Delivery is available Monday through Saturday, with Sunday delivery available in select areas."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I do same-day flower delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "With Proflowers, you definitely can! We offer same-day options on a variety of our most popular and beloved bouquets, and deliver flowers every day of the week. So, no matter when you need a gorgeous flower bouquet sent to your loved on's door, we've got you covered."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes, it's not a matter of forgetting but just learning about a birthday or other significant milestone. If you're wondering how you can help celebrate an occasion you just learned about, same-day flower delivery is the answer! Giving flowers is a kind gesture that is always appreciated. Because of our expert delivery and logistics system, we make same-day or next-day flowers easy so you don't have to worry, even when you're running late on your order."
+    },
+    {
+      "type": "subheading",
+      "text": "How long will same-day delivery flowers usually take?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flower delivery with Proflowers can take anywhere from a couple of days to a couple of hours depending on the delivery option you choose! We offer scheduled delivery that you can plan ahead of time. If you know your best friend's birthday is coming up, and you want to deliver a vibrant bouquet to her doorstep, you can schedule the delivery for that day and then sit back and relax. However, we know that planning ahead isn't always an option. If you find yourself in need of a last-minute flower delivery, know that with Proflowers, it's easy. Simply select one of the many gorgeous blooms we offer for same-day service. Breathe a sigh of relief knowing that the thank you flowers, birthday bouquet or \"just because\" treat will be sent to your recipient's doorstep fresh, gorgeous and like you'd planned it weeks in advance! (We won't tell if you don't!)"
+    },
+    {
+      "type": "subheading",
+      "text": "Will my same-day delivery flowers arrive safely?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! When you order flowers for same-day delivery from Proflowers, we're always sure to have your flowers arrive safely. As with any order on our website, we take the necessary steps to make sure your purchase stays in pristine condition as it travels from the florist to your doorstep. You can rest assured knowing your gift is in good hands. And, if for some reason you're not satisfied with the condition your flowers are in when they arrive, then you can take advantage of our satisfaction guarantee. Just contact us, and we'll be happy to replace your item or refund your money."
+    },
+    {
+      "type": "subheading",
+      "text": "Who should I send a same-day flower delivery to?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Truthfully, you can send flowers to anyone you choose for any reason! Surprise your significant other with a bouquet of thinking of you flowers. Make your friend's day by sending them a gourmet gift basket. Sending flowers is a great way to show someone you care about them — and just about everyone can appreciate a gesture like that."
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you want to send flowers as a romantic gesture, a friendly surprise or to celebrate a particular event, we have you covered. We offer expedited shipping and delivery on a wide selection of unique arrangements."
+    },
+    {
+      "type": "subheading",
+      "text": "What occasions should I send same day flowers for?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flowers are appropriate for a variety of different occasions! For example, here are a few situations where same-day flowers would be called for:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Get your significant other a last-minute anniversary gift. Popular romantic flower choices include pink bouquets, red rose bouquets and other lovely arrangements.",
+        "Console someone who's just suffered a sudden loss. Send sympathy flowers their way to show you care, and brighten up their day during a dark time.",
+        "Celebrate the birth of a child. If someone close to you just gave birth, and you want to send congratulatory flowers, then flowers can make for a great option.",
+        "Suddenly realizing that it's someone's birthday. Flowers can save the day when you realize you forgot this important event!",
+        "A sudden realization that it's Valentine's Day, Easter or Mother's Day. Yes, it happens. No need for embarrassment. Send flowers today with Proflowers!"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "While these are all great occasions to gift a loved one some flowers, they are only a few examples. Whether you want to celebrate a birthday by sending birthday flowers, a holiday such as Thanksgiving or Christmas or something else, Proflowers is here for all of your flower delivery needs!"
+    }
+  ],
+  "productIds": [
+    "same-day-delivery-1",
+    "same-day-delivery-2",
+    "same-day-delivery-3",
+    "same-day-delivery-4",
+    "same-day-delivery-5",
+    "same-day-delivery-6",
+    "same-day-delivery-7",
+    "same-day-delivery-8",
+    "same-day-delivery-9",
+    "same-day-delivery-10",
+    "same-day-delivery-11",
+    "same-day-delivery-12",
+    "same-day-delivery-13",
+    "same-day-delivery-14",
+    "same-day-delivery-15",
+    "same-day-delivery-16",
+    "same-day-delivery-17",
+    "same-day-delivery-18",
+    "same-day-delivery-19",
+    "same-day-delivery-20",
+    "same-day-delivery-21",
+    "same-day-delivery-22",
+    "same-day-delivery-23",
+    "same-day-delivery-24"
+  ]
+}

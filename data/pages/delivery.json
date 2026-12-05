@@ -1,0 +1,44 @@
+{
+  "slug": "delivery",
+  "file": "Delivery.html",
+  "template": "content",
+  "title": "Delivery",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Delivery Policy"
+    },
+    {
+      "type": "list",
+      "items": [
+        "We deliver flowers, plants, and specialty gifts to almost 100% of the United States and Canada. We also deliver flowers, worldwide, to more than 125 countries across the globe. To place an international order, or for more specific information on the 125 countries we serve, please visit our International Shop.",
+        "In most areas of the United States and Canada, most orders placed as late as 2 p.m. in the recipient's time zone can be delivered that day (earlier times may apply to some areas and during holidays or weekends). Unfortunately, we cannot guarantee delivery at a specific time of day. Standard shipping and delivery charges start as low as $19.99, though prices may vary by delivery location, shipping time, or calendar day.",
+        "For residential deliveries, if the recipient is not available at the time of delivery, the delivery person may leave the floral arrangement for the recipient to retrieve when they return or attempt delivery the next day. During major holidays, deliveries may be made as late as 9 p.m. Please note: Florists may call the recipient to schedule delivery.",
+        "For business deliveries, if the business is closed or not accepting deliveries, delivery may be attempted the next business day. During holidays, deliveries may be attempted later than 5 p.m. Please note: Florists may call the recipient to schedule delivery.",
+        "For hospital deliveries, please make sure the recipient is still in the hospital before scheduling the delivery.",
+        "Please include apartment, unit, or room number in the delivery address, if applicable.",
+        "Funeral arrangements may require additional lead-time.",
+        "International deliveries require additional lead-time which varies on a country-by-country basis."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Shipments Delivered via UPS®, FedEx® and Other Carriers (“Third Party Carriers”) - Fresh Flowers, Plants, and Gifts"
+    },
+    {
+      "type": "list",
+      "items": [
+        "At this time, flowers, plants, and specialty gifts delivered by Third Party Carriers are only available for delivery in the United States. Delivery is available for most non-perishable products and some hearty plants Monday through Saturday. Sunday delivery may be available during select holidays.",
+        "Please include apartment, unit, or room number in the delivery address, if applicable. Deliveries to colleges, universities, and hospitals may take additional time.",
+        "Changes to delivery address information after the order has been shipped may result in a $10.00 charge.",
+        "A signature may not be required; the carrier may leave the package if no one is available to accept the delivery.",
+        "Orders may be delivered on or before the selected delivery date."
+      ]
+    }
+  ]
+}

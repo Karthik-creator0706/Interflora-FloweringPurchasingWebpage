@@ -1,0 +1,21 @@
+{
+  "slug": "search",
+  "file": "search.html",
+  "template": "search",
+  "title": "Search",
+  "heading": "Search",
+  "placeholder": "Search by color, flower, occasion",
+  "noResults": "No products found. Try one of the popular searches below.",
+  "groups": [
+    { "title": "Popular Searches", "links": [
+      { "label": "Roses", "href": "Roses.html" }, { "label": "Orchids", "href": "Orchids.html" },
+      { "label": "Peonies", "href": "Peonies.html" }, { "label": "Sunflowers", "href": "Sunflower.html" },
+      { "label": "Father's Day", "href": "Fathers Day.html" }, { "label": "Birthday", "href": "Birthday.html" },
+      { "label": "Get Well", "href": "Get Well.html" }, { "label": "Anniversary", "href": "Anniversary.html" } ] },
+    { "title": "Products by Color", "links": [
+      { "label": "Red", "href": "Red Flowers.html" }, { "label": "Yellow", "href": "Yellow Flowers.html" },
+      { "label": "Purple", "href": "Purple Flowers.html" }, { "label": "White", "href": "White Flowers.html" },
+      { "label": "Orange", "href": "Orange Flowers.html" }, { "label": "Blue", "href": "Blue Flowers.html" },
+      { "label": "Pink", "href": "Pink Flowers.html" }, { "label": "Multi", "href": "Mixed Flower.html" } ] }
+  ]
+}

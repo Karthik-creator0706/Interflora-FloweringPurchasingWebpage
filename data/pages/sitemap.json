@@ -1,0 +1,518 @@
+{
+  "slug": "sitemap",
+  "file": "Sitemap.html",
+  "template": "content",
+  "title": "Sitemap",
+  "breadcrumb": [],
+  "heading": "Sitemap",
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Flowers"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "All Flowers",
+          "href": "All Flowers.html"
+        },
+        {
+          "label": "Best Selling Flowers",
+          "href": "Best Selling Flowers.html"
+        },
+        {
+          "label": "Must-Have Modern Bouquets",
+          "href": "Must Have Modern Bouquets.html"
+        },
+        {
+          "label": "Starting at $50",
+          "href": "Budget Friendly Flowers.html"
+        },
+        {
+          "label": "Summer Flowers",
+          "href": "Summer Flowers.html"
+        },
+        {
+          "label": "Father's Day Flowers",
+          "href": "Fathers Day.html"
+        },
+        {
+          "label": "Same Day Delivery",
+          "href": "Same Day Delivery.html"
+        },
+        {
+          "label": "Local Florist Delivery",
+          "href": "Local Florist Delivery.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Popular Flowers"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Roses",
+          "href": "Roses.html"
+        },
+        {
+          "label": "Lilies",
+          "href": "Lilies.html"
+        },
+        {
+          "label": "Orchids",
+          "href": "Orchids.html"
+        },
+        {
+          "label": "Tulips",
+          "href": "Tulips.html"
+        },
+        {
+          "label": "Sunflowers",
+          "href": "Summer Flowers.html"
+        },
+        {
+          "label": "Tulips",
+          "href": "Tulips.html"
+        },
+        {
+          "label": "Daisies",
+          "href": "Daisies.html"
+        },
+        {
+          "label": "Hydrangeas",
+          "href": "Hydrangeas.html"
+        },
+        {
+          "label": "Mixed Flowers",
+          "href": "Mixed Flower.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Specialty Flowers"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Luxury Flowers",
+          "href": "Luxury Flowers.html"
+        },
+        {
+          "label": "Birthday Flowers",
+          "href": "Birthday Flowers.html"
+        },
+        {
+          "label": "Sympathy Flowers",
+          "href": "Sympathy Flowers.html"
+        },
+        {
+          "label": "Shop By Color",
+          "href": "Shop By Color.html"
+        },
+        {
+          "label": "Pink Flowers",
+          "href": "Pink Flowers.html"
+        },
+        {
+          "label": "Purple Flowers",
+          "href": "Purple Flowers.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Gifts"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "All Gifts",
+          "href": "All Gifts.html"
+        },
+        {
+          "label": "Chocolate Covered Strawberries",
+          "href": "Chocolate Covered Strawberries.html"
+        },
+        {
+          "label": "Cookies & Baked Goods",
+          "href": "Cookies Baked Goods.html"
+        },
+        {
+          "label": "Chocolates",
+          "href": "Chocolates.html"
+        },
+        {
+          "label": "Candy & Sweets",
+          "href": "Candy Sweets.html"
+        },
+        {
+          "label": "Gift Baskets",
+          "href": "Gift Baskets.html"
+        },
+        {
+          "label": "Bundles",
+          "href": "Bundles.html"
+        },
+        {
+          "label": "Teddy Bears",
+          "href": "Teddybear.html"
+        },
+        {
+          "label": "Fruit Baskets",
+          "href": "Fruitbasket.html"
+        },
+        {
+          "label": "Meat & Cheese",
+          "href": "Meat & Cheese.html"
+        },
+        {
+          "label": "Birthday Gifts",
+          "href": "Birthday Gifts.html"
+        },
+        {
+          "label": "Sympathy Gifts",
+          "href": "Sympathy Gifts.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Plants"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "All Plants",
+          "href": "All Plants.html"
+        },
+        {
+          "label": "Orchids",
+          "href": "Orchids.html"
+        },
+        {
+          "label": "Pink Flowers",
+          "href": "Pink Flowers.html"
+        },
+        {
+          "label": "Indoor Gardens",
+          "href": "Indoor Gardens.html"
+        },
+        {
+          "label": "Succulents",
+          "href": "Succulents.html"
+        },
+        {
+          "label": "House Plants",
+          "href": "House Plants.html"
+        },
+        {
+          "label": "Sympathy Plants",
+          "href": "Sympathy Plants.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Birthday"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Birthday Flowers",
+          "href": "Birthday Flowers.html"
+        },
+        {
+          "label": "Birthday Best Sellers",
+          "href": "Birthday Best Sellers.html"
+        },
+        {
+          "label": "Same Day Birthday",
+          "href": "Same Day Birthday.html"
+        },
+        {
+          "label": "All Birthday",
+          "href": "Birthday.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Birthday By Category"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Birthday Plants",
+          "href": "Birthday Plants.html"
+        },
+        {
+          "label": "Birthday Treats & Gifts",
+          "href": "Birthday Gifts Treats.html"
+        },
+        {
+          "label": "Birthday Gift Baskets",
+          "href": "Birthday Gift Baskets.html"
+        },
+        {
+          "label": "Birthday Bundles",
+          "href": "Birthday Bundles.html"
+        },
+        {
+          "label": "Birthday Roses",
+          "href": "Birthday Roses.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Birthday By Recipient"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "For Mom",
+          "href": "For Mom.html"
+        },
+        {
+          "label": "For Friend",
+          "href": "For Friend.html"
+        },
+        {
+          "label": "For Wife",
+          "href": "For Wife.html"
+        },
+        {
+          "label": "For Daughter",
+          "href": "For Daughter.html"
+        },
+        {
+          "label": "For Him",
+          "href": "For Him.html"
+        },
+        {
+          "label": "For Her",
+          "href": "For Her.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Sympathy"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Sympathy Flowers",
+          "href": "Sympathy Flowers.html"
+        },
+        {
+          "label": "Sympathy Plants",
+          "href": "Sympathy Plants.html"
+        },
+        {
+          "label": "Sympathy Gifts",
+          "href": "Sympathy Gifts.html"
+        },
+        {
+          "label": "Sympathy Roses",
+          "href": "Sympathy Roses.html"
+        },
+        {
+          "label": "All Sympathy",
+          "href": "All Sympathy.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Funeral & Service"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Funeral Flowers",
+          "href": "Funeral Flowers.html"
+        },
+        {
+          "label": "Funeral Wreaths & Sprays",
+          "href": "Funeral Wreaths Sprays.html"
+        },
+        {
+          "label": "Funeral Flower Sets",
+          "href": "Funeral Flower Sets.html"
+        },
+        {
+          "label": "Funeral Flower Baskets",
+          "href": "Funeral Flower Baskets.html"
+        },
+        {
+          "label": "Funeral Plants",
+          "href": "Funeral Plants.html"
+        },
+        {
+          "label": "All Funeral",
+          "href": "All Funeral.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Specialty Sympathy"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Memorial Plants",
+          "href": "Memorial Plants.html"
+        },
+        {
+          "label": "Pet Sympathy",
+          "href": "Pet Sympathy.html"
+        },
+        {
+          "label": "Same Day Sympathy Delivery",
+          "href": "Same Day Sympathy Delivery.html"
+        },
+        {
+          "label": "All Sympathy & Funeral",
+          "href": "All Sympathy.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Seasonal Occasions"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Graduation",
+          "href": "Graduation.html"
+        },
+        {
+          "label": "Pride Month (June)",
+          "href": "Pride Month.html"
+        },
+        {
+          "label": "Father's Day (6/15)",
+          "href": "Fathers Day.html"
+        },
+        {
+          "label": "Summer",
+          "href": "Summer Flowers.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Everyday Occasions"
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Anniversary",
+          "href": "Anniversary.html"
+        },
+        {
+          "label": "Baby",
+          "href": "Baby.html"
+        },
+        {
+          "label": "Birthday",
+          "href": "Birthday.html"
+        },
+        {
+          "label": "Thinking Of You",
+          "href": "Thinking Of You.html"
+        },
+        {
+          "label": "Congratulations",
+          "href": "Congratulations.html"
+        },
+        {
+          "label": "Engagement",
+          "href": "Engagement.html"
+        },
+        {
+          "label": "Friendship",
+          "href": "Friendship.html"
+        },
+        {
+          "label": "Get Well",
+          "href": "Get Well.html"
+        },
+        {
+          "label": "Good Luck",
+          "href": "Good Luck.html"
+        },
+        {
+          "label": "Holidays",
+          "href": "Holidays.html"
+        },
+        {
+          "label": "Thank You",
+          "href": "Thank You.html"
+        },
+        {
+          "label": "Housewarming",
+          "href": "Housewarming.html"
+        },
+        {
+          "label": "I'm Sorry",
+          "href": "Im Sorry.html"
+        },
+        {
+          "label": "Wedding Gifts",
+          "href": "Wedding Gifts.html"
+        },
+        {
+          "label": "Love & Romance",
+          "href": "Love Romance.html"
+        },
+        {
+          "label": "Retirement",
+          "href": "Retirement.html"
+        },
+        {
+          "label": "New Job",
+          "href": "New Job.html"
+        },
+        {
+          "label": "Sympathy",
+          "href": "All Sympathy.html"
+        }
+      ]
+    }
+  ]
+}

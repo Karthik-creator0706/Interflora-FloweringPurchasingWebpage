@@ -1,0 +1,102 @@
+{
+  "slug": "bundles",
+  "file": "Bundles.html",
+  "template": "category",
+  "title": "Flowers & Gift Bundles",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Flower & Gift Bundles",
+      "href": null
+    }
+  ],
+  "heading": "Flowers & Gift Bundles",
+  "intro": "If you are looking to wow someone for their birthday, anniversary, or some other occasion, look no further than Proflowers. We have a large selection of Flowers & Gift bundles to accommodate any budget or style.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Flowers & Gift Packages"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ordering one of our flower and gift packages is a perfect way to send a message to someone. Whether you want to send chocolates and roses to your sweetheart, or a bouquet of yellow and white daisies with a card to your daughter, Proflowers has a flower and gift combo for anyone. On top of our large selection of flowers and gifts we have nationwide delivery and same day shipping options so you never have to miss a big milestone or special day in someone’s life. Our florist network is vast and can deliver a flower and gift bundle the same day as your order if you really need a fast option or a big moment slipped your mind. No matter the occasion or the need, Proflowers makes it easy to send flowers and gifts so order your flowers and gifts online today!"
+    }
+  ],
+  "productIds": [
+    "bundles-1",
+    "bundles-2",
+    "bundles-3",
+    "bundles-4",
+    "bundles-5",
+    "bundles-6",
+    "bundles-7",
+    "bundles-8",
+    "bundles-9",
+    "bundles-10",
+    "bundles-11",
+    "bundles-12",
+    "bundles-13",
+    "bundles-14",
+    "bundles-15"
+  ]
+}

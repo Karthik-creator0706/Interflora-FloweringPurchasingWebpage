@@ -1,0 +1,117 @@
+{
+  "slug": "yellow-flowers",
+  "file": "Yellow Flowers.html",
+  "template": "category",
+  "title": "Yellow Flowers Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Yellow Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Yellow Flowers Delivery",
+  "intro": "The brilliance of yellow in a flowers bouquet is just the thing to lift one’s spirits, say “thank you” or “happy birthday”. Send what you want to say with a beautiful yellow flower bouquet from Proflowers.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Yellow Flowers from Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing says have a lovely day like a bouquet of flowers. Send fresh yellow flowers online from Proflowers selection of pretty bouquets and plants. A bouquet of cheerful yellow flowers makes a wonderful gift. Who wouldn’t love a dozen long-stemmed yellow roses surrounded by delicate white baby’s breath? Yellow lilies are long-stemmed, graceful and perfect for a tall glass vase. For a less formal gift, look for a yellow miniature rose plant in a pretty basket. Send yellow flower bouquets online from Proflowers and you’ll know that they will arrive fresh from the fields and ready to bloom."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another very popular flower is the yellow tulip. Nothing says spring quite as sweetly as a graceful bouquet of long-stemmed tulips. For a more dramatic touch, send tulips of all the same color. For a more casual gift, a bouquet of different colored tulips will brighten up almost any home or office."
+    },
+    {
+      "type": "paragraph",
+      "text": "You can count on Proflowers to deliver beautiful yellow flower plants that will delight just about anyone on their special day with easy online ordering. Did you know that Proflowers also has a huge selection of live plants and potted gardens? If someone you know loves the color blue and might enjoy nurturing a little potted garden, a blooming blue hyacinth plant would be perfect. You can also find blue hyacinth bulb gardens planted with pretty orange tulips for color contrast. Looking to buy yellow flower arrangements from a trusted floral retailer? Order online from Proflowers for fast, field fresh delivery across the U.S."
+    },
+    {
+      "type": "paragraph",
+      "text": "Celebrate the return of warm breezes and sunny days with gifts of brightly colored sunflowers, daisies, roses, carnations, lilies, gardenias and other popular spring flowers, delivered fresh from trusted ProFlowers growers. Our Alstroemeria bouquets mix yellow and orange lilies for a bright and summery arrangement. And don’t forget to order a pretty bouquet or flowering plant for yourself while you’re at it!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Delight a special someone with a gift of yellow daisies from Proflowers. Delivered fresh from the fields across the U.S. Order a bouquet today. Daisies are close cousins to sunflowers and the three most popular varieties are the Shasta daisy, African daisy and gerbera daisy. There are many meanings assigned to the gentle daisy - from innocence, simplicity and joy to happiness, good luck and new beginnings. Proflowers has a wide selection of daisies and other cheerful yellow flowers. When you send exotic yellow flowers from Proflowers, you know your gift will arrive fresh from the fields and ready to burst into bloom."
+    }
+  ],
+  "productIds": [
+    "yellow-flowers-1",
+    "yellow-flowers-2",
+    "yellow-flowers-3",
+    "yellow-flowers-4",
+    "yellow-flowers-5",
+    "yellow-flowers-6",
+    "yellow-flowers-7",
+    "yellow-flowers-8",
+    "yellow-flowers-9",
+    "yellow-flowers-10",
+    "yellow-flowers-11",
+    "yellow-flowers-12",
+    "yellow-flowers-13",
+    "yellow-flowers-14",
+    "yellow-flowers-15"
+  ]
+}

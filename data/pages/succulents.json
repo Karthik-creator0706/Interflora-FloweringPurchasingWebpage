@@ -1,0 +1,183 @@
+{
+  "slug": "succulents",
+  "file": "Succulents.html",
+  "template": "category",
+  "title": "Succulent Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Plants",
+      "href": "All Plants.html"
+    },
+    {
+      "label": "Succulent",
+      "href": null
+    }
+  ],
+  "heading": "Succulent Delivery",
+  "intro": "Add the fun flavor of the southwest when you send succulents to friends and loved ones. Unusual leaves and ruddy hues in succulents create conversation and engender gratitude in all hearts. As a bonus, they’re easy to care for and hard to kill! Delicate, yet striking air plants are the perfect choice for anyone as they thrive on just air, light, and water.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Succulent Frequently Asked Questions"
+    },
+    {
+      "type": "subheading",
+      "text": "How do you keep a succulent delivery alive?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There’s an art to keeping live succulents healthy indoors. While succulents are known to withstand extreme conditions and don’t require a lot of attention, if they’re not taken care of properly, you can end up with dead and wilting plants. To keep a succulent plant delivery thriving, think about their natural habitat: the desert. This means you should keep your succulents in direct sunlight, and provide them with enough water, but be careful not to overwater them. Just like all plants, succulents need room to breathe and grow. So, to create the perfect potted garden, give your succulent flower arrangements ample sunlight, water, and room."
+    },
+    {
+      "type": "subheading",
+      "text": "What are the benefits of sending a succulent arrangement delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A delivery of beautiful succulents is the perfect way to show someone how much you care about them. This is because succulents have many proven benefits! When you send succulents, have peace of mind knowing they have special powers, such as the ability to:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Clean and purify the air",
+        "Enhance memory",
+        "Add oxygen to the air",
+        "Increase pain tolerance",
+        "Improve focus",
+        "Help people breathe better"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Succulents make great office plants and home plants, as they improve the air quality around us, resulting in a better sense of clarity, focus, and peace."
+    },
+    {
+      "type": "subheading",
+      "text": "How often should a succulent be watered?"
+    },
+    {
+      "type": "paragraph",
+      "text": "As you now know, succulents are desert-dwellers, meaning they’re used to arid climates with little rain. However, in the desert, when it rains, it pours. What this means for your succulent arrangements is that they don’t need water all the time, like green plants, but when they do need water, they need a lot. Instead of watering your succulent Zen plants every few days with a trickle of water, wait until the soil becomes dry, and then some. Once the soil is bone dry, place your succulents in the sink or outside, and water them (a lot) until you see water coming out of the bottom of the planter. Then, wait a week or two and water your live succulents again."
+    },
+    {
+      "type": "subheading",
+      "text": "Can you gift succulents?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, of course! Succulents and air plants make excellent gifts. If you lack the time – or patience – to search for the best birthday or anniversary present, a succulent flower delivery is a terrific option. At Proflowers, you will find a huge selection of succulent arrangements in charming containers like terracotta pots and rustic wooden planters."
+    },
+    {
+      "type": "paragraph",
+      "text": "No green thumb is necessary when you send our low-maintenance succulents and bonsai trees that require minimal care. Said to bring fortune or good luck, money trees are a unique way to express gratitude, show thanks, or say congratulations! Plus, these small house plants are a great way to enhance a home’s Feng Shui, which brings harmony with the surrounding environment."
+    },
+    {
+      "type": "subheading",
+      "text": "Have succulent plants and arrangements delivered"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unique landscape of the southwest, with tumbleweeds rolling across airy deserts and ghost towns riddled with rattlesnakes and cacti, is something straight out of a movie. If you want to add some western flare to your home, succulent house plants will do the trick. Succulent flower arrangements are easy to care for, making them the perfect gift for a loved one or for yourself! At Proflowers, we have a variety of succulents online to choose from that will help add some desert vibes to any home."
+    },
+    {
+      "type": "subheading",
+      "text": "How to care for an air plant"
+    },
+    {
+      "type": "paragraph",
+      "text": "After receiving an air plant delivery, the next step is figuring out proper location and care. A member of the bromeliad family, air plants can thrive for several years – all without soil! As their name implies, air plants capture moisture and nutrients from the air around them, and are exceptionally easy to grow, whether in the home, office or backyard. Air plants love indirect sunlight, and prefer a moderately humid environment. Every 10 days or so, fill a bowl with lukewarm water and soak the air plant for a good half an hour. Then let it dry on a towel before placing it back in the container. Fertilization with water-dissolvable grains or an air plant foliar spray is not necessary, but can help deepen colors and improve growth. Air plants only need to be fertilized once a month during spring and summer months."
+    },
+    {
+      "type": "subheading",
+      "text": "Send beautiful, low maintenance succulent plants"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our potted succulents and gardening plants make it easy to enjoy nature's bounty throughout the year. Proflower’s Happy Home succulent arrangements are ideal gifts for the budding gardener, as is our Glow and Grow Desert, packed with non-GMO aloe seeds."
+    },
+    {
+      "type": "paragraph",
+      "text": "Whatever the occasion, a succulent plant delivery is sure to delight your loved one. They flaunt gorgeous foliage, are drought-tolerant, and make exceptional centerpieces. Succulents are perfect gift that continues to grow. Shop all plants at Proflowers at send a memorable gift they will love."
+    }
+  ],
+  "productIds": [
+    "succulents-1",
+    "succulents-2",
+    "succulents-3",
+    "succulents-4",
+    "succulents-5",
+    "succulents-6",
+    "succulents-7",
+    "succulents-8",
+    "succulents-9",
+    "succulents-10",
+    "succulents-11",
+    "succulents-12",
+    "succulents-13",
+    "succulents-14",
+    "succulents-15",
+    "succulents-16",
+    "succulents-17",
+    "succulents-18",
+    "succulents-19",
+    "succulents-20",
+    "succulents-21"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "birthday-gift-baskets",
+  "file": "Birthday Gift Baskets.html",
+  "template": "category",
+  "title": "Birthday Gift Baskets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Happy Birthday Gift Baskets",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Gift Baskets",
+  "intro": "Schedule a birthday basket delivery to surprise a friend or loved one on their special day. Choose from our selection of stunning gift baskets, which include sweet snacks, festive treats, plush gifts, and more!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Birthday Gift Baskets FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What birthday gift should I send instead of flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Birthday flowers are always a great way to wish someone well and show them some love on their big day. However, if you want to switch it up this year, schedule a birthday gift baskets delivery instead. Our collection includes a wide range of super-fun gift baskets that cater to different preferences and tastes. We also offer vibrant birthday plants that can brighten up any living space. Send a cheery plant to a family member or friend to add some beautiful greenery and life to their home."
+    },
+    {
+      "type": "subheading",
+      "text": "Will my birthday gift basket get delivered safely?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, we take every precaution to ensure your birthday gift basket arrives safe and sound. We handle every package with care, deliver every order right to your doorstep, and notify you when it’s arrived. Whether we’re dropping off a lovely arrangement of birthday roses or making a gourmet food delivery, you can rest assured that it will arrive where it’s supposed to in great condition. If, for some reason, you’re not satisfied with your order, feel free to reach out to us and we’ll gladly replace it or issue a refund."
+    },
+    {
+      "type": "subheading",
+      "text": "What is in a birthday gift basket delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have a variety of top-tier birthday gift baskets for her and him! If you know someone with a sweet tooth, send them a tin of cookies, an assortment of birthday cupcakes, Belgian chocolate dipped cake pops, or gourmet chocolates. If your friend is a caffeine fiend, send them one of our premium coffee gift boxes, packed with signature coffee blends and perfect snack pairings. We even offer a gourmet fruit basket stuffed with fresh fruits and other goodies! Looking for birthday gift baskets for him? Whatever his preferences, you’ll find the perfect gift basket that ticks all the right boxes."
+    },
+    {
+      "type": "subheading",
+      "text": "Gift Baskets and Flowers = The Perfect Birthday Combination"
+    },
+    {
+      "type": "paragraph",
+      "text": "What’s better than receiving a thoughtful birthday gift basket delivery? In our opinion, the only way to top this birthday gift is by including some fresh-cut flowers. Show your affection by sending a bouquet of cheerful sunflowers, or a mixed floral arrangement with daisies, roses, and lilies. Bright and colorful, our birthday flower arrangements are delivered at the peak of freshness and will be a wonderful addition to your gift basket surprise. At Proflowers, you will find a huge selection of blooms for the birthday boy or girl in your life."
+    },
+    {
+      "type": "paragraph",
+      "text": "Birthday gifts for her delivery can be ordered same day in many instances! Be sure to check out our birthday flowers for wife and birthday flowers for mom that will make them feel loved and appreciated."
+    },
+    {
+      "type": "subheading",
+      "text": "Birthday Gift Basket for Her Delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we pride ourselves on making timely and reliable deliveries. Whether sending birthday gifts for her, or for that special guy in your life, you can depend on us for unbeatable service. When you purchase birthday gift baskets with us, you won’t have to worry about your gift showing up late. We will always deliver on the date you select at checkout, and even offer same day delivery for certain gift baskets."
+    },
+    {
+      "type": "subheading",
+      "text": "Make Their Day Special with a Birthday Gift Basket Surprise"
+    },
+    {
+      "type": "paragraph",
+      "text": "Birthday gift baskets are a terrific way to let someone know how much they mean to you. Some of our unique gift items can even be hand-delivered by a local florist. If you're looking to put a smile on their face, or satisfy their sweet tooth, we have some birthday gift basket options that can be sent right to their doorstep. Our flowers, cookies, plush animals, chocolates, and savory treats are perfect for any birthday recipient, regardless of age."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you can't be there in person to celebrate their birthday, Proflowers has you covered. No matter how far away they live, you can count on our nationwide gift delivery service. Our customer service representatives are here for you 24 hours a day, and are ready to facilitate your purchase and delivery. Shop all birthday gifts today, and send the perfect basket or flower arrangement to show you care!"
+    }
+  ],
+  "productIds": [
+    "birthday-gift-baskets-1",
+    "birthday-gift-baskets-2",
+    "birthday-gift-baskets-3",
+    "birthday-gift-baskets-4",
+    "birthday-gift-baskets-5",
+    "birthday-gift-baskets-6",
+    "birthday-gift-baskets-7",
+    "birthday-gift-baskets-8",
+    "birthday-gift-baskets-9",
+    "birthday-gift-baskets-10",
+    "birthday-gift-baskets-11",
+    "birthday-gift-baskets-12",
+    "birthday-gift-baskets-13",
+    "birthday-gift-baskets-14",
+    "birthday-gift-baskets-15",
+    "birthday-gift-baskets-16",
+    "birthday-gift-baskets-17",
+    "birthday-gift-baskets-18",
+    "birthday-gift-baskets-19",
+    "birthday-gift-baskets-20"
+  ]
+}

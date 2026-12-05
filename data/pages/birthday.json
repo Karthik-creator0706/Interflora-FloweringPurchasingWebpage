@@ -1,0 +1,118 @@
+{
+  "slug": "birthday",
+  "file": "Birthday.html",
+  "template": "category",
+  "title": "Birthday Collection",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "All Birthday",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Collection",
+  "intro": "Sending birthday flowers is a special way to remind your family and friends how happy you are that they are in your life. Proflowers brilliant collection of Happy Birthday flowers are specially designed to celebrate the joy and delight of the special day and is sure to put a smile on any birthday boy or girl’s face!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Birthday Collection"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers’ birthday collection of blooms offers dozens of ways to say “happy birthday” with brightly colored fresh flowers. Our birthday collection features creatively crafted bouquets featuring romantic blends of different flowers, colors, and textures so you can find the perfect way to say happy birthday to your mom, best friend, daughter, or that special someone. Whether the birthday boy or girl likes traditional, romantic, wild, or whimsical, Proflowers’ birthday collection has it all. Each bouquet comes in a beautiful vase that has been carefully packaged by our team so it arrives perfectly ready for display. There’s no better way to celebrate another glorious year of life than by sending a fresh bouquet of birthday flowers, artfully designed and delivered by Proflowers."
+    },
+    {
+      "type": "subheading",
+      "text": "Birthday Gift Baskets and Treats"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your special delivery birthday surprise doesn’t have to end with flowers. Add an artistically designed birthday gift basket filled with yummy birthday treats to accompany their sunny bouquet of flowers. Choose the ultimate in chocolaty birthday love with a cuddly birthday teddy bear bearing gifts of decadent chocolate brownie pops, luscious strawberries hand-dipped in Belgian chocolate, and a personalized birthday card. Send a tin of Mrs. Field’s cookies, festively decorated chocolate strawberries, birthday cupcakes, cakepops, chocolate covered Oreos, or a giant Mrs. Field’s cookie cake. Proflowers’ birthday collection includes countless ways to say “happy birthday” in a deliciously memorable way and deliver birthday joy right their doorstep."
+    }
+  ],
+  "productIds": [
+    "birthday-1",
+    "birthday-2",
+    "birthday-3",
+    "birthday-4",
+    "birthday-5",
+    "birthday-6",
+    "birthday-7",
+    "birthday-8",
+    "birthday-9",
+    "birthday-10",
+    "birthday-11",
+    "birthday-12",
+    "birthday-13",
+    "birthday-14",
+    "birthday-15",
+    "birthday-16",
+    "birthday-17",
+    "birthday-18",
+    "birthday-19",
+    "birthday-20",
+    "birthday-21",
+    "birthday-22",
+    "birthday-23",
+    "birthday-24"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "all-sympathy",
+  "file": "All Sympathy.html",
+  "template": "category",
+  "title": "Sympathy Assortment",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "All Sympathy",
+      "href": null
+    }
+  ],
+  "heading": "Sympathy Assortment",
+  "intro": "From beautiful sympathy floral arrangements and potted plants to elegant gift baskets, Proflowers’ Sympathy Collection offers an assortment of lovely options for you to send a tasteful message of heartfelt condolences to a grieving loved one. We understand the importance of the moment. Our team of florists work masterfully and meticulously to deliver the very best on your behalf.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "What are Classic Sympathy Flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When someone passes, sympathy flowers are a loving way to show compassion to their family and friends. Making it easy for you to select and send, Proflowers has curated an exquisite Sympathy Collection online featuring classic sympathy flowers, such as orchids, roses, carnations and hydrangeas. By far the most popular sympathy flower is the white lily, as it symbolizes the innocence that has been restored to the soul of the departed. Choosing by color? White conveys spirituality, red embodies love and admiration, pink connotes grace and yellow speaks of friendship. Provide comfort and express your condolences with an Proflowers sympathy flower delivery to their home or office today."
+    },
+    {
+      "type": "subheading",
+      "text": "Show your Support with a Sympathy Gift"
+    },
+    {
+      "type": "paragraph",
+      "text": "Giving gifts is known to build connections and strengthen bonds. What better way to let someone know you are always there than with a thoughtful sympathy gift from Proflowers? A potted plant is a sympathy gift that delivers benefits well beyond the initial cheer-up when receiving it. For someone dealing with loss, caring for a potted plant can be therapeutic, helping to reduce depression, anxiety and stress. Flowering plants, such as our Sunshine & Joy Garden, can also boost mood and aid in relaxation. Proflowers' potted plants are a wonderful sympathy gift to allow the deceased's memory to live on."
+    },
+    {
+      "type": "paragraph",
+      "text": "Grief, along with the stress of handling funeral preparations and final affairs, can be taxing on a body. Proflowers' Sympathy Collection online also offers stunning gourmet food and spa gift baskets, the perfect reminder to take time for yourself to replenish and recharge."
+    },
+    {
+      "type": "subheading",
+      "text": "Same Day and International Delivery for Sympathy Flowers and Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "Timing can be everything when it comes to being there for a friend or family member mourning the loss of a loved one. Let them know you're by their side even when you can't be with a beautiful sympathy flower arrangement or sympathy gift with same day delivery. Need to send your sympathy flowers or gifts internationally? We can help you here as well."
+    }
+  ],
+  "productIds": [
+    "all-sympathy-1",
+    "all-sympathy-2",
+    "all-sympathy-3",
+    "all-sympathy-4",
+    "all-sympathy-5",
+    "all-sympathy-6",
+    "all-sympathy-7",
+    "all-sympathy-8",
+    "all-sympathy-9",
+    "all-sympathy-10",
+    "all-sympathy-11",
+    "all-sympathy-12",
+    "all-sympathy-13",
+    "all-sympathy-14",
+    "all-sympathy-15",
+    "all-sympathy-16",
+    "all-sympathy-17",
+    "all-sympathy-18",
+    "all-sympathy-19"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "funeral-flower-sets",
+  "file": "Funeral Flower Sets.html",
+  "template": "category",
+  "title": "Funeral Flower Sets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Funeral Flower Sets",
+      "href": null
+    }
+  ],
+  "heading": "Funeral Flower Sets",
+  "intro": "Funeral flower sets refer to arrangements or collections of flowers specifically designed for funeral services or to express condolences. These sets contain a variety of arrangements including bouquets, floor baskets, standing sprays, casket sprays, standing wreaths, and cremation adornments. These bundled arrangements vary in color and design depending on personal preference and cultural or religious customs.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "funeral-flower-sets-1",
+    "funeral-flower-sets-2",
+    "funeral-flower-sets-3",
+    "funeral-flower-sets-4",
+    "funeral-flower-sets-5",
+    "funeral-flower-sets-6",
+    "funeral-flower-sets-7",
+    "funeral-flower-sets-8",
+    "funeral-flower-sets-9",
+    "funeral-flower-sets-10"
+  ]
+}

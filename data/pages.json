@@ -1,0 +1,807 @@
+[
+  {
+    "slug": "about-interflora",
+    "file": "About Interflora.html",
+    "title": "About Interflora",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "affiliate-program",
+    "file": "Affiliate Program.html",
+    "title": "Affiliate Program",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "all-best-sellers",
+    "file": "All Best Sellers.html",
+    "title": "Interflora Best Sellers",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "all-flowers",
+    "file": "All Flowers.html",
+    "title": "Send Flowers",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "all-funeral",
+    "file": "All Funeral.html",
+    "title": "All Funeral and Memorial",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "all-gifts",
+    "file": "All Gifts.html",
+    "title": "Gifts for Every Occasion",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "all-plants",
+    "file": "All Plants.html",
+    "title": "All Plant Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "all-sympathy",
+    "file": "All Sympathy.html",
+    "title": "Sympathy Assortment",
+    "template": "category",
+    "productCount": 19
+  },
+  {
+    "slug": "anniversary",
+    "file": "Anniversary.html",
+    "title": "Anniversary Flowers & Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "baby",
+    "file": "Baby.html",
+    "title": "New Baby Flowers, Plants & Gifts",
+    "template": "category",
+    "productCount": 21
+  },
+  {
+    "slug": "best-selling-flowers",
+    "file": "Best Selling Flowers.html",
+    "title": "Best Selling Flower Bouquets & Arrangements",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "best-selling-gifts",
+    "file": "Best Selling Gifts.html",
+    "title": "Best Selling Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "best-selling-plants",
+    "file": "Best Selling Plants.html",
+    "title": "Best Selling Plants",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "birthday-best-sellers",
+    "file": "Birthday Best Sellers.html",
+    "title": "Birthday Best Sellers",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday-bundles",
+    "file": "Birthday Bundles.html",
+    "title": "Birthday Flower, Plant & Gift Bundles and Gift Sets",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday-flowers",
+    "file": "Birthday Flowers.html",
+    "title": "Happy Birthday Flowers",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday-gift-baskets",
+    "file": "Birthday Gift Baskets.html",
+    "title": "Birthday Gift Baskets",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday-gifts-treats",
+    "file": "Birthday Gifts Treats.html",
+    "title": "Birthday Gifts & Treats",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday-gifts",
+    "file": "Birthday Gifts.html",
+    "title": "Birthday Gifts & Treats",
+    "template": "category",
+    "productCount": 8
+  },
+  {
+    "slug": "birthday-plants",
+    "file": "Birthday Plants.html",
+    "title": "Birthday Plants",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday-roses",
+    "file": "Birthday Roses.html",
+    "title": "Birthday Roses",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "birthday",
+    "file": "Birthday.html",
+    "title": "Birthday Collection",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "blue-flowers",
+    "file": "Blue Flowers.html",
+    "title": "Blue Flowers & Blue Flower Arrangements",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "budget-friendly-flowers",
+    "file": "Budget Friendly Flowers.html",
+    "title": "Budget-Friendly Flowers",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "bundles",
+    "file": "Bundles.html",
+    "title": "Flowers & Gift Bundles",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "candy-sweets",
+    "file": "Candy Sweets.html",
+    "title": "Candy Gifts & Confections",
+    "template": "category",
+    "productCount": 16
+  },
+  {
+    "slug": "cart",
+    "file": "Cart.html",
+    "title": "Your Cart",
+    "template": "cart",
+    "productCount": 0
+  },
+  {
+    "slug": "chocolate-covered-strawberries",
+    "file": "Chocolate Covered Strawberries.html",
+    "title": "Chocolate Covered Strawberries",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "chocolates",
+    "file": "Chocolates.html",
+    "title": "Chocolate Gifts Delivery",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "christmas",
+    "file": "Christmas.html",
+    "title": "All Christmas Delivery",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "congratulations",
+    "file": "Congratulations.html",
+    "title": "Congratulations Flowers & Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "cookies-baked-goods",
+    "file": "Cookies Baked Goods.html",
+    "title": "Baked Goods & Cookie Delivery",
+    "template": "category",
+    "productCount": 21
+  },
+  {
+    "slug": "customer-care",
+    "file": "Customer Care.html",
+    "title": "Customer Service",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "daisies",
+    "file": "Daisies.html",
+    "title": "Daisies and Daisy Bouquets",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "delivery",
+    "file": "Delivery.html",
+    "title": "Delivery",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "easter",
+    "file": "Easter.html",
+    "title": "2025 Easter Assortment",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "engagement",
+    "file": "Engagement.html",
+    "title": "Engagement Flowers & Gifts",
+    "template": "category",
+    "productCount": 21
+  },
+  {
+    "slug": "ethical-labor-standards",
+    "file": "Ethical Labor Standards.html",
+    "title": "Ethical Labor Standards",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "farmers-market-inspired",
+    "file": "Farmers Market Inspired.html",
+    "title": "Farm Fresh Flowers",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "fathers-day",
+    "file": "Fathers Day.html",
+    "title": "Father's Day Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "for-daughter",
+    "file": "For Daughter.html",
+    "title": "Daughters Birthday Flowers",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "for-friend",
+    "file": "For Friend.html",
+    "title": "Birthday Flowers for Friends",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "for-her",
+    "file": "For Her.html",
+    "title": "Birthday Gift Delivery for Her",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "for-him",
+    "file": "For Him.html",
+    "title": "Birthday Gifts for Him",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "for-mom",
+    "file": "For Mom.html",
+    "title": "Birthday Flowers for Mom",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "for-wife",
+    "file": "For Wife.html",
+    "title": "Birthday Flowers for Wife",
+    "template": "category",
+    "productCount": 14
+  },
+  {
+    "slug": "friendship",
+    "file": "Friendship.html",
+    "title": "Flowers & Gifts for Friends",
+    "template": "category",
+    "productCount": 21
+  },
+  {
+    "slug": "fruitbasket",
+    "file": "Fruitbasket.html",
+    "title": "Fruit Baskets & Gifts",
+    "template": "category",
+    "productCount": 9
+  },
+  {
+    "slug": "funeral-flower-baskets",
+    "file": "Funeral Flower Baskets.html",
+    "title": "Funeral Flower Baskets",
+    "template": "category",
+    "productCount": 7
+  },
+  {
+    "slug": "funeral-flower-sets",
+    "file": "Funeral Flower Sets.html",
+    "title": "Funeral Flower Sets",
+    "template": "category",
+    "productCount": 10
+  },
+  {
+    "slug": "funeral-flowers",
+    "file": "Funeral Flowers.html",
+    "title": "Funeral Flowers",
+    "template": "category",
+    "productCount": 19
+  },
+  {
+    "slug": "funeral-plants",
+    "file": "Funeral Plants.html",
+    "title": "Funeral Plants",
+    "template": "category",
+    "productCount": 7
+  },
+  {
+    "slug": "funeral-wreaths-sprays",
+    "file": "Funeral Wreaths Sprays.html",
+    "title": "Funeral Wreaths & Sprays",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "get-well",
+    "file": "Get Well.html",
+    "title": "Get Well Flowers, Plants & Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "gift-baskets",
+    "file": "Gift Baskets.html",
+    "title": "Gift Basket Delivery",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "good-luck",
+    "file": "Good Luck.html",
+    "title": "Good Luck Flowers, Plants & Gifts",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "graduation",
+    "file": "Graduation.html",
+    "title": "Graduation Flowers & Gifts",
+    "template": "category",
+    "productCount": 0
+  },
+  {
+    "slug": "holidays",
+    "file": "Holidays.html",
+    "title": "Corporate Holiday Gifts",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "house-plants",
+    "file": "House Plants.html",
+    "title": "House Plants",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "housewarming",
+    "file": "Housewarming.html",
+    "title": "Housewarming Flowers, Plants & Gifts",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "hydrangeas",
+    "file": "Hydrangeas.html",
+    "title": "Hydrangeas & Hydrangea Bouquets",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "im-sorry",
+    "file": "Im Sorry.html",
+    "title": "Apology Flowers, Plants & Gifts",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "indoor-gardens",
+    "file": "Indoor Gardens.html",
+    "title": "Indoor Gardens",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "interflora-blog",
+    "file": "Interflora Blog.html",
+    "title": "Interflora Blog",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "lilies",
+    "file": "Lilies.html",
+    "title": "Lilies & Lily Bouquets Delivered",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "local-florist-delivery",
+    "file": "Local Florist Delivery.html",
+    "title": "Local Florist Delivered Flowers",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "love-romance",
+    "file": "Love Romance.html",
+    "title": "Romantic Flowers & Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "luxury-flowers",
+    "file": "Luxury Flowers.html",
+    "title": "Luxury Flowers",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "meat-and-cheese",
+    "file": "Meat & Cheese.html",
+    "title": "Charcuterie & Cheese Gift Baskets",
+    "template": "category",
+    "productCount": 7
+  },
+  {
+    "slug": "memorial-plants",
+    "file": "Memorial Plants.html",
+    "title": "Memorial Plants",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "mixed-flower",
+    "file": "Mixed Flower.html",
+    "title": "Mixed Bouquets",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "mothers-day",
+    "file": "Mothers Day.html",
+    "title": "Mother's Day 2025 Best Sellers",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "must-have-modern-bouquets",
+    "file": "Must Have Modern Bouquets.html",
+    "title": "Must-Have Modern Bouquets",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "new-job",
+    "file": "New Job.html",
+    "title": "New Job Flowers and Gifts Delivery",
+    "template": "category",
+    "productCount": 0
+  },
+  {
+    "slug": "orange-flowers",
+    "file": "Orange Flowers.html",
+    "title": "Orange Flower Arrangements",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "orchids",
+    "file": "Orchids.html",
+    "title": "Orchid Flowers & Plants",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "peonies",
+    "file": "Peonies.html",
+    "title": "Peonies and Peony Bouquets",
+    "template": "category",
+    "productCount": 0
+  },
+  {
+    "slug": "pet-sympathy",
+    "file": "Pet Sympathy.html",
+    "title": "Pet Loss Gifts, Flowers & Plants",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "pink-flowers",
+    "file": "Pink Flowers.html",
+    "title": "Pink Flowers and Pink Bouquets",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "pride-month",
+    "file": "Pride Month.html",
+    "title": "Celebrate Pride with Flowers and Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "properks-terms-conditions",
+    "file": "ProPerks Terms Conditions.html",
+    "title": "ProPerks Terms Conditions",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "productdetails",
+    "file": "ProductDetails.html",
+    "title": "Product Details",
+    "template": "product",
+    "productCount": 0
+  },
+  {
+    "slug": "purple-flowers",
+    "file": "Purple Flowers.html",
+    "title": "Purple Flowers and Bouquets",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "red-flowers",
+    "file": "Red Flowers.html",
+    "title": "Red Flowers",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "retirement",
+    "file": "Retirement.html",
+    "title": "Retirement Flowers & Gifts",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "roses",
+    "file": "Roses.html",
+    "title": "Roses Delivery",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "same-day-birthday",
+    "file": "Same Day Birthday.html",
+    "title": "Same Day Birthday Flowers Delivery",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "same-day-delivery",
+    "file": "Same Day Delivery.html",
+    "title": "Same Day Delivery",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "same-day-sympathy-delivery",
+    "file": "Same Day Sympathy Delivery.html",
+    "title": "Same Day Sympathy Flowers & Gifts",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "shop-all",
+    "file": "Shop All.html",
+    "title": "Interflora Products for Delivery",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "shop-by-color",
+    "file": "Shop By Color.html",
+    "title": "Shop By Color",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "sign-in",
+    "file": "Sign In.html",
+    "title": "Sign In",
+    "template": "signin",
+    "productCount": 0
+  },
+  {
+    "slug": "sign-up",
+    "file": "Sign Up.html",
+    "title": "Sign Up",
+    "template": "signup",
+    "productCount": 0
+  },
+  {
+    "slug": "sitemap",
+    "file": "Sitemap.html",
+    "title": "Sitemap",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "succulents",
+    "file": "Succulents.html",
+    "title": "Succulent Delivery",
+    "template": "category",
+    "productCount": 21
+  },
+  {
+    "slug": "summer-flowers",
+    "file": "Summer Flowers.html",
+    "title": "Summer Flowers",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "sunflower",
+    "file": "Sunflower.html",
+    "title": "Sunflower Bouquet",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "sympathy-flowers",
+    "file": "Sympathy Flowers.html",
+    "title": "Sympathy Flowers & Flower Arrangements",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "sympathy-gifts",
+    "file": "Sympathy Gifts.html",
+    "title": "Sympathy Gifts: Condolence and Remembrance Gifts Delivered",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "sympathy-plants",
+    "file": "Sympathy Plants.html",
+    "title": "Sympathy Plants",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "sympathy-roses",
+    "file": "Sympathy Roses.html",
+    "title": "Sympathy Roses",
+    "template": "category",
+    "productCount": 20
+  },
+  {
+    "slug": "teddybear",
+    "file": "Teddybear.html",
+    "title": "Teddy Bears & Teddy Bear Gifts",
+    "template": "category",
+    "productCount": 4
+  },
+  {
+    "slug": "thank-you",
+    "file": "Thank You.html",
+    "title": "Thank You Flowers, Plants & Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "thanksgiving",
+    "file": "Thanksgiving.html",
+    "title": "Thanksgiving Table Décor & Gifts",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "thinking-of-you",
+    "file": "Thinking Of You.html",
+    "title": "Thinking of You Flowers & Gifts",
+    "template": "category",
+    "productCount": 24
+  },
+  {
+    "slug": "track-your-order",
+    "file": "Track Your Order.html",
+    "title": "Track Your Order",
+    "template": "track",
+    "productCount": 0
+  },
+  {
+    "slug": "tulips",
+    "file": "Tulips.html",
+    "title": "Tulips & Tulip Bouquets",
+    "template": "category",
+    "productCount": 1
+  },
+  {
+    "slug": "valentine-day",
+    "file": "Valentine Day.html",
+    "title": "Valentine's Day Best Sellers",
+    "template": "category",
+    "productCount": 18
+  },
+  {
+    "slug": "wedding-gifts",
+    "file": "Wedding Gifts.html",
+    "title": "Wedding Gifts, Flowers & Plants",
+    "template": "category",
+    "productCount": 0
+  },
+  {
+    "slug": "white-flowers",
+    "file": "White Flowers.html",
+    "title": "White Flowers & Flower Bouquets",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "yellow-flowers",
+    "file": "Yellow Flowers.html",
+    "title": "Yellow Flowers Delivery",
+    "template": "category",
+    "productCount": 15
+  },
+  {
+    "slug": "help",
+    "file": "help.html",
+    "title": "Help",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "index",
+    "file": "index.html",
+    "title": "Flowers, Plants & Gifts Delivered",
+    "template": "home",
+    "productCount": 12
+  },
+  {
+    "slug": "properks",
+    "file": "properks.html",
+    "title": "ProPerks",
+    "template": "content",
+    "productCount": 0
+  },
+  {
+    "slug": "search",
+    "file": "search.html",
+    "title": "Search",
+    "template": "search",
+    "productCount": 0
+  }
+]

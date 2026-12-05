@@ -1,0 +1,114 @@
+{
+  "slug": "for-friend",
+  "file": "For Friend.html",
+  "template": "category",
+  "title": "Birthday Flowers for Friends",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Flowers for Friends",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Flowers for Friends",
+  "intro": "A vibrant bouquet is the perfect birthday gift for any friend. Like a surprise celebration, it’ll bring a smile to your friend’s face and brighten their day (but unlike a party, these gifts are guaranteed to last 7 days!)",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Happy Birthday Flowers Your Friends Will Love"
+    },
+    {
+      "type": "paragraph",
+      "text": "He or she has been there for you through thick and thin. You’ve laughed and cried together so it is only fitting that when it’s time to celebrate his or her birthday that you choose a gift that is just as special as the friendship you share. That’s why Proflowers offers one of the best selections of birthday flowers and gift ideas that are perfect for those important people in your life. Whether you’re shopping for a gorgeous bouquet of roses, a birthday plant or a wonderful chocolate gift basket filled with all their favorite things, Proflowers can help you give a birthday gift they are sure to love."
+    },
+    {
+      "type": "paragraph",
+      "text": "Birthday flowers are a wonderful way to add color and delicious fragrance to a friend’s birthday, and we have an amazing variety of bouquets and arrangements from which to choose. From multi-colored roses to vibrantly hued springtime daisies to sweetly scented lilies or spectacular sunflowers, whatever blooms they adore you will find them here. For something truly spectacular, choose a multiday option that combines a lovely floral bouquet with a treat to tickle their sweet tooth. You can pair flowers with a luscious chocolate mousse torte or maybe a wonderful assortment of birthday cookies, however you choose to celebrate, you can trust that your birthday flower delivery from Proflowers will arrive looking incredible. Working directly with our growers is how we deliver the freshest, most WOW-inspiring flowers possible. With an easy to use shopping system, we make it easy to order flowers whenever and wherever it’s most convenient. Shop day or night from the comfort of your home or office, and know that your gift will arrive at their doorstep looking beautiful. We even offer a 7-day freshness guarantee to ensure that your flowers will stay fresher longer. Next time you need great gifts for friends, shop Proflowers first. You’ll save time and money, while giving your friend a beautiful gift on their big day."
+    }
+  ],
+  "productIds": [
+    "for-friend-1",
+    "for-friend-2",
+    "for-friend-3",
+    "for-friend-4",
+    "for-friend-5",
+    "for-friend-6",
+    "for-friend-7",
+    "for-friend-8",
+    "for-friend-9",
+    "for-friend-10",
+    "for-friend-11",
+    "for-friend-12",
+    "for-friend-13",
+    "for-friend-14",
+    "for-friend-15",
+    "for-friend-16",
+    "for-friend-17",
+    "for-friend-18",
+    "for-friend-19",
+    "for-friend-20",
+    "for-friend-21",
+    "for-friend-22",
+    "for-friend-23",
+    "for-friend-24"
+  ]
+}

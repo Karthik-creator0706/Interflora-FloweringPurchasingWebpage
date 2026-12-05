@@ -1,0 +1,118 @@
+{
+  "slug": "love-romance",
+  "file": "Love Romance.html",
+  "template": "category",
+  "title": "Romantic Flowers & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Romantic Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Romantic Flowers & Gifts",
+  "intro": "While some romantic moments simply can’t be planned, others can be delivered to her doorstep on your day of choice. Our romantic flowers and personalized gifts will remind her that celebrating your feelings for each other doesn’t require a special occasion.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Romantic Flowers Make Memories"
+    },
+    {
+      "type": "paragraph",
+      "text": "Want to make your significant other smile, laugh, cry and feel happy all at the same time, but not sure how to do it? You want it to be a moment she will remember forever. Well, Proflowers is here to help. You’re in great hands. No matter what the occasion, a birthday, flowers for engagement, an anniversary or Valentine's Day, Proflowers has you covered in the romantic flowers and gifts department! Choose from tons of gorgeous bouquets of romantic flowers, including incredible roses that any girl would go gaga over! We also have lots of other beautiful flowers as well. If you’ve never outright asked her what her favorite flower or color is, today is the day! Choosing the most romantic flowers, besides roses, is an ever-changing thing, depending on who you ask. The right choice is the flower she loves the most! And remember, it’s the presentation of the flowers that counts!"
+    },
+    {
+      "type": "subheading",
+      "text": "Send the Best Gifts & Flowers of Love"
+    },
+    {
+      "type": "paragraph",
+      "text": "Having romantic flowers delivered is easy when you enlist the help of Proflowers. Perhaps it's a pretty vase of blue Iris, a striking display of pink and white Stargazer lilies, or a bouquet of whimsical white orchids in a clear green vase. With so many beautiful flowers to choose from, you will definitely have your work cut out for you. Just think of it as sending romance in a vase. Then again, you may opt to send the mouth-watering chocolate-covered berries assortment, or the chocolate-dipped berries and cookies gift, or maybe the tasty Mrs. Fields’ Gourmet Cookies Basket. For a real treat, choose the juicy Merlot wine basket for two! Same day birthday flowers with Proflowers and your loved one is sure to be delighted by your surprise gesture of love."
+    }
+  ],
+  "productIds": [
+    "love-romance-1",
+    "love-romance-2",
+    "love-romance-3",
+    "love-romance-4",
+    "love-romance-5",
+    "love-romance-6",
+    "love-romance-7",
+    "love-romance-8",
+    "love-romance-9",
+    "love-romance-10",
+    "love-romance-11",
+    "love-romance-12",
+    "love-romance-13",
+    "love-romance-14",
+    "love-romance-15",
+    "love-romance-16",
+    "love-romance-17",
+    "love-romance-18",
+    "love-romance-19",
+    "love-romance-20",
+    "love-romance-21",
+    "love-romance-22",
+    "love-romance-23",
+    "love-romance-24"
+  ]
+}

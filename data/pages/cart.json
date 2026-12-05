@@ -1,0 +1,25 @@
+{
+  "slug": "cart",
+  "file": "Cart.html",
+  "template": "cart",
+  "title": "Your Cart",
+  "heading": "Your Cart",
+  "emptyText": "Your cart is empty",
+  "emptyButton": { "text": "Continue Shopping", "href": "index.html" },
+  "wishlistHeading": "Your Wishlist",
+  "wishlistEmpty": "No favourites yet - tap the heart on any product to save it here.",
+  "checkout": {
+    "heading": "Checkout",
+    "fields": [
+      { "name": "name", "label": "Recipient full name", "type": "text", "required": true },
+      { "name": "lastName", "label": "Recipient last name", "type": "text", "required": true },
+      { "name": "phone", "label": "Phone number", "type": "tel", "required": true, "pattern": "[0-9 ]{8,15}" },
+      { "name": "address", "label": "Delivery address", "type": "textarea", "required": true },
+      { "name": "zip", "label": "Pin / Zip code", "type": "text", "required": true, "pattern": "[0-9]{5,6}" },
+      { "name": "date", "label": "Delivery date", "type": "date", "required": true },
+      { "name": "message", "label": "Gift message (optional)", "type": "textarea", "required": false }
+    ],
+    "button": "Place Order",
+    "success": "Thank you! Your order has been placed. Save this order number to track it:"
+  }
+}

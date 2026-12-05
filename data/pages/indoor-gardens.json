@@ -1,0 +1,143 @@
+{
+  "slug": "indoor-gardens",
+  "file": "Indoor Gardens.html",
+  "template": "category",
+  "title": "Indoor Gardens",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Plants",
+      "href": "All Plants.html"
+    },
+    {
+      "label": "Indoor Gardens",
+      "href": null
+    }
+  ],
+  "heading": "Indoor Gardens",
+  "intro": "Whatever the occasion, share a lasting gift that will continue to flourish with time. Our lovely and easy-to-care-for indoor garden plant gifts are sure to brighten up any home or office.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Indoor Gardens FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "How to find the best garden plants and flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "To find the best potted garden plants and flowers, you’ve come to the right place. At Proflowers, we offer a wide variety of high-quality arrangements that are perfect for any plant lover and occasion. Our selection of potted garden plants and flowers are easy to maintain. A little love, water, and sunlight will go a long way."
+    },
+    {
+      "type": "subheading",
+      "text": "Who should I send potted gardens to?"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can send potted gardens to friends, family, and even yourself with just a click of a button. Whether it's beautiful zen plants or a trendy succulent garden in a gold and grey clay pot, there's a little something for everyone. Near or far, send a potted garden or flowering plants to your loved ones regardless of location. We offer potted garden delivery to almost 100% of the United States and Canada. Additionally, we deliver plants and flowers to over 150 countries."
+    },
+    {
+      "type": "subheading",
+      "text": "Will my potted gardens get delivered safely?"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, your satisfaction is our highest priority. We ensure your potted garden delivery goes smoothly by packaging your fresh flowers securely and quickly."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you need your potted garden as soon as possible, Proflowers offers same day plant delivery on numerous arrangements that guarantee your flowers will arrive in your hands in no time. We'll contact you when the order's on the way and leave your potted garden at a secure location, thus preventing any mishaps from damaging your arrangement."
+    },
+    {
+      "type": "subheading",
+      "text": "What occasions should I send potted gardens for?"
+    },
+    {
+      "type": "paragraph",
+      "text": "You don't need a special occasion to send the gift of potted garden plants and flowers. Of course, beautifully decorated house plants will surely brighten up anyone's day. There's a vast selection of arrangements to choose from. Whether it's for Mother's Day, a housewarming gift, a birthday surprise, or just because, there's a potted garden waiting for their new home."
+    }
+  ],
+  "productIds": [
+    "indoor-gardens-1",
+    "indoor-gardens-2",
+    "indoor-gardens-3",
+    "indoor-gardens-4",
+    "indoor-gardens-5",
+    "indoor-gardens-6",
+    "indoor-gardens-7",
+    "indoor-gardens-8",
+    "indoor-gardens-9",
+    "indoor-gardens-10",
+    "indoor-gardens-11",
+    "indoor-gardens-12",
+    "indoor-gardens-13",
+    "indoor-gardens-14",
+    "indoor-gardens-15",
+    "indoor-gardens-16",
+    "indoor-gardens-17",
+    "indoor-gardens-18",
+    "indoor-gardens-19",
+    "indoor-gardens-20",
+    "indoor-gardens-21",
+    "indoor-gardens-22",
+    "indoor-gardens-23",
+    "indoor-gardens-24"
+  ]
+}

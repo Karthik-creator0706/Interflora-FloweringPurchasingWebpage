@@ -1,0 +1,151 @@
+{
+  "slug": "birthday-roses",
+  "file": "Birthday Roses.html",
+  "template": "category",
+  "title": "Birthday Roses",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Happy Birthday Roses",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Roses",
+  "intro": "If you're looking for good birthday gifts to send to loved ones, you really can't go wrong with a bouquet or an arrangement of roses. They are a classic way to tell someone you're thinking of them on their special day. At Proflowers, you can choose from a wide range of birthday flowers. From red roses to rainbow ones, we have a happy birthday bouquet for just about anyone.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Birthday Roses FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What colors of happy birthday roses can I choose from?"
+    },
+    {
+      "type": "paragraph",
+      "text": "We offer many colors of happy birthday roses so you can easily find a bouquet to impress your loved one. Some of our most popular colors are red, white, light pink, and yellow, but we have roses in just about any color you could want. With the variety of colors we have, you're bound to find a bouquet that your loved one will appreciate."
+    },
+    {
+      "type": "subheading",
+      "text": "What do the different colors of roses signify?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The different colors of roses signify different things. Red roses mean love and passion, white roses mean youthfulness and sympathy, light pink roses mean sweetness and friendship, and yellow roses mean new beginnings and happiness. Yellow roses also represent friendship, so they are the ideal shade to send to your best friend. If you know the recipient's favorite shade, they will appreciate a birthday roses delivery that much more! Pink roses also indicate gratitude, so sending them lets the birthday celebrant know you are grateful to have them in your life! Finally, the less common orange rose signifies passion or friendship, so you can send them to friends or your special person."
+    },
+    {
+      "type": "paragraph",
+      "text": "We offer a wide range of colors so you can find a birthday rose bouquet that means something extra special. If you have difficulty deciding which one of these gorgeous shades is right, send a mixed rose bouquet!"
+    },
+    {
+      "type": "subheading",
+      "text": "What are other gifts can I send with my birthday rose bouquet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If just sending rose birthday flowers isn't enough, you can also add on other gifts to show your loved one just how much you care about them. In addition to happy birthday roses, you can also send a gift basket with baked goods, spa supplies, candy, and more. Our baked goods include cakes and cookies for the perfect birthday party! You can also send green plants that are great for the home or office. Mini roses in pots are also available, so the birthday person can enjoy their gift for years to come. Proflowers also has birthday gifts suitable for kids."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I use same day delivery to send happy birthday roses?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you need to send a last minute happy birthday rose bouquet, we offer same day flower delivery as long as you place the order by 2 pm on weekdays and 1 pm on weekends. Once you choose a bouquet to send, you can then select a delivery date, and we'll make sure it gets there on time."
+    },
+    {
+      "type": "paragraph",
+      "text": "Shop All Roses to see our many birthday roses for delivery. But, of course, sending these lovely blossoms is not limited to birthdays. Send anniversary roses to couples celebrating their special day. Send red or pink roses to your spouse. If you know someone celebrating 50 years of marriage, send traditional yellow roses for the Diamond Anniversary. On February 14th, send your sweetheart a dozen red roses for Valentine's Day!"
+    },
+    {
+      "type": "subheading",
+      "text": "Shop Birthday Roses & More"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shop All Flowers to see our huge collection of bouquets and floral arrangements. Many of our offerings go on sale regularly, so you can send a birthday flower delivery and save! With so many flowers and gifts to choose from, you will certainly find the right choice for friends and family--no matter the occasion. Many people send flowers \"just because,\" and that's always a lovely surprise for the recipient. You know you will make someone's day and put a smile on their face!"
+    }
+  ],
+  "productIds": [
+    "birthday-roses-1",
+    "birthday-roses-2",
+    "birthday-roses-3",
+    "birthday-roses-4",
+    "birthday-roses-5",
+    "birthday-roses-6",
+    "birthday-roses-7",
+    "birthday-roses-8",
+    "birthday-roses-9",
+    "birthday-roses-10",
+    "birthday-roses-11",
+    "birthday-roses-12",
+    "birthday-roses-13",
+    "birthday-roses-14",
+    "birthday-roses-15",
+    "birthday-roses-16",
+    "birthday-roses-17",
+    "birthday-roses-18",
+    "birthday-roses-19",
+    "birthday-roses-20"
+  ]
+}

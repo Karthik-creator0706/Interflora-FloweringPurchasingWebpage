@@ -1,0 +1,153 @@
+{
+  "slug": "housewarming",
+  "file": "Housewarming.html",
+  "template": "category",
+  "title": "Housewarming Flowers, Plants & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Housewarming",
+      "href": null
+    }
+  ],
+  "heading": "Housewarming Flowers, Plants & Gifts",
+  "intro": "Brighten up a friend or family member’s new home with some beautiful housewarming flowers. Here at Proflowers, we make it easy to send lovely housewarming flowers that are guaranteed to impress.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Housewarming Flowers, Plants & Gifts FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "Are flowers a good housewarming gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! Flowers are a good gift for all occasions, but sending flowers for a housewarming gift is a particularly great way to welcome someone into a new home."
+    },
+    {
+      "type": "paragraph",
+      "text": "Why go with flowers for a housewarming gift? Because when you move into a new home, it can take a while to get situated. Keeping a bouquet of fresh flowers in your new living space can energize it, add a pop of color, and make it feel a bit more like a real home."
+    },
+    {
+      "type": "subheading",
+      "text": "How much is appropriate for a housewarming gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to sending housewarming flowers, there's no need to break the bank. That's why we offer a variety of flowers for under $50, in addition to a number of other affordable gifts. Some housewarming gifts you can get without spending a fortune include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A new house plant",
+        "A fruit care package",
+        "A cookie basket",
+        "A meat and cheese gift box",
+        "And more!"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "What kind of flowers should I get for a housewarming gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're ordering housewarming flowers, there's no one color that you have to get. In fact, if you want to get something that'll really liven up a new space, you might get an arrangement that includes an assortment of different colors. Shop our multi-colored bouquets to find something that will really stand out."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want some flowers that represent the excitement that comes with moving into a new place, then browse our congratulations flowers. There, you'll find all of our most elegant arrangements, reserved for those special moments."
+    },
+    {
+      "type": "subheading",
+      "text": "Is it safe to get flowers delivered?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Absolutely! You can rest assured knowing your new home flower delivery is in good hands. Customer service is our #1 priority - we handle every order with care and ensure that it arrives fresh, in good condition, and on time."
+    }
+  ],
+  "productIds": [
+    "housewarming-1",
+    "housewarming-2",
+    "housewarming-3",
+    "housewarming-4",
+    "housewarming-5",
+    "housewarming-6",
+    "housewarming-7",
+    "housewarming-8",
+    "housewarming-9",
+    "housewarming-10",
+    "housewarming-11",
+    "housewarming-12",
+    "housewarming-13",
+    "housewarming-14",
+    "housewarming-15",
+    "housewarming-16",
+    "housewarming-17",
+    "housewarming-18",
+    "housewarming-19",
+    "housewarming-20"
+  ]
+}

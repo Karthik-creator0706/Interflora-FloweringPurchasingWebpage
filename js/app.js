@@ -1,0 +1,223 @@
+// app.js - starts every page.
+//
+// 1. Read which page this is from <body data-page="roses">
+// 2. fetch() the JSON files: site.json, pages.json, products.json, pages/roses.json
+// 3. Draw the header, footer, cart drawer + quick-view popup, then run the page template
+// 4. ONE click listener handles buttons anywhere on the page (cart, hearts, share ...)
+
+let SITE, PAGES, PRODUCTS, PRODUCTS_BY_ID, PAGE;
+
+async function loadJSON(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path} - ${res.status}`);
+  return res.json();
+}
+
+async function start() {
+  const main = document.getElementById('page');
+  try {
+    // Promise.all downloads all four files at the same time.
+    [SITE, PAGES, PRODUCTS, PAGE] = await Promise.all([
+      loadJSON('data/site.json'),
+      loadJSON('data/pages.json'),
+      loadJSON('data/products.json'),
+      loadJSON(`data/pages/${document.body.dataset.page}.json`)
+    ]);
+  } catch (err) {
+    main.innerHTML = `
+      <div class="alert alert-danger my-5">
+        <h1 class="h5">The page data could not be loaded.</h1>
+        <p class="mb-1">${esc(err.message)}</p>
+        <p class="mb-0">Browsers block <code>fetch()</code> when a page is opened by double-clicking it.
+        Open the site with VS Code <strong>Live Server</strong>, or run <code>node tools/serve.js</code>
+        and visit <a href="http://localhost:8080">http://localhost:8080</a>.</p>
+      </div>`;
+    console.error(err);
+    return;
+  }
+
+  // A lookup table so we can find a product by id quickly: PRODUCTS_BY_ID['roses-3']
+  PRODUCTS_BY_ID = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+
+  document.title = `${PAGE.title} | ${SITE.brand}`;
+  document.getElementById('site-header').innerHTML = renderHeader(SITE);
+  document.getElementById('site-footer').innerHTML = renderFooter(SITE);
+  document.body.insertAdjacentHTML('beforeend', renderOverlays());
+
+  (Templates[PAGE.template] || Templates.content)(main, PAGE);
+  main.setAttribute('aria-busy', 'false');
+
+  updateCounts();
+  drawCartDrawer();
+  setupLiveSearch();
+  setupScrollEffects();
+  revealOnScroll();
+}
+
+// ---------- header badges + cart drawer stay in sync with the store ----------
+function updateCounts() {
+  const counts = { cart: Store.cartCount(), wishlist: Store.wishlist().length };
+  document.querySelectorAll('[data-count]').forEach(el => {
+    const n = counts[el.dataset.count];
+    if (el.textContent !== String(n) && n) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
+    el.textContent = n;
+    el.classList.toggle('d-none', !n);
+  });
+}
+
+function drawCartDrawer() {
+  const body = document.getElementById('cartDrawerBody');
+  if (!body) return;
+  const summary = cartSummary();
+  body.innerHTML = summary.lines.length ? `
+    <div class="flex-grow-1 overflow-auto">${cartLines(summary, true)}</div>
+    <div class="border-top p-3 bg-body-tertiary">
+      ${cartTotals(summary)}
+      <a class="btn btn-dark btn-lg w-100 mt-3" href="Cart.html">Go to Cart &amp; Checkout</a>
+    </div>` : `
+    <div class="text-center my-auto p-4">
+      <i class="fa-solid fa-bag-shopping display-4 text-secondary"></i>
+      <p class="lead mt-3">Your cart is empty</p>
+      <button class="btn btn-dark" data-bs-dismiss="offcanvas">Continue Shopping</button>
+    </div>`;
+}
+
+document.addEventListener('store-changed', () => { updateCounts(); drawCartDrawer(); });
+
+// ---------- small pop-up message in the corner (Bootstrap "toast") ----------
+function showToast(message, link) {
+  let box = document.getElementById('toasts');
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'toasts';
+    box.className = 'toast-container position-fixed bottom-0 end-0 p-3';
+    document.body.appendChild(box);
+  }
+  const el = document.createElement('div');
+  el.className = 'toast align-items-center text-bg-dark border-0';
+  el.setAttribute('role', 'status');
+  el.innerHTML = `<div class="d-flex"><div class="toast-body">${esc(message)}
+      ${link ? ` <a class="text-white fw-semibold ms-2" href="${href(link)}">View</a>` : ''}</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button></div>`;
+  box.appendChild(el);
+  new bootstrap.Toast(el, { delay: 2500 }).show();
+  el.addEventListener('hidden.bs.toast', () => el.remove());
+}
+
+// Turn an "Add To Cart" button into "Added ✓" for a moment.
+function flashAdded(btn) {
+  if (btn.dataset.label === undefined) btn.dataset.label = btn.innerHTML;
+  btn.innerHTML = '<i class="fa-solid fa-check me-1"></i> Added';
+  btn.classList.add('btn-success', 'added');
+  clearTimeout(btn._timer);
+  btn._timer = setTimeout(() => { btn.innerHTML = btn.dataset.label; btn.classList.remove('btn-success', 'added'); }, 1500);
+}
+
+// ---------- quick view popup ----------
+function openQuickView(id) {
+  const p = PRODUCTS_BY_ID[id];
+  const body = document.getElementById('quickViewBody');
+  body.innerHTML = `
+    <div class="modal-header border-0 pb-0"><button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body pt-0"><div class="row g-4">
+      <div class="col-md-6"><img src="${href(p.image)}" alt="${esc(p.name)}" class="img-fluid rounded-4 w-100 object-fit-cover" style="aspect-ratio: 1/1"></div>
+      <div class="col-md-6">${productBuyBox(p, 'qv', false)}</div>
+    </div></div>`;
+  setupBuyBox(body, p, 'qv');
+  bootstrap.Modal.getOrCreateInstance(document.getElementById('quickView')).show();
+}
+
+// ---------- ONE click listener for the whole page ("event delegation") ----------
+// It works for buttons added later too, because it checks what was clicked.
+const CLICKS = {
+  '[data-add]': btn => {
+    Store.addToCart(btn.dataset.add);
+    flashAdded(btn);
+    showToast(`${PRODUCTS_BY_ID[btn.dataset.add].name} added to cart`, 'Cart.html');
+  },
+  '[data-wish]': btn => {
+    const id = btn.dataset.wish;
+    const added = Store.toggleWish(id);
+    document.querySelectorAll(`[data-wish="${CSS.escape(id)}"]`).forEach(b => b.classList.toggle('active', added));
+    showToast(added ? 'Saved to your wishlist' : 'Removed from your wishlist', added ? 'Cart.html#wishlist' : null);
+  },
+  '[data-quick]': btn => openQuickView(btn.dataset.quick),
+  '[data-share]': async btn => {
+    const url = new URL(btn.dataset.share, location.href).href;
+    if (navigator.share) navigator.share({ title: btn.dataset.name, url }).catch(() => {});
+    else { await navigator.clipboard?.writeText(url); showToast('Link copied to clipboard'); }
+  },
+  // + / - on a cart line (cart page and drawer)
+  '[data-line]': btn => {
+    const i = Number(btn.dataset.line);
+    Store.setQty(i, Store.cart()[i].qty + Number(btn.dataset.change));
+  },
+  '[data-remove]': btn => Store.setQty(Number(btn.dataset.remove), 0),
+  // + / - next to a quantity box (product page and quick view)
+  '[data-step]': btn => {
+    const input = btn.closest('[data-stepper]').querySelector('input');
+    input.value = Math.min(20, Math.max(1, (parseInt(input.value, 10) || 1) + Number(btn.dataset.step)));
+  },
+  '[data-toggle-password]': btn => {
+    const input = document.getElementById(btn.dataset.togglePassword);
+    input.type = input.type === 'password' ? 'text' : 'password';
+    btn.querySelector('i').className = `fa-solid ${input.type === 'password' ? 'fa-eye' : 'fa-eye-slash'}`;
+  },
+  '#backToTop': () => window.scrollTo({ top: 0, behavior: 'smooth' }),
+  '#signOutBtn': () => { Store.signOut(); location.href = 'index.html'; }
+};
+document.addEventListener('click', e => {
+  for (const [selector, handler] of Object.entries(CLICKS)) {
+    const el = e.target.closest(selector);
+    if (el) { handler(el, e); return; }
+  }
+});
+
+// ---------- header search: suggestions while you type ----------
+function setupLiveSearch() {
+  const input = document.getElementById('headerSearch');
+  const box = document.getElementById('searchSuggest');
+  if (!input) return;
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { // wait until typing pauses (a "debounce")
+      const q = input.value.trim();
+      if (q.length < 2) { box.classList.add('d-none'); return; }
+      const { products } = searchProducts(q);
+      box.innerHTML = products.length ? each(products.slice(0, 6), p => `
+        <a class="list-group-item list-group-item-action d-flex align-items-center gap-2" href="${esc(productUrl(p.id))}">
+          <img src="${href(p.image)}" alt="" width="40" height="40" class="rounded object-fit-cover">
+          <span class="flex-grow-1 text-truncate">${esc(p.name)}</span><small class="price">${money(p.price)}</small>
+        </a>`) + `<a class="list-group-item list-group-item-action small text-center" href="search.html?q=${encodeURIComponent(q)}">See all ${products.length} results</a>`
+        : `<div class="list-group-item small text-secondary">No matches for "${esc(q)}"</div>`;
+      box.classList.remove('d-none');
+    }, 200);
+  });
+  input.addEventListener('blur', () => setTimeout(() => box.classList.add('d-none'), 150));
+  input.addEventListener('keydown', e => { if (e.key === 'Escape') box.classList.add('d-none'); });
+}
+
+// ---------- scroll effects: header shadow + back-to-top button ----------
+function setupScrollEffects() {
+  const header = document.querySelector('.site-header');
+  const top = document.getElementById('backToTop');
+  const onScroll = () => {
+    header?.classList.toggle('scrolled', scrollY > 10);
+    top?.classList.toggle('show', scrollY > 600);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
+
+// Fade things in as they scroll into view (elements with class "reveal").
+const revealer = 'IntersectionObserver' in window
+  ? new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add('visible'); revealer.unobserve(en.target); }
+  }), { rootMargin: '0px 0px -40px 0px' })
+  : null;
+function revealOnScroll() {
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => (revealer ? revealer.observe(el) : el.classList.add('visible')));
+}
+
+start();

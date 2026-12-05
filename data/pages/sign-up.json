@@ -1,0 +1,52 @@
+{
+  "slug": "sign-up",
+  "file": "Sign Up.html",
+  "template": "signup",
+  "title": "Sign Up",
+  "heading": "SIGN UP",
+  "subheading": "Create An Account",
+  "fields": [
+    {
+      "name": "firstName",
+      "label": "First Name",
+      "type": "text",
+      "required": true,
+      "autocomplete": "given-name"
+    },
+    {
+      "name": "lastName",
+      "label": "Second Name",
+      "type": "text",
+      "required": true,
+      "autocomplete": "family-name"
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "autocomplete": "email"
+    },
+    {
+      "name": "password",
+      "label": "Password",
+      "type": "password",
+      "required": true,
+      "pattern": "(?=.*[a-z])(?=.*[A-Z])(?=.*[^A-Za-z0-9]).{8,18}",
+      "help": "8-18 characters with 1 lowercase, 1 uppercase and 1 special character.",
+      "autocomplete": "new-password"
+    }
+  ],
+  "terms": {
+    "label": "I agree to the Interflora Terms & Conditions",
+    "href": "ProPerks Terms Conditions.html"
+  },
+  "button": "Create An Account",
+  "signinText": "Already have an account?",
+  "signinLink": {
+    "label": "Sign In",
+    "href": "Sign In.html"
+  },
+  "emailTaken": "An account with this email already exists.",
+  "created": "Account created! Taking you to Sign In..."
+}

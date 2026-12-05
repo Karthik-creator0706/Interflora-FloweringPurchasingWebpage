@@ -1,0 +1,138 @@
+{
+  "slug": "house-plants",
+  "file": "House Plants.html",
+  "template": "category",
+  "title": "House Plants",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Plants",
+      "href": "All Plants.html"
+    },
+    {
+      "label": "House Plants",
+      "href": null
+    }
+  ],
+  "heading": "House Plants",
+  "intro": "Looking for indoor plant gifts for a friend or family? House plants make an excellent gift, whether for a special occasion or for no reason at all: They’re long lasting and easy to care for, and with our wide assortment you’re sure to find one perfect for anyone on your list.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Indoor House Plant Delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "House plants are a great way to bring life, light, and style into any room. Whether you’re shopping for a friend or yourself, our expansive selection of indoor house plant gifts are sure to impress! Incorporate sleek, modern design into your home décor with a lush indoor plant complete with a mid-century stand. Or, opt for more vibrancy and color with one of our flowering house plants. No matter the style or occasion, our inventory of house plants is sure to include lush plants and gorgeous blooms you and your loved ones will admire. Take a look at our house plants for sale collection to see what makes the best gift."
+    },
+    {
+      "type": "subheading",
+      "text": "What plants are good for inside the house?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to shopping for indoor house plants, you’ll want to choose a variety that can thrive with minimal exposure to direct sunlight. Green plants such as snake plants and pothos both do well in low light, plus they add a touch of color to take any room from drab to fab."
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking for office plants to dress up your desk space? Our house plant delivery includes smaller plants that fit perfectly on any desktop! From miniature Bonsai trees to Macramé Hanging Plants, household plants make excellent gifts for family, friends, coworkers, or even yourself."
+    },
+    {
+      "type": "subheading",
+      "text": "What is the easiest house plant to take care of?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peace lilies, snake plants, and pothos plants are some of the easiest house plants to care for because they don’t require a ton of water or light. These varieties are long-lasting, beautiful gift ideas whether or not the recipient is a master gardener! When you order house plant delivery from Proflowers, your order also comes with care tips to help you preserve the life of your indoor plant for as long as possible."
+    },
+    {
+      "type": "paragraph",
+      "text": "And if you’re looking to expand on your green thumb abilities, succulents are a great place to start. Similar to house plants, succulents are relatively low maintenance, they just need a bit more sunlight than indoor house plants. While they can survive in indoor conditions, you may want to take your succulent outside every once in a while to let it soak up some sunshine."
+    },
+    {
+      "type": "subheading",
+      "text": "What occasion should I send a house plant?"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can send house plant delivery for a birthday, anniversary, holiday, or any special occasion. But as far as we’re concerned, you don’t need an occasion at all to add a little greenery to your life! Whether you’re looking to spruce up your own home or want to brighten up someone else’s day, our selection of indoor plant gifts will be sure to bring a smile to your loved ones."
+    }
+  ],
+  "productIds": [
+    "house-plants-1",
+    "house-plants-2",
+    "house-plants-3",
+    "house-plants-4",
+    "house-plants-5",
+    "house-plants-6",
+    "house-plants-7",
+    "house-plants-8",
+    "house-plants-9",
+    "house-plants-10",
+    "house-plants-11",
+    "house-plants-12",
+    "house-plants-13",
+    "house-plants-14",
+    "house-plants-15",
+    "house-plants-16",
+    "house-plants-17",
+    "house-plants-18",
+    "house-plants-19",
+    "house-plants-20"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "thank-you",
+  "file": "Thank You.html",
+  "template": "category",
+  "title": "Thank You Flowers, Plants & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Thank You Flowers and Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Thank You Flowers, Plants & Gifts",
+  "intro": "There are so many ways to say \"thank you\" and show your gratitude. But how do you say thank you to someone with an action? Sending them flowers, of course! Sending a bouquet of thank you flowers is a sure-fire way to let someone know you have gratitude and an appreciation for them and what they have done for you. So, don't delay. Say \"thank you\" with flowers today!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Thank You Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "When should you send thank you flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It may be hard to decide which appreciation occasions warrant the sending of thank you flowers. So, our advice is if you are questioning if it is a good time, then that means you should! If it is on your mind, then go for it!"
+    },
+    {
+      "type": "subheading",
+      "text": "Is it okay to send flowers as a thank you?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sending a bright and beautiful floral arrangement to say thank you is a guaranteed way to express your appreciation and gratitude. Receiving flowers is special. No matter how many times someone gets a flower bouquet, it's always lovely to be surprised and know someone is thinking of you. Organizing a flower delivery is a fantastic way to say thank you for any occasion."
+    },
+    {
+      "type": "subheading",
+      "text": "How do you say thank you with flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The good news about ordering flowers is that it doesn't require too many words to be used on your part. The beauty of the floral arrangement will do the talking for you. Sending a thank you bouquet is a good idea when you don't know what else to say to be able to convey your thanks and appreciation."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want to include a note with your thank you flowers, we can arrange this with a simple card. When writing your note, include the person's name, express your gratitude, and add specific details to make them feel especially valued. A fresh flower arrangement and a kind-hearted note will really make their day."
+    },
+    {
+      "type": "subheading",
+      "text": "Is it a polite gesture to send flowers to say thank you?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, it is a very polite gesture to send a thank you flower bouquet, especially in the business world. Sending business flowers to a client, boss, business partner, or coworker will make them feel special, and valued. It is a simple way to go above and beyond, and to ensure that the relationships you are forming are genuine and well-taken care of."
+    },
+    {
+      "type": "subheading",
+      "text": "What flowers are best for a thank you flower bouquet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of the best choices for a thank you flower bouquet are flowers that convey friendliness and kindness. Blooms like hydrangeas, sunflowers, lilies, and daisies are all good choices!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Other great choices include orchids and tulips. You can never go wrong with a rose delivery. Every flower has a unique meaning, so it's worth doing a little research to find out what the flowers represent. For example, tulips can symbolize perfect love, but yellow tulips symbolize gratitude."
+    },
+    {
+      "type": "paragraph",
+      "text": "In fact, any variation of yellow is perfect. Yellow lilies, with their large and bright petals, can convey a heartfelt and happy thank you. Pink and peach-colored flowers are also a great way to say thanks. Pinks symbolizes friendship and admiration, making it the perfect option if you're thanking a friend. Peach symbolizes appreciation and is suitable for acquaintances or work colleagues. Organize your thank you flower delivery with Proflowers today to show your appreciation to anyone in your life."
+    },
+    {
+      "type": "paragraph",
+      "text": "Flower are the Perfect Way to Say Thank You!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Any flower that makes you smile is a great option for a thank you flower bouquet delivery. We also have a huge range of birthday flowers if you need to surprise someone with a gift and sympathy flowers if you would like to send your condolences to show someone you care. Shop all flowers online with Proflowers today to organize your same day flower delivery. It is the perfect way to thank someone you care about."
+    }
+  ],
+  "productIds": [
+    "thank-you-1",
+    "thank-you-2",
+    "thank-you-3",
+    "thank-you-4",
+    "thank-you-5",
+    "thank-you-6",
+    "thank-you-7",
+    "thank-you-8",
+    "thank-you-9",
+    "thank-you-10",
+    "thank-you-11",
+    "thank-you-12",
+    "thank-you-13",
+    "thank-you-14",
+    "thank-you-15",
+    "thank-you-16",
+    "thank-you-17",
+    "thank-you-18",
+    "thank-you-19",
+    "thank-you-20",
+    "thank-you-21",
+    "thank-you-22",
+    "thank-you-23",
+    "thank-you-24"
+  ]
+}

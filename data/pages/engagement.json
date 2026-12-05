@@ -1,0 +1,115 @@
+{
+  "slug": "engagement",
+  "file": "Engagement.html",
+  "template": "category",
+  "title": "Engagement Flowers & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Engagement Flowers & Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Engagement Flowers & Gifts",
+  "intro": "It doesn’t matter if you’re popping the question, sending congratulation wishes, or decorating for your own engagement party. Proflowers has everything you need in one place to celebrate your engagement from the very beginning.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Engagement Flowers Online"
+    },
+    {
+      "type": "paragraph",
+      "text": "Engagement bouquet flowers from Proflowers are a wonderful way to express your happiness for the couple during this special, once-in-a-lifetime event. When you’re ready to propose, let Proflowers create a beautiful backdrop for this important moment with romantic flowers. Your partner is sure to say yes when a gorgeous bouquet helps deliver the message. From romantic roses, sweet stargazer lilies, or even a lovely heart shaped bamboo, however you choose to say it we can help you do it. Engagement flowers and bouquet delivery is available through Proflowers so you can customize your order with an assortment of your sweetheart’s favorite blooms. If you’re looking for red roses to make the moment as romantic as possible, we can help you out with that as well."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even if the engagement has already happened, you can still share the excitement with friends and family by throwing an amazing engagement party! The right engagement party flowers are easy and inexpensive way to decorate the special gathering. Choose from mixed bouquets or stick with traditional red roses to add a bit of romance. And once the engagement celebration settles down and the wedding planning picks up, make planning easier on yourself when you order wedding flowers online. Proflowers can offer you a wide assortment of wedding flowers for the bride, bridal party, groom, and his groomsmen. Then down the road, let us help you with anniversary flowers! We will be there for every step of the way. Contact us for more information."
+    },
+    {
+      "type": "paragraph",
+      "text": "And let’s not forget another special occasion that occurs once a year! Get birthday presents for girlfriends from Proflowers as well! Birthday flowers and goodie baskets are sure to bring a smile to her face, especially when it is delivered straight to her door. Shop for birthday gifts for daughters, wives, and mothers as well to treat all of your special ladies to a sweet surprise."
+    }
+  ],
+  "productIds": [
+    "engagement-1",
+    "engagement-2",
+    "engagement-3",
+    "engagement-4",
+    "engagement-5",
+    "engagement-6",
+    "engagement-7",
+    "engagement-8",
+    "engagement-9",
+    "engagement-10",
+    "engagement-11",
+    "engagement-12",
+    "engagement-13",
+    "engagement-14",
+    "engagement-15",
+    "engagement-16",
+    "engagement-17",
+    "engagement-18",
+    "engagement-19",
+    "engagement-20",
+    "engagement-21"
+  ]
+}

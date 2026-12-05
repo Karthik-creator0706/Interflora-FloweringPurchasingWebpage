@@ -1,0 +1,114 @@
+{
+  "slug": "good-luck",
+  "file": "Good Luck.html",
+  "template": "category",
+  "title": "Good Luck Flowers, Plants & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Good Luck",
+      "href": null
+    }
+  ],
+  "heading": "Good Luck Flowers, Plants & Gifts",
+  "intro": "Wish your loved ones the best with good luck bouquets fresh from Proflowers. Whether they have a significant life change coming up or could just use some extra luck, bring them some good fortune with a bright, vibrant bouquet from our collection.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Good Luck Bouquets for Loved Ones"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes, all we need is a little bit of extra luck. A bouquet full of good luck flowers is a perfect gesture to wish loved ones nothing but the best. When our friends and family are going through change, whether that’s interviewing for a new job, moving to a new place, or any other transition, sending them some good luck in bloom can be more helpful than you think. There are so many reasons to wish your loved ones some good luck, and our collection makes it easy to choose the perfect gift. Supporting your loved ones during this time can also help calm the nerves and bring some extra luck their way as well!"
+    },
+    {
+      "type": "subheading",
+      "text": "Flowers That Symbolize Good Luck"
+    },
+    {
+      "type": "paragraph",
+      "text": "While every good luck flower arrangement is a welcome gesture, many blooms have specific meanings that symbolize good luck. Some of these flowers include azaleas, peonies, and orchids! These flowers can make all the difference in their day and hopefully attract good luck to any future endeavor. You can find these blooms in many of our good luck bouquets. If your loved ones have a green thumb, lucky bamboo is always good to have around the house! Many of these fresh favorites have tradition rooted in bringing good fortune to the home."
+    }
+  ],
+  "productIds": [
+    "good-luck-1",
+    "good-luck-2",
+    "good-luck-3",
+    "good-luck-4",
+    "good-luck-5",
+    "good-luck-6",
+    "good-luck-7",
+    "good-luck-8",
+    "good-luck-9",
+    "good-luck-10",
+    "good-luck-11",
+    "good-luck-12",
+    "good-luck-13",
+    "good-luck-14",
+    "good-luck-15",
+    "good-luck-16",
+    "good-luck-17",
+    "good-luck-18",
+    "good-luck-19",
+    "good-luck-20"
+  ]
+}

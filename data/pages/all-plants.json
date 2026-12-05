@@ -1,0 +1,138 @@
+{
+  "slug": "all-plants",
+  "file": "All Plants.html",
+  "template": "category",
+  "title": "All Plant Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Plants",
+      "href": "All Plants.html"
+    },
+    {
+      "label": "Plants",
+      "href": null
+    }
+  ],
+  "heading": "All Plant Gifts",
+  "intro": "House plants make an excellent gift, whether for a special occasion or for no reason at all. They’re long lasting and easy to care for, and with our wide assortment, you’re sure to find one perfect for anyone on your list.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Send Plants to Anyone with Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing brightens a home or office quite like fresh plants. People order plants online every day to relieve stress, purify the air, sleep better, improve concentration and productivity, make an aesthetic addition, and to add life to a space. From beginners to plant lovers, we have a wide variety of plants available for delivery."
+    },
+    {
+      "type": "subheading",
+      "text": "Don't Know Which Plant to Send?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you.re sending to a beginner or someone who has just moved into their new apartment or home, send the pothos plant. They do well in a variety of light conditions and are champions at removing toxins from the air. They also come in a variety of sizes so your recipient can have a small pothos in the office and a larger one in the bedroom."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another easy-to-care for indoor plant that we have available for delivery is the rubber tree. It’s a popular houseplant because of its waxy leaves and larger-than-life appearance. Put them in a bright room shielded by a sheer curtain and it will be golden."
+    },
+    {
+      "type": "subheading",
+      "text": "Breathe Happier™ Collection"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can order both the pothos and rubber tree and many other trendy plants from our Breathe Happier™ Collection, which are plants selected from the Nasa Clean Air Study."
+    },
+    {
+      "type": "subheading",
+      "text": "Send a Plant Today"
+    },
+    {
+      "type": "paragraph",
+      "text": "From tiny succulents to big floor plants, whatever plant you send will sure make a statement and add some life to any space."
+    }
+  ],
+  "productIds": [
+    "all-plants-1",
+    "all-plants-2",
+    "all-plants-3",
+    "all-plants-4",
+    "all-plants-5",
+    "all-plants-6",
+    "all-plants-7",
+    "all-plants-8",
+    "all-plants-9",
+    "all-plants-10",
+    "all-plants-11",
+    "all-plants-12",
+    "all-plants-13",
+    "all-plants-14",
+    "all-plants-15",
+    "all-plants-16",
+    "all-plants-17",
+    "all-plants-18",
+    "all-plants-19",
+    "all-plants-20",
+    "all-plants-21",
+    "all-plants-22",
+    "all-plants-23",
+    "all-plants-24"
+  ]
+}

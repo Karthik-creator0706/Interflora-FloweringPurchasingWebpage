@@ -1,0 +1,136 @@
+{
+  "slug": "friendship",
+  "file": "Friendship.html",
+  "template": "category",
+  "title": "Flowers & Gifts for Friends",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Friendship Day",
+      "href": null
+    }
+  ],
+  "heading": "Flowers & Gifts for Friends",
+  "intro": "What flowers and gifts are best for sending to friends? This is a question we get asked a lot here at Proflowers. After all, sending flowers or gift baskets are the perfect way to show your appreciation for someone special in your life - whether it's a friend who has been there for you during tough times, or simply someone you enjoy spending time with. No matter the occasion, shop our gifts and flowers for friends and have them delivered today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Flowers & Gifts for Friends FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "Which Flower Signifies Friendship?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The flowers that most commonly represent friendship are roses, daisies, and tulips. Roses typically symbolize love and appreciation, while yellow roses in particular demonstrate friendship. Daisies represent loyal and everlasting friendship, and tulips can also be a great choice, as they signify perfect love. For the friends that mean the most to you, and of these choices are perfect. Show them how much you care when you order friendship flowers with us."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I Send Flowers & Gifts to a Friend Who Lives in Another State?"
+    },
+    {
+      "type": "paragraph",
+      "text": "With Proflowers, you certainly can! We offer same day flower delivery nationwide so you can send your friends flowers no matter where they live, and even on short notice. Simply enter their ZIP code and delivery date when choosing bouquets on this page, and we'll show you all the options you have to send them."
+    },
+    {
+      "type": "subheading",
+      "text": "What Are Some Good Gifts for Friends?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're looking for a gift that will really make your friend smile, our flowers and gifts for friends are the perfect place to start! In addition to our extensive selection of arrangements, we offer gourmet gift baskets, fruit baskets, spa gifts, and so much more. Anything you send with Proflowers is guaranteed to put a smile on their face and let them know you care. Shop our entire gift selection to find something they’re sure to enjoy."
+    },
+    {
+      "type": "subheading",
+      "text": "What Color of Flowers Means Friendship?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Of course, certain flowers come in a wide variety of different colors, and each one can mean something special. For example, roses come in many different shades, including red, white, and yellow. Red roses are often associated with love and appreciation, but yellow roses usually represent friendship and joy. Actually, for a lot of flowers, yellow is a great choice because the color typically represents happiness. What better way to tell your friend you care about them than by sending flowers that show how happy you are to have them in your life? Shop all flowers now to find the perfect bouquet in any color for your friend."
+    }
+  ],
+  "productIds": [
+    "friendship-1",
+    "friendship-2",
+    "friendship-3",
+    "friendship-4",
+    "friendship-5",
+    "friendship-6",
+    "friendship-7",
+    "friendship-8",
+    "friendship-9",
+    "friendship-10",
+    "friendship-11",
+    "friendship-12",
+    "friendship-13",
+    "friendship-14",
+    "friendship-15",
+    "friendship-16",
+    "friendship-17",
+    "friendship-18",
+    "friendship-19",
+    "friendship-20",
+    "friendship-21"
+  ]
+}

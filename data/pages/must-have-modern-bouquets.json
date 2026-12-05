@@ -1,0 +1,118 @@
+{
+  "slug": "must-have-modern-bouquets",
+  "file": "Must Have Modern Bouquets.html",
+  "template": "category",
+  "title": "Must-Have Modern Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Must-Have Modern Bouquets",
+      "href": null
+    }
+  ],
+  "heading": "Must-Have Modern Bouquets",
+  "intro": "Shop our must-have collection of curated modern bouquets, these are the flowers of the moment that will be sure to make a statement.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Send Modern Flowers for Any Occasion"
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking for contemporary flower arrangements to satisfy the trendsetter in your life? We have the perfect assortment for you to choose from. When traditional bouquets of roses aren't enough, browse our stylish, modern florals which incorporate the latest interior design movements. With high-contrast buds in modern floral arrangements, these bouquets can impress even the most discerning recipient."
+    },
+    {
+      "type": "subheading",
+      "text": "Modern Floral Delivery from Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "No special occasion is complete without a special tasty treat! That’s why Proflowers wants to up your gift-giving game by offering a scrumptious"
+    }
+  ],
+  "productIds": [
+    "must-have-modern-bouquets-1",
+    "must-have-modern-bouquets-2",
+    "must-have-modern-bouquets-3",
+    "must-have-modern-bouquets-4",
+    "must-have-modern-bouquets-5",
+    "must-have-modern-bouquets-6",
+    "must-have-modern-bouquets-7",
+    "must-have-modern-bouquets-8",
+    "must-have-modern-bouquets-9",
+    "must-have-modern-bouquets-10",
+    "must-have-modern-bouquets-11",
+    "must-have-modern-bouquets-12",
+    "must-have-modern-bouquets-13",
+    "must-have-modern-bouquets-14",
+    "must-have-modern-bouquets-15",
+    "must-have-modern-bouquets-16",
+    "must-have-modern-bouquets-17",
+    "must-have-modern-bouquets-18",
+    "must-have-modern-bouquets-19",
+    "must-have-modern-bouquets-20",
+    "must-have-modern-bouquets-21",
+    "must-have-modern-bouquets-22",
+    "must-have-modern-bouquets-23",
+    "must-have-modern-bouquets-24"
+  ]
+}

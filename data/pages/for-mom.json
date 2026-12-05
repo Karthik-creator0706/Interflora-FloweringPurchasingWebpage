@@ -1,0 +1,163 @@
+{
+  "slug": "for-mom",
+  "file": "For Mom.html",
+  "template": "category",
+  "title": "Birthday Flowers for Mom",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Flowers for Mom",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Flowers for Mom",
+  "intro": "Make your mom feel loved on her special day by surprising her with fresh flowers. From fragrant lilies to exotic orchids, we make finding the perfect birthday flowers for mom easy. After all, she deserves the best.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "What flowers do you get your mom?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to birthdays, your mom always deserves the best, which means exquisite flowers. Whether you're in town to spoil mom or live on the other side of the country, sending a bouquet just got easier. At Proflowers, we have a wide selection of birthday flowers for mom that suit every taste."
+    },
+    {
+      "type": "paragraph",
+      "text": "For mothers who love vibrant colors, our mixed bouquets of carnations, asters, and daisies are a surefire way to say 'I love you.' For moms who like to keep it simple, we have plenty of one-flower bouquets, featuring everything from yellow roses to tulips and green flowers. If you're still unsure about what flowers to get for mom's birthday, birth month flowers are a great choice!"
+    },
+    {
+      "type": "subheading",
+      "text": "What are the birth month flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Similar to zodiac signs and birthstones, birth month flowers tell us a lot about a person. Plus, the best flowers for mom's birthday are those that represent who she is. Here's a quick rundown of the 12 birth flowers:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "January: Carnation",
+        "February: Violet",
+        "March: Daffodil",
+        "April: Daisy",
+        "May: Lily of the Valley",
+        "June: Rose",
+        "July: Larkspur",
+        "August: Gladiolus",
+        "September: Aster",
+        "October: Marigold",
+        "November: Chrysanthemum",
+        "December: Narcissus"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "So, if your mother was born in April, you'd give her a delicate bouquet of daisies. If she was born in October, a bright floral arrangement of marigolds would be a fantastic gift."
+    },
+    {
+      "type": "subheading",
+      "text": "Will my flowers get delivered safely?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! When you order from Proflowers, we take the necessary precautions to ensure you receive only the freshest flowers for your mother's birthday. If you're not satisfied with the quality of your order, don't hesitate to let us know. We'll work with you to remedy any situation and will happily issue a refund or send a new bouquet right away."
+    },
+    {
+      "type": "subheading",
+      "text": "Will my birthday flowers get delivered on time?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter where your bouquet is going, we guarantee flowers for your mom's birthday will arrive on the day you select at checkout. If you need same-day delivery, make sure to shop our same-day selection and place your order by 2pm on weekdays and 1pm on the weekend."
+    },
+    {
+      "type": "paragraph",
+      "text": "Do you want to surprise your mom with a gourmet food delivery? Shop our delectable collection of gourmet gift baskets, featuring soft chocolate chip cookies, fluffy cupcakes, fresh fruit, and more."
+    }
+  ],
+  "productIds": [
+    "for-mom-1",
+    "for-mom-2",
+    "for-mom-3",
+    "for-mom-4",
+    "for-mom-5",
+    "for-mom-6",
+    "for-mom-7",
+    "for-mom-8",
+    "for-mom-9",
+    "for-mom-10",
+    "for-mom-11",
+    "for-mom-12",
+    "for-mom-13",
+    "for-mom-14",
+    "for-mom-15",
+    "for-mom-16",
+    "for-mom-17",
+    "for-mom-18",
+    "for-mom-19",
+    "for-mom-20",
+    "for-mom-21",
+    "for-mom-22",
+    "for-mom-23",
+    "for-mom-24"
+  ]
+}

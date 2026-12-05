@@ -1,0 +1,144 @@
+{
+  "slug": "christmas",
+  "file": "Christmas.html",
+  "template": "category",
+  "title": "All Christmas Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Christmas",
+      "href": "Christmas.html"
+    },
+    {
+      "label": "All Christmas",
+      "href": null
+    }
+  ],
+  "heading": "All Christmas Delivery",
+  "intro": "With Proflowers, you can send a merry red poinsettia, a festive Christmas wreath, a celebratory centerpiece, or a snowy white bouquet of Christmas flowers to anyone on your list. Nothing brings a smile to someone's face like a flower or gift delivery! 'Tis the season to spread joy and good cheer!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Christmas Delivery to Brighten the Season"
+    },
+    {
+      "type": "paragraph",
+      "text": "Give a Christmas gift that will continue giving all year long when you select a fresh potted plant from Proflowers' online catalog of green and flowering plants. It is the perfect way to add lush greenery to the indoors during the cold, dreary winter months, and let family and friends know you're thinking about them. Send a potted succulent to add life to a student's dorm room. Family members will love a flowering peace lily or white orchid to place in a hallway or end table. Proflowers offers a wide selection of Christmas floor and desk plants to accommodate any space."
+    },
+    {
+      "type": "paragraph",
+      "text": "Search our extensive catalog of online plants to find the ideal Christmas plant to send to anyone on your shopping list this holiday season. Send Christmas plants to those on your corporate gift list, too. Everyone loves them! It doesn't matter if the recipient doesn't have a green thumb. Our lush plants come with detailed care instructions, including the amount of light and water needed."
+    },
+    {
+      "type": "subheading",
+      "text": "Delivery Options to Make Christmas Merry"
+    },
+    {
+      "type": "paragraph",
+      "text": "Enhance the holiday décor in your home or office with enchanting Christmas plants specially designed in the styles and colors of the holidays. Don't waste time shopping online for meaningless holiday gifts or gadgets that will most likely be returned or tossed in a closet. These plants are a thoughtful, personal gift for everyone on your list. Accent the dinner table with a delightful Christmas wreath complete with flowers and candles to set hearts aglow. Send friends and loved ones a traditional Christmas poinsettia plant they can enjoy all winter. Search Proflowers' extensive array of Christmas plants and flower bouquets online to find the perfect gift to match your holiday sentiment. Flowers are sent on special occasions, and beautifully festive Christmas plants from Proflowers are just what Santa ordered for one of the most memorable holidays of the year!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our specially-preserved Christmas wreaths will complement your home for years to come. How about a Christmas centerpiece to showcase your holiday table or decorate your sideboard? Going as a guest to Christmas dinner? Bring the hostess a lovely bouquet or plant to show your appreciation for the invitation. Hint: No one can resist a stunning orchid"
+    },
+    {
+      "type": "subheading",
+      "text": "Send Gifts this Christmas with Ease"
+    },
+    {
+      "type": "paragraph",
+      "text": "Let Proflowers handle your holiday gift-giving. Choose from our large selection of Christmas gift baskets guaranteed to please any palate, whether they prefer sweet or savory treats. The former includes gift baskets containing candy, cookies, cake pops, delicious items dipped in chocolate, and other baked goods. The latter consists of gourmet cheese, nuts, savory spreads, and charcuterie selections, perfect for entertaining. Send a luscious fresh fruit basket to brighten a winter day."
+    },
+    {
+      "type": "paragraph",
+      "text": "Do you know someone in need of pampering? They will benefit from one of our luxurious spa gift baskets. They feature fragrantly scented soaps, candles, lotions, body washes, teas, and more! How about a hot toddy or wassail gift set for brewing a warm drink in cold weather? A meditation kit brings calm and peace during this busy season. We will deliver Christmas gift baskets and presents for everyone on your list."
+    },
+    {
+      "type": "subheading",
+      "text": "Christmas Delivery in Time for the Holiday"
+    },
+    {
+      "type": "paragraph",
+      "text": "No need to worry about your Christmas plants arriving on time. Once you've ordered your stunning plant online or mini Christmas tree, it can be delivered as early as the same or the next day. Our team of elves will carefully package and deliver it so it arrives fresh and ready to celebrate the holidays!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Don't forget to check out our collection of the best Christmas flowers! Order these beautiful blooms for shipment nationwide and grace your own home for the holidays. Thanks to Proflowers' fast (even same day) delivery, it's beginning to look a lot like Christmas. We do our best to make your holidays as happy as possible."
+    }
+  ],
+  "productIds": [
+    "christmas-1",
+    "christmas-2",
+    "christmas-3",
+    "christmas-4",
+    "christmas-5",
+    "christmas-6",
+    "christmas-7",
+    "christmas-8",
+    "christmas-9",
+    "christmas-10",
+    "christmas-11",
+    "christmas-12",
+    "christmas-13",
+    "christmas-14",
+    "christmas-15",
+    "christmas-16",
+    "christmas-17",
+    "christmas-18"
+  ]
+}

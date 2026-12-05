@@ -1,0 +1,156 @@
+{
+  "slug": "for-him",
+  "file": "For Him.html",
+  "template": "category",
+  "title": "Birthday Gifts for Him",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Delivery for Him",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Gifts for Him",
+  "intro": "Order indulgent birthday gifts for him when you run out of time and ideas. Proflowers knows guys, and we’ve lined up fun and sophisticated birthday keepsakes, tools and decadent food baskets. Order today for same day, overnight, two day and scheduled delivery nationwide!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Birthday Gifts for Him"
+    },
+    {
+      "type": "paragraph",
+      "text": "Celebrating another cycle around the sun should be done in style no matter what age the man in your life is turning. Finding a thoughtful gift that embodies the joy he brings into the world may seem like an impossible task, but when you shop Proflowers’ sprawling inventory of lush plants and decadent desserts, he’ll be smiling from ear to ear. Our collection of timeless birthday gifts for him will impress year after year."
+    },
+    {
+      "type": "subheading",
+      "text": "What to Get your Husband for His Birthday?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Finding gifts for husbands should be an easy process, but when the days are ticking and gift-giving crunchtime kicks in, you may find yourself panicking. Ease your woes by browsing through our stock of flowers, plants, gifts and sweet treats that are not only beautiful but equally thoughtful."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of our most popular birthday gifts for husbands include our:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "29-inch Oversized Teak Succulent Centerpiece",
+        "Hand-dipped Sports Strawberries",
+        "Modern Lucky Bamboo",
+        "Lush Tropical Peace Lily",
+        "Happy Birthday Chocolate Mousse Torte with Belgian Chocolate Plaque"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "What are the Best Anniversary Gifts for Him?"
+    },
+    {
+      "type": "paragraph",
+      "text": "An anniversary is the perfect occasion to shower each other with gifts, celebrating the many years you’ve spent together and the many years you look forward to down the road. Proflowers has a number of special anniversary gifts for him that make the day extra special."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our Simple Beer Snacks Basket gives him something to chew on while he sips on his favorite IPA. Our Timeless Treasure Watch Box is a personalizable present that makes a great home for his collection of watches. For the man with a green thumb, our Deluxe White Dendrobium Orchids beautifully tap into his sensitive side."
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you’re looking for precious birthday flowers or personalizable presents, finding the ultimate gifts for him is easy with Proflowers."
+    },
+    {
+      "type": "subheading",
+      "text": "Romantic Birthday Gifts for Him"
+    },
+    {
+      "type": "paragraph",
+      "text": "Finding good birthday gifts for men that speak to his passions while expressing your gratitude can be complicated. However, nothing says “I love everything about you” quite like a bouquet of flowers. Embrace the things that make him the man of your dreams by finding a gift that encompasses his unique vibrancy. From our delicate Hand-dipped Milk and Dark Strawberries to our You Are My Happily Ever After Canvas, you’re bound to find a romantic birthday arrangement for him that you’ll both fall in love with."
+    }
+  ],
+  "productIds": [
+    "for-him-1",
+    "for-him-2",
+    "for-him-3",
+    "for-him-4",
+    "for-him-5",
+    "for-him-6",
+    "for-him-7",
+    "for-him-8",
+    "for-him-9",
+    "for-him-10",
+    "for-him-11",
+    "for-him-12",
+    "for-him-13",
+    "for-him-14",
+    "for-him-15",
+    "for-him-16",
+    "for-him-17",
+    "for-him-18",
+    "for-him-19",
+    "for-him-20",
+    "for-him-21",
+    "for-him-22",
+    "for-him-23",
+    "for-him-24"
+  ]
+}

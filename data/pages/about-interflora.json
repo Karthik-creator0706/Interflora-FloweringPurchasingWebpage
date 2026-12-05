@@ -1,0 +1,86 @@
+{
+  "slug": "about-interflora",
+  "file": "About Interflora.html",
+  "template": "content",
+  "title": "About Interflora",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "banner",
+      "image": "images/Aboutinterflora1.jpeg",
+      "heading": "Not Your Average Bouquet",
+      "text": "At Proflowers, we’re here for the moments that matter—big or small, planned or last-minute. Our fresh, modern arrangements make it easy to send a thoughtful gift that feels personal and looks effortlessly stylish.",
+      "button": null
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Shop By Occasion"
+    },
+    {
+      "type": "tiles",
+      "items": [
+        {
+          "label": "Birthday",
+          "image": "images/birthday.jpeg",
+          "href": "Birthday Flowers.html"
+        },
+        {
+          "label": "Sympathy",
+          "image": "images/sympathy.jpeg",
+          "href": "Sympathy Flowers.html"
+        },
+        {
+          "label": "Get-Well",
+          "image": "images/getwell.jpeg",
+          "href": "Get Well.html"
+        },
+        {
+          "label": "Anniversary",
+          "image": "images/anniversary.jpeg",
+          "href": "Anniversary.html"
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "image": "images/Aboutinterflora2.jpeg",
+      "heading": "Thoughtful Blooms, Made Modern",
+      "text": "With a curated selection designed to fit every vibe and occasion, we take the guesswork out of gifting. Whether you’re celebrating, supporting, or just saying hi, we’re here to help you show up—beautifully.",
+      "button": null
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Popular Categories"
+    },
+    {
+      "type": "tiles",
+      "items": [
+        {
+          "label": "Flowers",
+          "image": "images/Aboutinterflora3.jpeg",
+          "href": "All Flowers.html"
+        },
+        {
+          "label": "Plants",
+          "image": "images/Aboutinterflora4.jpe",
+          "href": "All Plants.html"
+        },
+        {
+          "label": "Gifts",
+          "image": "images/Aboutinterflora5.jpeg",
+          "href": "All Gifts.html"
+        },
+        {
+          "label": "Same Day Delivery",
+          "image": "images/Aboutinterflora6.jpeg",
+          "href": "Same Day Delivery.html"
+        }
+      ]
+    }
+  ]
+}

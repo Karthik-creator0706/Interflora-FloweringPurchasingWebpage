@@ -1,0 +1,193 @@
+{
+  "slug": "purple-flowers",
+  "file": "Purple Flowers.html",
+  "template": "category",
+  "title": "Purple Flowers and Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Purple Flower Arrangements",
+      "href": null
+    }
+  ],
+  "heading": "Purple Flowers and Bouquets",
+  "intro": "Purple is unique, purple is fun. Make your loved one feel like royalty by sending a purple floral bouquet from Proflowers. Shop our selection of purple flowers and send the right arrangement for the occasion today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Purple Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "Why Send Purple Flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Purple flowers come in many different shapes, sizes, and scents. Proflowers offers a number of gorgeous purple stems including roses, irises, daisies, orchids, calla lilies, tulips, and more. Because purple is regarded as a regal color most closely associated with royalty and everlasting beauty, our collection of bulb gardens, bouquets, potted plants, and sprawling arrangements are stellar options for anyone on the hunt for a thoughtful gift for a loved one. From birthday gifts for a wife to congratulation gifts for a recent grad, purple flower bouquets say more than words ever could."
+    },
+    {
+      "type": "subheading",
+      "text": "What does a Purple Flower Bouquet Signify?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each stem and blossom has its own special significance, and Proflowers’ wide selection makes it easy to find a flower that speaks to the precise emotions you wish to convey."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our most popular purple flowers and their significance are as follows:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Roses: Love, passion, and purity",
+        "Hyacinth: Sincerity and playfulness",
+        "Gerbera daisies: Innocence and cheerfulness",
+        "Violets: loyalty, truth and humility",
+        "Calla lilies: Life and fertility",
+        "Crocus: Drive and determination",
+        "Lavender: Elegance and refinement",
+        "Iris: valor, trust, and wisdom",
+        "Orchids: Luxury, beauty, and strength",
+        "Freesia: strong bonds of friendship",
+        "Carnations: Endless love and good luck"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you’ve got your heart set on a beautiful orchid for a milestone anniversary or a pristine lavender flower arrangement for an upcoming housewarming, shopping with Proflowers guarantees your recipient receives the ultimate set of blossoms in perfectly fresh condition. Looking for an out-of-the-ordinary birthday flowers arrangement? You cannot go wrong with a bouquet of exotic purple flowers."
+    },
+    {
+      "type": "subheading",
+      "text": "The Meaning of Purple in Different Cultures"
+    },
+    {
+      "type": "paragraph",
+      "text": "The color purple has different meanings across the world. The way people interpret colors is largely influenced by their society, local traditions, and culture. For example:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Purple symbolizes wisdom and peace in Hinduism",
+        "In Judaism, purple represents redemption",
+        "Purple is associated with Advent and Lent in Catholic communities",
+        "Many African countries associate the color purple with prosperity and royalty",
+        "Purple is the color of honor in the United States of America, which is why the military awards the Purple Heart for bravery",
+        "In Brazil, purple and black are colors used to express mourning",
+        "In Egypt, purple represents faith and virtue"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "In many different cultures, purple has long signified wealth and royalty. Kings, queens and emperors would have purple garments made at great expense. The process for creating purple dyes for fabric was labor-intensive and costly, which is why only the royalty could afford such extravagances."
+    },
+    {
+      "type": "subheading",
+      "text": "Purple Flowers Delivery from Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing says “I love you” or “I appreciate you” quite like flower delivery can. Bring some bright and colorful cheer into someone’s life by sending a purple flower bouquet right to their front doorstep. Proflowers’ collection of special occasion bouquets makes beautiful gifts for birthdays, anniversaries, baby showers, and everything else in between. If you’re looking for a way to let someone know that they’re on your mind, our assorted purple flowers for delivery convey that message with radiance."
+    },
+    {
+      "type": "subheading",
+      "text": "Purple Flower Bouquets for Different Occasions"
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter what occasion is next up on your event calendar, Proflowers’ selection of luxury purple flower arrangements are excellent options everyone can enjoy. A rose delivery of violet-colored blooms is a wonderful way to ring in mom and dad’s wedding anniversary or celebrate a colleague’s new baby arrival."
+    },
+    {
+      "type": "paragraph",
+      "text": "A bouquet of lilac and plum-hued flowers make unique gifts for every occasion – both joyous and somber. An arrangement of sympathy flowers is a lovely way to express your condolences. White lilies and purple iris are a beautiful combination for memorials and life celebrations."
+    },
+    {
+      "type": "subheading",
+      "text": "Send Purple Flower Bouquets Today"
+    },
+    {
+      "type": "paragraph",
+      "text": "Purple has always had a mystical aura, since it is so rare in nature. It is said that purple is a color that inspires compassion, sensitivity and self-awareness. It’s undeniable that purple bouquets are in a league of their own, and make a spectacular gift. And if you need same day flower delivery, you’re in luck! Don’t delay! Shop all flowers and select your delivery date."
+    }
+  ],
+  "productIds": [
+    "purple-flowers-1",
+    "purple-flowers-2",
+    "purple-flowers-3",
+    "purple-flowers-4",
+    "purple-flowers-5",
+    "purple-flowers-6",
+    "purple-flowers-7",
+    "purple-flowers-8",
+    "purple-flowers-9",
+    "purple-flowers-10",
+    "purple-flowers-11",
+    "purple-flowers-12",
+    "purple-flowers-13",
+    "purple-flowers-14",
+    "purple-flowers-15",
+    "purple-flowers-16",
+    "purple-flowers-17",
+    "purple-flowers-18"
+  ]
+}

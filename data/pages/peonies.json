@@ -1,0 +1,171 @@
+{
+  "slug": "peonies",
+  "file": "Peonies.html",
+  "template": "category",
+  "title": "Peonies and Peony Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Peonies",
+      "href": null
+    }
+  ],
+  "heading": "Peonies and Peony Bouquets",
+  "intro": "Peony bouquets are a lovely way to show a friend or loved one that you're thinking of them. From classic pink and white to more exotic hues like coral and mahogany, these blooms are bursting with personality, color, and fragrance, and sure to bring a smile to your special someone's face. Send peonies today to brighten someone's day or plan ahead for your big day. Whatever you need, Proflowers has you covered with fast, high-quality flower delivery and an assortment of arrangements to choose from.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Peonies and Peony Bouquets FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "How long do peonies last in a bouquet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Typically, peony bouquets can last about five to seven days. As with most bouquets, making your peonies last is all about proper care. Here's how to make your peony bouquet last:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Before you place your bouquet in water, cut the stems at an angle.",
+        "Replace the water every two days.",
+        "Store your peonies in the fridge overnight."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you plan your peony flowers delivery ahead or send them the same day, you can rest assured that you or your recipient will be pleased by the quality of our flowers."
+    },
+    {
+      "type": "subheading",
+      "text": "Are peonies good for wedding bouquets?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you want to send flowers as a wedding gift, peonies are a great choice. This is because, in addition to their beauty, they symbolize love and happiness. With their links to Greek mythology, they have grown to become synonymous with good fortune and prosperity. So, if you're considering a peony bouquet delivery, you can rest assured that they're the perfect flower to accompany you when saying your vows. And, these colorful flowers come in a broad spectrum of hues to perfectly match your theme. Whether you’ve dreamed of classic blushing pink flowers, romantic red peonies, or even a joyous yellow arrangement, peonies can bring your vision to life."
+    },
+    {
+      "type": "subheading",
+      "text": "When are peonies in season?"
+    },
+    {
+      "type": "paragraph",
+      "text": "People adore peonies because they bear enormous, magnificent blooms in spring and early summer. These intensely fragrant flowers bloom from late April until mid-June, but it is the month of May that peonies truly hold center stage."
+    },
+    {
+      "type": "subheading",
+      "text": "Tips for making peony bouquets last"
+    },
+    {
+      "type": "paragraph",
+      "text": "A peony delivery can last more than a week when properly cared for. In bud form, peonies can be kept alive for several months when placed in the fridge. Keep these tips in mind for keeping your peonies fresh and vibrant after delivery."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Remove any foliage that will be below the water line",
+        "Using sharp shears, cut the stems at a diagonal to allow for maximum water absorption",
+        "Put them in a tall vase with at least 5 inches of room temperature water",
+        "Add plant food to the water, or a spoonful of granulated sugar",
+        "Choose a cool place out of direct sunlight",
+        "Recut the stems every three days when replacing the water"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Peony delivery with Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Order your peony bouquet delivery today with Proflowers for beautiful, fresh blooms brought straight to the door. Have another flower in mind for your arrangement or gift delivery? Don't worry, Proflowers is your go-to source for floral arrangements and lively plants. Send roses to your partner or say “thank you” by sending a pretty succulent plant. And, if you need them today, that’s no problem either. Don't make a run to the grocery store for sub-par flowers, we offer quick and easy same day flowers delivery for last-minute arrangements that are carefully designed and made to last! One thing's for sure, both you and your recipient will be happy you ordered through Proflowers!"
+    },
+    {
+      "type": "subheading",
+      "text": "Send peonies for all occasions"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are numerous peony floral bouquets to suit different occasions. There are bright, multi-hued arrangements that resonate cheer and joy, as well as simple bouquets of a single color. Available in shades like pink, pale yellow, orange, deep scarlet, and white, peonies liven up any space with their subtle beauty. Shop All Flowers and send the perfect peony flower delivery that shows you care."
+    }
+  ],
+  "productIds": [],
+  "suggestions": [
+    {
+      "label": "Roses",
+      "href": "Roses.html"
+    },
+    {
+      "label": "Tulips",
+      "href": "Tulips.html"
+    },
+    {
+      "label": "Orchids",
+      "href": "Orchids.html"
+    },
+    {
+      "label": "Plant",
+      "href": "All Plants.html"
+    }
+  ]
+}

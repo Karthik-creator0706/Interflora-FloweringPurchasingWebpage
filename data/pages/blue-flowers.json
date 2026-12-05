@@ -1,0 +1,169 @@
+{
+  "slug": "blue-flowers",
+  "file": "Blue Flowers.html",
+  "template": "category",
+  "title": "Blue Flowers & Blue Flower Arrangements",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Blue Flower Arrangements",
+      "href": null
+    }
+  ],
+  "heading": "Blue Flowers & Blue Flower Arrangements",
+  "intro": "From vibrant and contrasting, to subtle accents, blue flowers make an impression. Find the blue flower bouquet that expresses what you want to say from our blue flower collection.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Blue Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What does sending blue flowers mean?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Blue is a somewhat unique color among the botanical world. A color that is associated with peace, calm, and tranquility, blue can also inspire hope, serenity, and trust. A flower delivery of baby blue blooms can take on a host of different meanings depending on the recipient and the occasion. While crimson flowers are often linked to romantic love and passion, blue flowers are a bit more versatile."
+    },
+    {
+      "type": "paragraph",
+      "text": "A blue flower bouquet may be appropriate for cheering up a loved one who is going through tough times, or congratulating a friend on their recent promotion. Although white is the traditional color of sympathy flowers, blue has a soothing effect, and is becoming a popular choice for expressing one’s condolences."
+    },
+    {
+      "type": "subheading",
+      "text": "What shades of blue flowers can be delivered?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers has different types of blue flowers and fresh bouquets that are perfect for banishing the blues. From sky blue hydrangea to deep cobalt orchids, you can count on us for quick flower delivery across America. Elegant, long-stemmed blue iris make a thoughtful gift for anyone on your list. In Greek, iris means \"rainbow\" and the plant’s name probably reflects the fact that irises are grown in many colors, producing blue flowers, as well as purple flowers, white flowers, yellow flowers, and pink flowers, among other colors."
+    },
+    {
+      "type": "paragraph",
+      "text": "The elegant iris is the birthday flower of February. If you’re going to send someone birthday flowers, you should know that blue iris represent faith and hope, purple iris denote wisdom and compliments, yellow iris stand for passion, and white iris symbolize purity."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want a rose delivery that is sure to impress, consider choosing a bouquet with blue and sapphire-tinged petals. Achieved through genetic modification, blue roses convey an air of mystery since they do not grow naturally in the wild."
+    },
+    {
+      "type": "subheading",
+      "text": "What are common types of blue flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In nature, the following species are known to produce blue flowers in varying shades:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Lotus",
+        "Hydrangea",
+        "Petunia",
+        "Iris",
+        "Orchids",
+        "Cornflowers",
+        "Asters",
+        "Morning Glory",
+        "Bluebells",
+        "Forget-me-nots"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Featuring hues of pale lavender to deep indigo, blue flowers are an exciting way to revamp your traditional bouquet. Whether you’re welcoming a new baby, or celebrating your 25th anniversary, you can count on Proflowers for first-class selection and customer support. Be sure to check out our same day flower delivery options for mixed floral bouquets featuring bold blue blooms."
+    },
+    {
+      "type": "subheading",
+      "text": "Send Fresh Blue Flowers with Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing says “have a great day!” like sending a bouquet of fresh flowers. But if you really want to gift outside the box, consider one of nature’s more stunning hues: blue! There are many blue wildflowers and also several cultivated plants with blue flowers that make wonderful gifts. Who wouldn’t love a bouquet of blue iris with lovely gold or cream streaks on their petals? Iris are long-stemmed, graceful, and perfect for a tall glass vase. For a less formal gift, look for flowering blue hyacinth bulbs in a pretty potted garden or rustic basket. When you send blue flower bouquets from Proflowers, you’ll know that they will arrive fresh from the fields and ready to bloom. After receiving a blue flowers delivery, the recipient will know they hold a special place in your heart."
+    },
+    {
+      "type": "subheading",
+      "text": "Blue Flowers for Delivery Nationwide"
+    },
+    {
+      "type": "paragraph",
+      "text": "Delight a special someone with a gift of exotic blue flowers delivered fresh from the fields across the U.S. Send flowers in blue or any color today with Proflowers."
+    }
+  ],
+  "productIds": [
+    "blue-flowers-1",
+    "blue-flowers-2",
+    "blue-flowers-3",
+    "blue-flowers-4",
+    "blue-flowers-5",
+    "blue-flowers-6",
+    "blue-flowers-7",
+    "blue-flowers-8",
+    "blue-flowers-9",
+    "blue-flowers-10",
+    "blue-flowers-11",
+    "blue-flowers-12",
+    "blue-flowers-13",
+    "blue-flowers-14",
+    "blue-flowers-15"
+  ]
+}

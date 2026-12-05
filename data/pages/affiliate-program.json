@@ -1,0 +1,56 @@
+{
+  "slug": "affiliate-program",
+  "file": "Affiliate Program.html",
+  "template": "content",
+  "title": "Affiliate Program",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "banner",
+      "image": "images/Aboutinterflora2.jpeg",
+      "heading": "Welcome to the Interflora Affiliate Program",
+      "text": "For the last-minute gifter, the crafty lifehacker, or the person who likes to surprise the ones they love - we have you covered with bold blooms and a 7-day freshness guarantee.",
+      "button": {
+        "text": "Apply Now",
+        "href": "Customer Care.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Program Details"
+    },
+    {
+      "type": "actions",
+      "items": [
+        {
+          "icon": "fa-percent",
+          "title": "Baseline 5%",
+          "text": "Commission on every completed sale."
+        },
+        {
+          "icon": "fa-cookie-bite",
+          "title": "30-day cookie window",
+          "text": "Get credit for sales up to 30 days after a click."
+        },
+        {
+          "icon": "fa-bullhorn",
+          "title": "Banners & promotions",
+          "text": "Evergreen and holiday creatives ready to use."
+        },
+        {
+          "icon": "fa-link",
+          "title": "Deep linking",
+          "text": "Link straight to any product or collection."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "To partner with us you need an active publisher account with our affiliate network. Questions? Contact our team and we will help you get started."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "chocolates",
+  "file": "Chocolates.html",
+  "template": "category",
+  "title": "Chocolate Gifts Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Chocolates",
+      "href": null
+    }
+  ],
+  "heading": "Chocolate Gifts Delivery",
+  "intro": "Chocolate is everyone’s favorite love language, no matter the occasion. Show your love with delicious, gourmet chocolate gift baskets and assorted chocolate treat specialties delivered in beautifully wrapped packaging from Proflowers.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Chocolate Gifts FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What Does Chocolate Symbolize as a Gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Giving chocolate gifts symbolizes love, passion, and friendship. It’s the kind of gift you can give to a romantic partner, family member, friend, or colleague. Chocolate also symbolizes joy, and that’s always a good thing to spread around. Chocolate gifts for delivery are a winner every time."
+    },
+    {
+      "type": "paragraph",
+      "text": "A box of chocolate sent on Valentine’s Day to your sweetheart has a different symbolism than chocolate sent to Mom on Mother’s Day, but there is that undercurrent of warmth, happiness, and sweetness common to both. Know someone going through a tough time? Send them chocolate to cheer them up. Whatever life throws at you, the good and bad, chocolate makes it better. It just does."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I Give Chocolate as a Gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chocolate is an appropriate gift for virtually any occasion. Send a candy gift basket to say thank you, congratulations, or thinking of you. After all, who doesn’t love candy? So the question isn’t “Can I give chocolate as a gift,” but “Wouldn’t chocolate make a great gift?”"
+    },
+    {
+      "type": "subheading",
+      "text": "Chocolate Gift Baskets Overflowing with Chocolate Goodness"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sending chocolate to your sweetheart is the best way to sweeten up anyone’s day. Proflowers’ online selection of chocolate gift baskets offers beautifully assorted artisan chocolate creations guaranteed to temp and delight any chocolate lover! Choose plump, fresh strawberries that have been hand-dipped in luscious Belgian white, dark, or milk chocolate. These popular chocolate treats are also available with a mix of chocolate and sea salted caramel for those who like their chocolate with a little twist. Other varietal chocolate gift baskets include decadent assortments of chocolate covered nuts, caramels, trays of dried fruit dipped in chocolate, and other snack favorites that have been drenched in chocolate luxury that nobody will be able to resist."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our online chocolate gift basket also includes luxury chocolate confections from famed chocolatiers like Godiva. Our chocolate gift baskets include all the Godiva chocolate covered love you can handle in one box. Order the ultimate combination of chocolate covered treats online from Proflowers and deliver chocolate sweetness to your sweetheart."
+    },
+    {
+      "type": "subheading",
+      "text": "Online Chocolate Covered Baked Sweets"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you’re shopping for a holiday, birthday, anniversary, or special occasion, Proflowers’ online collection of chocolate gift baskets isn’t limited to chocolate covered fruits and candies. We also take everyone’s favorite baked goods to the next level of chocolate perfection by dipping them in luxurious Belgian chocolate. Your sweetheart can savor the sweetness of chocolate covered Oreo cookies, chocolate dipped cake pops, chocolate covered cheesecake bites, and chocolate covered mini donuts all elegantly arranged in a beautifully delicious gift basket."
+    },
+    {
+      "type": "subheading",
+      "text": "Online Chocolate Gift Baskets Deliver Sweetness to Your Sweetheart"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine the look of joy on your loved one’s face when greeted by a sinfully delicious chocolate gift basket delivery of their favorite confections delivered by Proflowers. Chocolate delivery wherever you need it is as easy as the click of a button when you shop online at Proflowers. All you need to do to have your chocolate gift basket delivered as early as the same or next day is to choose your online chocolate gift and select the desired delivery date and location. Chocolate delivery is available to businesses and residences, with both day and evening delivery options available. Order early to get your preferred delivery date and let Proflowers deliver that sweet, special joy that only chocolate can give!"
+    },
+    {
+      "type": "subheading",
+      "text": "Send Chocolates and More"
+    },
+    {
+      "type": "paragraph",
+      "text": "Along with chocolate and flowers, Proflowers offers a wide selection of gifts for every occasion. Our meat and cheese baskets are perfect for picnics, parties, and celebrations. Want to send a special gift to the women in your life? We have an assortment of gift baskets for her, whether for a birthday, graduation, new baby--or just because! Pamper her with luxurious spa gift baskets, such as our Lavender Spa Gift Basket featuring lotions, soaps, bath bombs, and more! Our food gift baskets are perennial best-sellers for obvious reasons. Whatever your gift needs for family and friends, Proflowers delivers!"
+    }
+  ],
+  "productIds": [
+    "chocolates-1",
+    "chocolates-2",
+    "chocolates-3",
+    "chocolates-4",
+    "chocolates-5",
+    "chocolates-6",
+    "chocolates-7",
+    "chocolates-8",
+    "chocolates-9",
+    "chocolates-10",
+    "chocolates-11",
+    "chocolates-12",
+    "chocolates-13",
+    "chocolates-14",
+    "chocolates-15",
+    "chocolates-16",
+    "chocolates-17",
+    "chocolates-18"
+  ]
+}

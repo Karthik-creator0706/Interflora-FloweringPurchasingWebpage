@@ -1,0 +1,114 @@
+{
+  "slug": "properks",
+  "file": "properks.html",
+  "template": "content",
+  "title": "ProPerks",
+  "breadcrumb": [],
+  "heading": null,
+  "intro": null,
+  "filters": [],
+  "blocks": [
+    {
+      "type": "banner",
+      "image": "images/boximage17.jpeg.png",
+      "heading": "Join ProPerks",
+      "text": "Create an account or sign in to your existing account to receive free delivery all year for a one-time cost of only Rs.999.",
+      "button": {
+        "text": "Get Started",
+        "href": "Sign In.html"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why Choose ProPerks"
+    },
+    {
+      "type": "actions",
+      "items": [
+        {
+          "icon": "fa-gift",
+          "title": "Exclusive offers",
+          "text": "Join thousands of members and receive exclusive offers and early access to new products."
+        },
+        {
+          "icon": "fa-truck",
+          "title": "Free delivery all year",
+          "text": "For just Rs.999 a year, you will receive free delivery on all orders."
+        },
+        {
+          "icon": "fa-piggy-bank",
+          "title": "It pays for itself",
+          "text": "After just a few orders, you'll save more than the cost of a ProPerks membership."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "subheading",
+      "text": "How do I access my membership?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Simply “Sign In” using the email registered to your ProPerks Icon membership to have access to your membership."
+    },
+    {
+      "type": "subheading",
+      "text": "How long does my membership last?"
+    },
+    {
+      "type": "paragraph",
+      "text": "ProPerks Icon membership lasts for one calendar year from the date you join. After your membership expires, you will no longer get free delivery, but will still have access to all your account information like order history and your saved addresses."
+    },
+    {
+      "type": "subheading",
+      "text": "Does my membership auto-renew?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. You must manually renew your ProPerks Icon membership in order to continue receiving the benefits."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I use my ProPerks Icon membership with coupon codes?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, you are free to use coupons along with your ProPerks Icon membership."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I use my ProPerks Icon free delivery benefit with a third-party discount or affiliate program?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Please check with your third-party discount or affiliate program. Each program has its own terms and conditions."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Additional Questions?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not sure if you are already a member? Check your membership status in your account."
+    },
+    {
+      "type": "paragraph",
+      "text": "Please reach out to our customer service team via the chat box in the lower right corner of our website."
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "ProPerks Terms & Conditions",
+          "href": "ProPerks Terms Conditions.html"
+        }
+      ]
+    }
+  ]
+}

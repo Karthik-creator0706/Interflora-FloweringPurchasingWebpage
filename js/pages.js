@@ -1,0 +1,511 @@
+// pages.js - one function per page TEMPLATE.
+// Each page JSON has a "template" field (home, category, content, product, cart,
+// signin, signup, search, track). app.js calls the matching function below.
+// `main` is the empty <main id="page"> element; `page` is the page's JSON.
+
+const PAGE_SIZE = 12; // products shown before "Load more"
+
+const Templates = {
+
+  // ---------- Home page ----------
+  home(main, page) {
+    main.innerHTML = renderBlocks(page.blocks) + recentlyViewed(page.recentHeading);
+
+    // Remember the zip + date typed into the "Start Here" box, then go shopping.
+    const form = document.getElementById('heroForm');
+    if (!form) return;
+    const saved = Store.delivery();
+    form.zip.value = saved.zip || '';
+    form.date.value = saved.date || '';
+    form.date.min = todayISO();
+    onValidSubmit(form, () => {
+      Store.setDelivery({ zip: form.zip.value, date: form.date.value });
+      location.href = encodeURI(page.blocks[0].button.href);
+    });
+  },
+
+  // ---------- Any page that is mostly text (About, Delivery, Sitemap, Help ...) ----------
+  content(main, page) {
+    main.innerHTML = `
+      ${renderBreadcrumb(page.breadcrumb)}
+      ${page.heading ? pageTitle(page.heading, 'text-center my-3') : ''}
+      <div class="mx-auto readable">${renderBlocks(page.blocks)}</div>`;
+  },
+
+  // ---------- Product list pages (Roses, Birthday, All Gifts ...) ----------
+  category(main, page) {
+    const all = (page.productIds || []).map(id => PRODUCTS_BY_ID[id]).filter(Boolean);
+    const filters = page.filters.filter(f => f.label !== 'Sort');
+    const sortFilter = page.filters.find(f => f.label === 'Sort');
+    const state = { chosen: {}, sort: 'Relevance', shown: PAGE_SIZE };
+
+    main.innerHTML = `
+      ${renderBreadcrumb(page.breadcrumb)}
+      ${pageTitle(page.heading)}
+      ${page.intro ? `<p class="text-secondary intro clamp" id="intro">${esc(page.intro)}</p>
+        <button class="btn btn-link btn-sm p-0 mb-2" id="introToggle">Read more</button>` : ''}
+
+      ${all.length ? `
+      <div class="filter-bar d-flex flex-wrap gap-2 align-items-center border-top border-bottom py-3 my-3">
+        ${sortFilter ? `<select class="form-select form-select-sm w-auto" id="sortSelect" aria-label="Sort">
+          ${each(sortFilter.options, o => `<option>${esc(o)}</option>`)}</select>` : ''}
+        ${each(filters, (f, i) => `
+          <div class="dropdown">
+            <button class="btn btn-sm btn-outline-dark dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+              ${esc(f.label)} <span class="badge text-bg-dark d-none" data-fcount="${esc(f.label)}"></span>
+            </button>
+            <div class="dropdown-menu p-3 shadow-sm">
+              ${each(f.options, (o, j) => {
+                // how many products on this page match this option? 0 = greyed out
+                const n = all.filter(p => matchesFilter(p, f.label, o)).length;
+                return `
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="f${i}_${j}" data-filter="${esc(f.label)}" value="${esc(o)}" ${n ? '' : 'disabled'}>
+                  <label class="form-check-label text-nowrap d-flex justify-content-between gap-3" for="f${i}_${j}">${esc(o)} <span class="text-secondary small">${n}</span></label>
+                </div>`;
+              })}
+            </div>
+          </div>`)}
+        <span class="ms-auto small text-secondary" id="resultCount"></span>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mb-3" id="chips"></div>
+      <div id="grid"></div>
+      <div class="text-center mt-4" id="more"></div>` : `
+      <div class="empty-state text-center my-4 p-4 p-md-5 reveal">
+        <span class="action-icon mx-auto"><i class="fa-solid fa-seedling"></i></span>
+        <h2 class="h4 mt-3 page-title">Fresh blooms are on their way</h2>
+        <p class="text-secondary">This collection is being restocked. Meanwhile, try one of these:</p>
+        ${page.suggestions?.length ? `<div class="d-flex flex-wrap justify-content-center gap-2">${each(page.suggestions, s => `<a class="btn btn-outline-dark rounded-pill px-4" href="${href(s.href)}">${esc(s.label)}</a>`)}</div>` : ''}
+      </div>
+      <h2 class="section-title">Our Best Sellers</h2>
+      ${productGrid(PRODUCTS.filter(x => x.category === 'all-best-sellers').slice(0, 4))}`}
+
+      <div class="mt-5 mx-auto readable">${renderBlocks(page.blocks)}</div>`;
+
+    // "Read more" for long intros
+    document.getElementById('introToggle')?.addEventListener('click', e => {
+      const open = document.getElementById('intro').classList.toggle('clamp');
+      e.target.textContent = open ? 'Read more' : 'Read less';
+    });
+    if (!all.length) return;
+
+    const boxes = () => main.querySelectorAll('[data-filter]');
+    const draw = () => {
+      let list = all.filter(p => filters.every(f => {
+        const picked = state.chosen[f.label] || [];
+        return !picked.length || picked.some(option => matchesFilter(p, f.label, option));
+      }));
+      if (/low/i.test(state.sort)) list = [...list].sort((a, b) => a.price - b.price);
+      if (/high/i.test(state.sort)) list = [...list].sort((a, b) => b.price - a.price);
+
+      document.getElementById('grid').innerHTML = list.length
+        ? productGrid(list.slice(0, state.shown))
+        : `<p class="text-center text-secondary py-5">No products match these filters.</p>`;
+      document.getElementById('resultCount').textContent = `${list.length} of ${all.length} products`;
+      document.getElementById('more').innerHTML = list.length > state.shown
+        ? `<button class="btn btn-outline-dark px-5" id="loadMore">Load more (${list.length - state.shown} left)</button>` : '';
+
+      // Little removable "chips" for every active filter
+      const active = Object.entries(state.chosen).flatMap(([label, opts]) => opts.map(o => ({ label, o })));
+      document.getElementById('chips').innerHTML = active.length ? each(active, c => `
+        <button class="btn btn-sm btn-light border rounded-pill chip" data-chip="${esc(c.label)}" data-value="${esc(c.o)}">
+          ${esc(c.o)} <i class="fa-solid fa-xmark ms-1"></i></button>`) + `<button class="btn btn-sm btn-link" data-chip="*">Clear all</button>` : '';
+      main.querySelectorAll('[data-fcount]').forEach(badge => {
+        const n = (state.chosen[badge.dataset.fcount] || []).length;
+        badge.textContent = n;
+        badge.classList.toggle('d-none', !n);
+      });
+      revealOnScroll();
+    };
+    const readBoxes = () => {
+      state.chosen = {};
+      boxes().forEach(b => { if (b.checked) (state.chosen[b.dataset.filter] ||= []).push(b.value); });
+      state.shown = PAGE_SIZE;
+      draw();
+    };
+
+    boxes().forEach(b => b.addEventListener('change', readBoxes));
+    document.getElementById('sortSelect')?.addEventListener('change', e => { state.sort = e.target.value; draw(); });
+    main.addEventListener('click', e => {
+      if (e.target.closest('#loadMore')) { state.shown += PAGE_SIZE; draw(); }
+      const chip = e.target.closest('[data-chip]');
+      if (chip) {
+        boxes().forEach(b => {
+          if (chip.dataset.chip === '*' || (b.dataset.filter === chip.dataset.chip && b.value === chip.dataset.value)) b.checked = false;
+        });
+        readBoxes();
+      }
+    });
+    draw();
+  },
+
+  // ---------- ProductDetails.html?id=roses-3 ----------
+  product(main, page) {
+    const p = PRODUCTS_BY_ID[new URLSearchParams(location.search).get('id')];
+    if (!p) {
+      main.innerHTML = `<div class="text-center py-5"><p class="lead">${esc(page.notFound)}</p><a class="btn btn-dark" href="Shop%20All.html">Shop All</a></div>`;
+      return;
+    }
+    document.title = `${p.name} | ${SITE.brand}`;
+    Store.addRecent(p.id);
+    const category = PAGES.find(x => x.slug === p.category);
+    const related = PRODUCTS.filter(x => x.category === p.category && x.id !== p.id).slice(0, 4);
+
+    main.innerHTML = `
+      ${renderBreadcrumb([{ label: 'Home', href: 'index.html' }, category && { label: category.title, href: category.file }, { label: p.name }].filter(Boolean))}
+      <div class="row g-4 g-lg-5">
+        <div class="col-md-6">
+          <div class="zoom rounded-4" id="zoom"><img src="${href(p.image)}" alt="${esc(p.name)}"></div>
+        </div>
+        <div class="col-md-6">${productBuyBox(p, 'pd', true)}</div>
+      </div>
+      ${related.length ? `<h2 class="section-title">${esc(page.relatedHeading)}</h2>${productGrid(related)}` : ''}
+      ${recentlyViewed(page.recentHeading, p.id)}`;
+
+    setupBuyBox(main, p, 'pd');
+
+    // Move the mouse over the photo to zoom into that spot.
+    const zoom = document.getElementById('zoom');
+    const img = zoom.querySelector('img');
+    zoom.addEventListener('mousemove', e => {
+      const r = zoom.getBoundingClientRect();
+      img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
+    });
+  },
+
+  // ---------- Cart + wishlist + checkout ----------
+  cart(main, page) {
+    const draw = () => {
+      const summary = cartSummary();
+      const wished = Store.wishlist().map(id => PRODUCTS_BY_ID[id]).filter(Boolean);
+      main.innerHTML = `
+        ${pageTitle(page.heading, 'mb-4')}
+        ${summary.lines.length ? `
+        <div class="row g-4">
+          <div class="col-lg-8">${cartLines(summary)}</div>
+          <div class="col-lg-4">
+            <div class="card border-0 bg-body-tertiary sticky-lg-top summary-card"><div class="card-body">
+              <h2 class="h5">Order Summary</h2>
+              ${cartTotals(summary)}
+              <button class="btn btn-dark btn-lg w-100 mt-3" data-bs-toggle="modal" data-bs-target="#checkoutModal">Checkout</button>
+              <a class="btn btn-link w-100" href="${href(page.emptyButton.href)}">${esc(page.emptyButton.text)}</a>
+            </div></div>
+          </div>
+        </div>` : emptyCart(page)}
+
+        <h2 class="section-title" id="wishlist">${esc(page.wishlistHeading)}</h2>
+        ${wished.length ? productGrid(wished) : `<p class="text-center text-secondary">${esc(page.wishlistEmpty)}</p>`}
+        ${checkoutModal(page.checkout)}`;
+
+      if (summary.lines.length) setupCheckout(page.checkout, summary);
+      revealOnScroll();
+    };
+
+    // Redraw whenever the cart or wishlist changes (but not while the checkout window is open).
+    document.addEventListener('store-changed', e => {
+      if (document.querySelector('#checkoutModal.show')) return;
+      if (e.detail === 'if_wishlist' || e.detail === 'if_cart') setTimeout(draw);
+    });
+    draw();
+    if (location.hash === '#wishlist') document.getElementById('wishlist').scrollIntoView();
+  },
+
+  // ---------- Sign In ----------
+  signin(main, page) {
+    main.innerHTML = authCard(page, `
+      ${each(page.fields, f => formField(f))}
+      <div class="alert alert-danger d-none" id="authError"></div>
+      <button class="btn btn-dark w-100 btn-lg">${esc(page.button)}</button>
+      <div class="d-flex flex-wrap justify-content-between gap-2 mt-3 small">
+        <a href="#" id="forgot">${esc(page.forgotText)}</a>
+        <span>${esc(page.signupText)} <a href="${href(page.signupLink.href)}">${esc(page.signupLink.label)}</a></span>
+      </div>`);
+    const form = main.querySelector('form');
+    document.getElementById('forgot').onclick = e => { e.preventDefault(); showError(page.forgotMessage); };
+    onValidSubmit(form, () => {
+      const user = Store.findUser(form.email.value.trim());
+      if (!user || user.password !== form.password.value) return showError(page.wrongLogin);
+      Store.signIn(user.email);
+      showToast(`${page.welcome}, ${user.firstName}!`);
+      setTimeout(() => { location.href = 'index.html'; }, 800);
+    });
+  },
+
+  // ---------- Sign Up ----------
+  signup(main, page) {
+    const [first, last, ...rest] = page.fields;
+    main.innerHTML = authCard(page, `
+      <div class="row"><div class="col-sm-6">${formField(first)}</div><div class="col-sm-6">${formField(last)}</div></div>
+      ${each(rest, f => formField(f))}
+      <ul class="list-unstyled small mb-3 pw-rules" id="pwRules">
+        <li data-rule=".{8,18}">8-18 characters</li>
+        <li data-rule="[a-z]">1 lowercase letter</li>
+        <li data-rule="[A-Z]">1 uppercase letter</li>
+        <li data-rule="[^A-Za-z0-9]">1 special character</li>
+      </ul>
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="terms" required>
+        <label class="form-check-label" for="terms"><a href="${href(page.terms.href)}" target="_blank">${esc(page.terms.label)}</a></label>
+      </div>
+      <div class="alert alert-danger d-none" id="authError"></div>
+      <button class="btn btn-dark w-100 btn-lg">${esc(page.button)}</button>
+      <p class="text-center mt-3 small">${esc(page.signinText)} <a href="${href(page.signinLink.href)}">${esc(page.signinLink.label)}</a></p>`);
+    const form = main.querySelector('form');
+
+    // Tick each password rule green while the user types.
+    form.password.addEventListener('input', () => {
+      main.querySelectorAll('[data-rule]').forEach(li => {
+        const ok = new RegExp(li.dataset.rule).test(form.password.value) && (li.dataset.rule !== '.{8,18}' || form.password.value.length <= 18);
+        li.classList.toggle('ok', ok);
+      });
+    });
+    onValidSubmit(form, () => {
+      const email = form.email.value.trim();
+      if (Store.findUser(email)) return showError(page.emailTaken);
+      Store.addUser({ firstName: form.firstName.value.trim(), lastName: form.lastName.value.trim(), email, password: form.password.value });
+      showToast(page.created);
+      setTimeout(() => { location.href = encodeURI(page.signinLink.href); }, 1200);
+    });
+  },
+
+  // ---------- search.html?q=rose ----------
+  search(main, page) {
+    const q = new URLSearchParams(location.search).get('q') || '';
+    main.innerHTML = `
+      ${pageTitle(page.heading, 'mb-3')}
+      <form class="input-group input-group-lg mb-4" action="search.html">
+        <input class="form-control" type="search" name="q" value="${esc(q)}" placeholder="${esc(page.placeholder)}" autofocus>
+        <button class="btn btn-dark" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+      <div id="results"></div>
+      <div class="row mt-4">${each(page.groups, g => `
+        <div class="col-md-6 mb-4"><h2 class="h5">${esc(g.title)}</h2>${linkButtons(g.links)}</div>`)}
+      </div>`;
+    if (!q.trim()) return;
+
+    const { pages, products } = searchProducts(q);
+    const shown = products.slice(0, 48);
+    document.getElementById('results').innerHTML = `
+      ${pages.length ? `<p class="mb-2">Collections: ${each(pages.slice(0, 10), p => `<a class="badge text-bg-light border text-decoration-none fs-6 fw-normal me-1 mb-1" href="${href(p.file)}">${esc(p.title)}</a>`)}</p>` : ''}
+      <p class="text-secondary">${products.length ? `${products.length} products found for "<strong>${esc(q)}</strong>"${products.length > shown.length ? ` - showing the first ${shown.length}` : ''}` : esc(page.noResults)}</p>
+      ${productGrid(shown)}`;
+  },
+
+  // ---------- Track Your Order ----------
+  track(main, page) {
+    const user = Store.currentUser();
+    const mine = user ? Store.orders().filter(o => o.email === user.email).reverse() : [];
+    main.innerHTML = `
+      <div class="row g-4">
+        <div class="col-lg-6">
+          ${pageTitle(page.heading)}
+          <p class="text-secondary">${esc(page.intro)}</p>
+          <form novalidate>
+            ${each(page.fields, f => formField(f))}
+            <button class="btn btn-dark btn-lg w-100">${esc(page.button)}</button>
+          </form>
+          <div id="trackResult" class="mt-4"></div>
+          ${user ? '' : `<p class="mt-3"><a href="${href(page.signInNote.href)}">${esc(page.signInNote.text)}</a></p>`}
+        </div>
+        <div class="col-lg-5 offset-lg-1">
+          <div class="card border-0 bg-body-tertiary"><div class="card-body">
+            <h2 class="h5">${esc(page.hoursHeading)}</h2>
+            <dl class="mb-0">${each(page.hours, h => `<dt>${esc(h.label)}</dt><dd class="text-secondary">${esc(h.value)}</dd>`)}</dl>
+          </div></div>
+          ${mine.length ? `<h2 class="h5 mt-4">Your orders</h2><ul class="list-group">${each(mine, o => `
+            <li class="list-group-item d-flex justify-content-between gap-2"><span><strong>${esc(o.id)}</strong><br><small>${esc(o.date)} &middot; ${o.items.length} item(s)</small></span>
+            <button class="btn btn-sm btn-outline-dark align-self-center" data-track="${esc(o.id)}" data-last="${esc(o.lastName)}">Track</button></li>`)}</ul>` : ''}
+        </div>
+      </div>`;
+
+    const form = main.querySelector('form');
+    const icons = ['fa-receipt', 'fa-seedling', 'fa-truck', 'fa-house-circle-check'];
+    const show = (id, last) => {
+      const order = Store.orders().find(o => o.id.toLowerCase() === id.trim().toLowerCase() && o.lastName.toLowerCase() === last.trim().toLowerCase());
+      const box = document.getElementById('trackResult');
+      if (!order) { box.innerHTML = `<div class="alert alert-warning">${esc(page.notFound)}</div>`; return; }
+      const step = orderStep(order);
+      box.innerHTML = `<div class="card fade-in"><div class="card-body">
+        <h3 class="h6">Order ${esc(order.id)} &middot; ${money(order.total)}</h3>
+        <p class="small text-secondary mb-3">Delivery on ${esc(order.date)} to ${esc(order.name)}</p>
+        <div class="progress mb-3" style="height: 6px"><div class="progress-bar bg-success" style="width: ${(step / 3) * 100}%"></div></div>
+        <div class="d-flex order-steps">${each(page.statuses, (s, i) => `<div class="step ${i <= step ? 'done' : ''}"><i class="fa-solid ${icons[i]}"></i>${esc(s)}</div>`)}</div>
+      </div></div>`;
+    };
+    onValidSubmit(form, () => show(form.orderId.value, form.lastName.value));
+    main.querySelectorAll('[data-track]').forEach(b => b.addEventListener('click', () => {
+      form.orderId.value = b.dataset.track;
+      form.lastName.value = b.dataset.last;
+      show(b.dataset.track, b.dataset.last);
+    }));
+  }
+};
+
+// =====================================================================
+// Shared helpers - written once, used by several templates (and app.js)
+// =====================================================================
+
+const todayISO = () => new Date().toISOString().slice(0, 10);
+
+// Run `fn` only when every field of the form is valid; otherwise show Bootstrap's red messages.
+function onValidSubmit(form, fn) {
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    form.classList.add('was-validated');
+    if (form.checkValidity()) fn();
+  });
+}
+
+// Everything the cart page AND the cart drawer need, worked out in one place.
+function cartSummary() {
+  const lines = Store.cart()
+    .map((l, index) => ({ ...l, index, product: PRODUCTS_BY_ID[l.id] }))
+    .filter(l => l.product)
+    .map(l => ({ ...l, unit: l.product.price + l.extra }));
+  const subtotal = lines.reduce((s, l) => s + l.unit * l.qty, 0);
+  const savings = lines.reduce((s, l) => s + (l.product.oldPrice ? (l.product.oldPrice - l.product.price) * l.qty : 0), 0);
+  const delivery = subtotal === 0 || subtotal >= SITE.freeDeliveryOver ? 0 : SITE.deliveryFee;
+  return { lines, subtotal, savings, delivery, total: subtotal + delivery };
+}
+
+const emptyCart = page => `
+  <div class="text-center py-5 bg-body-tertiary rounded-4">
+    <i class="fa-solid fa-bag-shopping display-4 text-secondary"></i>
+    <p class="lead mt-3">${esc(page.emptyText)}</p>
+    <a class="btn btn-dark" href="${href(page.emptyButton.href)}">${esc(page.emptyButton.text)}</a>
+  </div>`;
+
+// Name, price, size, quantity and buttons - used by the product page AND quick view.
+function productBuyBox(p, prefix, full) {
+  const { sizes, highlights } = SITE.productOptions;
+  return `
+    <h1 class="page-title ${full ? '' : 'h3'}">${esc(p.name)}</h1>
+    <p class="text-secondary">${esc(p.description)}</p>
+    <p class="fs-3 price mb-1"><span data-price>${money(p.price)}</span>
+      ${p.oldPrice ? `<del class="fs-5">${money(p.oldPrice)}</del> ${offBadge(p, 'fs-6')}` : ''}</p>
+    <p class="small text-success">Inclusive of all taxes</p>
+    <h2 class="h6 mt-3">Choose a size</h2>
+    ${sizePicker(sizes, prefix)}
+    <div class="d-flex gap-2 align-items-center mb-3">${qtyStepper(prefix + 'qty')}${wishButton(p, 'btn-outline-dark')}</div>
+    <div class="d-grid gap-2 d-sm-flex">
+      <button class="btn btn-dark btn-lg flex-fill" data-buy="add"><i class="fa-solid fa-bag-shopping me-2"></i>Add To Cart</button>
+      <button class="btn btn-outline-dark btn-lg flex-fill" data-buy="now">Buy Now</button>
+    </div>
+    ${full
+      ? `<ul class="list-unstyled mt-4 small">${each(highlights, h => `<li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>${esc(h)}</li>`)}</ul>`
+      : `<a class="d-inline-block mt-3" href="${esc(productUrl(p.id))}">See full details &rarr;</a>`}`;
+}
+
+// Wire up the buy box inside `root` (price follows the chosen size, buttons add to cart).
+function setupBuyBox(root, p, prefix) {
+  const { sizes } = SITE.productOptions;
+  const size = () => sizes[root.querySelector(`[name=${prefix}size]:checked`).value];
+  const qty = () => Math.min(20, Math.max(1, parseInt(root.querySelector(`#${prefix}qty`).value, 10) || 1));
+  root.querySelectorAll(`[name=${prefix}size]`).forEach(r => r.addEventListener('change', () => {
+    root.querySelector('[data-price]').textContent = money(p.price + size().extra);
+  }));
+  root.querySelectorAll('[data-buy]').forEach(btn => btn.addEventListener('click', () => {
+    Store.addToCart(p.id, qty(), size().label, size().extra);
+    if (btn.dataset.buy === 'now') { location.href = 'Cart.html'; return; }
+    flashAdded(btn);
+    showToast(`${p.name} added to cart`, 'Cart.html');
+  }));
+}
+
+// A strip of the products this visitor looked at recently.
+function recentlyViewed(heading, skipId) {
+  const list = Store.recent().filter(id => id !== skipId).map(id => PRODUCTS_BY_ID[id]).filter(Boolean).slice(0, 4);
+  return list.length ? `<h2 class="section-title">${esc(heading || 'Recently Viewed')}</h2>${productGrid(list)}` : '';
+}
+
+// Search products + collections. Used by search.html AND the header suggestions.
+function searchProducts(q) {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean).map(w => w.replace(/s$/, ''));
+  const hits = text => words.every(w => text.toLowerCase().includes(w));
+  const pages = PAGES.filter(p => p.productCount && hits(`${p.title} ${p.file}`));
+  const seen = new Set();
+  const products = PRODUCTS.filter(p => {
+    const key = p.name + p.image; // the same bouquet is listed on many pages
+    if (seen.has(key) || !hits(`${p.name} ${p.description} ${p.category.replace(/-/g, ' ')}`)) return false;
+    seen.add(key);
+    return true;
+  });
+  return { pages, products };
+}
+
+// Does product p fit the filter option? (e.g. label "Color", option "Pink")
+function matchesFilter(p, label, option) {
+  if (label === 'Price Range') {
+    const nums = option.match(/\d+/g).map(Number);
+    return /above/i.test(option) ? p.price >= nums[0] : p.price >= nums[0] && p.price <= nums[1];
+  }
+  const text = `${p.name} ${p.description} ${p.category.replace(/-/g, ' ')}`.toLowerCase();
+  const words = /multi|mixed/i.test(option) ? ['mix', 'multi'] : [option.toLowerCase().replace(/(ies|s)$/, '')];
+  return words.some(w => text.includes(w));
+}
+
+// Pretend progress for practice orders, based on the delivery date.
+function orderStep(order) {
+  const today = todayISO();
+  if (order.date < today) return 3;
+  if (order.date === today) return 2;
+  return Date.now() - order.created > 60 * 60 * 1000 ? 1 : 0;
+}
+
+const authCard = (page, inner) => `
+  <div class="row justify-content-center"><div class="col-sm-10 col-md-7 col-lg-5">
+    <div class="card shadow-sm border-0 my-2 my-md-4 fade-in"><div class="card-body p-4 p-md-5">
+      <h1 class="h3 text-center mb-1 auth-title">${esc(page.heading)}</h1>
+      <p class="text-center text-secondary mb-4">${esc(page.subheading)}</p>
+      <form novalidate>${inner}</form>
+    </div></div></div></div>`;
+
+function showError(message) {
+  const box = document.getElementById('authError');
+  box.textContent = message;
+  box.classList.remove('d-none');
+  box.classList.remove('shake'); void box.offsetWidth; box.classList.add('shake'); // restart the animation
+}
+
+function checkoutModal(c) {
+  const saved = Store.delivery();
+  const user = Store.currentUser();
+  const prefill = { zip: saved.zip, date: saved.date, name: user ? `${user.firstName} ${user.lastName}` : '', lastName: user?.lastName };
+  return `
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-sm-down"><div class="modal-content">
+        <form novalidate id="checkoutForm" class="d-flex flex-column h-100">
+          <div class="modal-header"><h2 class="modal-title h5" id="checkoutTitle">${esc(c.heading)}</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+          <div class="modal-body">${each(c.fields, f => formField(f, prefill[f.name] || ''))}</div>
+          <div class="modal-footer"><button class="btn btn-dark btn-lg w-100">${esc(c.button)}</button></div>
+        </form>
+      </div></div>
+    </div>`;
+}
+
+function setupCheckout(c, summary) {
+  const form = document.getElementById('checkoutForm');
+  form.date.min = todayISO();
+  onValidSubmit(form, () => {
+    const order = {
+      id: 'IF' + String(Date.now()).slice(-7),
+      ...Object.fromEntries(new FormData(form)),
+      email: Store.currentUser()?.email || null,
+      items: summary.lines.map(l => ({ id: l.id, name: l.product.name, size: l.size, qty: l.qty, price: l.unit })),
+      total: summary.total,
+      created: Date.now()
+    };
+    Store.addOrder(order);
+    Store.clearCart();
+    form.querySelector('.modal-body').innerHTML = `
+      <div class="text-center py-3 fade-in">
+        <i class="fa-solid fa-circle-check text-success display-4 pop"></i>
+        <p class="mt-3">${esc(c.success)}</p>
+        <p class="fs-3 fw-bold">${esc(order.id)}</p>
+        <a class="btn btn-outline-dark" href="Track%20Your%20Order.html">Track Your Order</a>
+      </div>`;
+    form.querySelector('.modal-footer').remove();
+    document.getElementById('checkoutModal').addEventListener('hidden.bs.modal', () => location.reload());
+  });
+}

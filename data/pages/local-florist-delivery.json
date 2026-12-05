@@ -1,0 +1,159 @@
+{
+  "slug": "local-florist-delivery",
+  "file": "Local Florist Delivery.html",
+  "template": "category",
+  "title": "Local Florist Delivered Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Local Florist Delivered Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Local Florist Delivered Flowers",
+  "intro": "Looking for quick and easy local flower delivery? Look no further than Proflowers! Our beautiful florist-delivered bouquets are fresh, vibrant, and ready to send any message you need — straight from a local florist to your recipient. Whether you’re celebrating a special occasion or just want to let someone know that you’re thinking of them, we can help you show your affection with a flower arrangement that is sure to impress.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Send the Perfect Florist-Designed Flowers Today"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shop all flowers, and discover the wide range of selections offered. Whether you're shopping for birthday flowers to celebrate someone's special day or sympathy flowers after learning of a loss, Proflowers has the perfect floral arrangement or bouquet for the event."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Local Florist Delivered Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "How much does it cost to have flowers delivered?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Within the United States, our specialty gifts, flowers, and plants can be shipped with FedEx®, UPS®, USPS®, or even be delivered by local florists in your recipient’s area. Standard shipping and delivery charges start as low as $19.99, though prices may vary by delivery location, shipping time, or calendar day. Delivery is available Monday through Saturday, with Sunday delivery available in select areas."
+    },
+    {
+      "type": "paragraph",
+      "text": "As the go-to provider for local florist delivery, Proflowers always includes the finest blooms in each of our bouquets. And, you can also score a deal on our local flower delivery with our seasonal and holiday discounts offered throughout the year that bring our bouquets down to even more affordable prices. Need flower delivery tomorrow or even sooner? We also offer same-day flower delivery for many of our bouquets. Whether your friend just got news of a promotion and you want to send congratulations flowers to celebrate, or your anniversary slipped your mind and you need a bouquet of romantic red roses ASAP, we have you covered."
+    },
+    {
+      "type": "subheading",
+      "text": "Are Florist's Flowers Better?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lots of time, yes, a local florist’s flowers could be the best you’ll get anywhere, as these professional florists understand the powerful effect of a lovely flower arrangement. Along with the in-house designers at Proflowers, local florists go the extra mile to ensure that a flower delivery puts a smile on the face of the person receiving it. So much thought goes into creating a stunning bouquet. There is no mass production when it comes to flower arranging. It is an art form, and the results reflect that. Think of florists as artists because flowers delight all the senses. No matter if you’re sending a box of flowers direct from Proflowers, or sending flowers from a local florist, you can rest assured knowing all of our bouquets arrive at peak quality every time."
+    },
+    {
+      "type": "subheading",
+      "text": "What Types of Flowers do Florists Sell?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Texture, hue, height, volume, and species are all key factors that not only go into deciding on the arrangement of a florist-designed bouquet. Proflowers works with a mix of top growers in order to provide a versatile, high-quality assortment of breathtaking blossoms. From spray roses to snapdragons, we have a rainbow of options available at your fingertips to wow your special someone. For instance, with a rose delivery, you can choose from roses in every shade or even send a miniature rose plant. Send your spouse or romantic partner red roses, choose yellow roses for friends, white roses for new beginnings such as graduations or a new job, and pink roses to say \"thank you.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep in mind that, when you order a Proflowers flower delivery, you are supporting the local economy. Our florists run small businesses and depend on services such as Proflowers to receive customer orders. Many local flower shops gain new customers based on the beautiful blooms sent via Proflowers to recipients. A local florist delivery to your special someone will really make their day."
+    },
+    {
+      "type": "subheading",
+      "text": "Do Florists Deliver Flowers Faster?"
+    },
+    {
+      "type": "paragraph",
+      "text": "With our local florist-delivered flowers, we connect directly to some of the world's top growers and ensure speedy delivery of freshly-cut blooms to your doorstep. Did the acceptance letter to her dream college just come in the mail? We have you covered! Commemorate the moment with a stunning bouquet sent with same-day flower delivery from Proflowers. Just simply place your order before 2 p.m. (Monday-Friday) or 1 p.m. (Saturday-Sunday) in your recipient's time zone, and get your congratulations flowers sent today from a local florist."
+    },
+    {
+      "type": "subheading",
+      "text": "Are Florist Delivered Flowers Fresher?"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we have put in the time to cultivate relationships with growers to create a beautifully curated selection of quality flowers online, and to give you the assurance that your \"thank you,” \"miss you,\" or \"happy birthday\" blooms arrive field fresh. Whether a colorful mixed bouquet packed with vibrant lilies, carnations, and lush foliage or a sleek, roses-only arrangement, our designers hand-select only the freshest stems for all of our bouquets."
+    }
+  ],
+  "productIds": [
+    "local-florist-delivery-1",
+    "local-florist-delivery-2",
+    "local-florist-delivery-3",
+    "local-florist-delivery-4",
+    "local-florist-delivery-5",
+    "local-florist-delivery-6",
+    "local-florist-delivery-7",
+    "local-florist-delivery-8",
+    "local-florist-delivery-9",
+    "local-florist-delivery-10",
+    "local-florist-delivery-11",
+    "local-florist-delivery-12",
+    "local-florist-delivery-13",
+    "local-florist-delivery-14",
+    "local-florist-delivery-15",
+    "local-florist-delivery-16",
+    "local-florist-delivery-17",
+    "local-florist-delivery-18",
+    "local-florist-delivery-19",
+    "local-florist-delivery-20"
+  ]
+}

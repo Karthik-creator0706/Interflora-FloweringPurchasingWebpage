@@ -1,0 +1,403 @@
+// render.js - small functions that turn JSON data into HTML text.
+// Every function here RETURNS a string of HTML; app.js / pages.js put it on the page.
+// Pieces used in more than one place (cart lines, size picker, page title ...)
+// live here ONCE, so a change in one spot updates the whole site.
+
+// ---------- helpers ----------
+
+// esc() makes text safe to put inside HTML. Without it, a product called
+// "<b>Rose" would turn the rest of the page bold.
+function esc(value) {
+  return String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// href() turns a file name like "All Flowers.html" into a safe link ("All%20Flowers.html").
+function href(link) {
+  if (!link) return '#';
+  return esc(/^(https?:|tel:|mailto:)/.test(link) ? link : encodeURI(link));
+}
+const isExternal = link => /^https?:/.test(link || '');
+const newTab = link => (isExternal(link) ? 'target="_blank" rel="noopener"' : '');
+
+// money(650) -> "Rs.650"   (Indian number format: Rs.1,50,000)
+const money = amount => SITE.currency + Number(amount).toLocaleString('en-IN');
+
+// Percent off, worked out from the prices so it is always correct.
+const percentOff = p => (p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0);
+
+// Link to a product's own page.
+const productUrl = id => `ProductDetails.html?id=${encodeURIComponent(id)}`;
+
+// Map over a list and glue the HTML pieces together (used everywhere).
+const each = (list, fn) => (list || []).map(fn).join('');
+
+// The big serif page heading used on most pages.
+const pageTitle = (text, extra = '') => `<h1 class="page-title ${extra}">${esc(text)}</h1>`;
+
+// A row of small outline buttons: [{ label, href }]
+const linkButtons = items => `<div class="d-flex flex-wrap gap-2">
+  ${each(items, l => `<a class="btn btn-outline-dark btn-sm" href="${href(l.href)}">${esc(l.label)}</a>`)}
+</div>`;
+
+// ---------- header ----------
+function renderHeader(site) {
+  const user = Store.currentUser();
+  const icon = l => {
+    const hide = l.desktopOnly ? 'd-none d-lg-inline-flex' : 'd-inline-flex';
+    if (l.id === 'account' && user) {
+      return `
+        <div class="dropdown ${hide}">
+          <a href="#" class="dropdown-toggle align-items-center gap-1 d-inline-flex" data-bs-toggle="dropdown" aria-expanded="false" title="Account">
+            <i class="fa-solid ${l.icon}"></i> <span class="d-none d-md-inline">Hi, ${esc(user.firstName)}</span>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+            <li><a class="dropdown-item" href="${href('Track Your Order.html')}">My Orders</a></li>
+            <li><a class="dropdown-item" href="${href('Cart.html#wishlist')}">My Wishlist</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><button class="dropdown-item" id="signOutBtn">Sign Out</button></li>
+          </ul>
+        </div>`;
+    }
+    const count = l.id === 'cart' || l.id === 'wishlist'
+      ? `<span class="count badge rounded-pill text-bg-danger" data-count="${l.id}"></span>` : '';
+    // The cart icon opens the slide-in drawer instead of leaving the page.
+    const drawer = l.id === 'cart' ? 'data-bs-toggle="offcanvas" data-bs-target="#cartDrawer"' : '';
+    return `<a href="${href(l.href)}" ${drawer} class="${hide} align-items-center gap-1" title="${esc(l.label)}">
+              <i class="fa-solid ${l.icon}"></i><span class="d-none d-xl-inline">${esc(l.label)}</span>${count}
+            </a>`;
+  };
+
+  const menu = each(site.menu, (item, i) => `
+    <li class="nav-item dropdown dropdown-mega">
+      <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="menu${i}">${esc(item.label)}</a>
+      <div class="dropdown-menu p-3 p-lg-4" aria-labelledby="menu${i}">
+        <div class="container"><div class="row g-3 g-lg-4">
+          ${each(item.columns, col => `
+            <div class="col-6 col-lg">
+              <div class="mega-title mb-2">${esc(col.title)}</div>
+              ${each(col.links, l => `<a class="mega-link" href="${href(l.href)}">${esc(l.label)}</a>`)}
+            </div>`)}
+        </div></div>
+      </div>
+    </li>`);
+
+  // Links that are hidden from the icon row on phones show up inside the menu instead.
+  const mobileExtras = each(site.headerLinks.filter(l => l.desktopOnly), l =>
+    `<li class="nav-item d-lg-none"><a class="nav-link" href="${href(l.href)}"><i class="fa-solid ${l.icon} me-2"></i>${esc(l.label)}</a></li>`);
+
+  return `
+    <div class="announcement text-center py-2 px-3">
+      <strong>${esc(site.announcement.text)}</strong>
+      <a class="ms-2 d-none d-sm-inline" href="${href(site.announcement.link.href)}">${esc(site.announcement.link.label)}</a>
+    </div>
+    <header class="site-header border-bottom bg-white sticky-top">
+      <div class="container d-flex align-items-center py-2 py-lg-3">
+        <button class="navbar-toggler d-lg-none me-2 border-0 fs-4 p-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <a href="index.html" class="brand">${esc(site.brand)}</a>
+        <nav class="header-icons ms-auto d-flex align-items-center">${each(site.headerLinks, icon)}</nav>
+      </div>
+      <nav class="navbar navbar-expand-lg py-0">
+        <div class="container">
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto">${menu}${mobileExtras}</ul>
+            <form class="header-search position-relative my-2 my-lg-0" role="search" action="search.html" autocomplete="off">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input class="form-control form-control-sm" type="search" name="q" id="headerSearch" placeholder="Search flowers..." aria-label="Search">
+              <div class="list-group shadow search-suggest d-none" id="searchSuggest"></div>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>`;
+}
+
+// ---------- footer ----------
+function renderFooter(site) {
+  const f = site.footer;
+  // Each link group: a plain heading on desktops, a tap-to-open button on phones.
+  const group = (g, i) => `
+    <div class="col-lg-3 footer-group">
+      <h6 class="d-none d-lg-block">${esc(g.title)}</h6>
+      <button class="footer-toggle d-lg-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#footGroup${i}" aria-expanded="false">
+        ${esc(g.title)} <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <ul class="list-unstyled small collapse d-lg-block mb-0" id="footGroup${i}">
+        ${each(g.links, l => `<li><a href="${href(l.href)}" ${newTab(l.href)}>${esc(l.label)}</a></li>`)}
+      </ul>
+    </div>`;
+  return `
+    <footer class="site-footer mt-5">
+      <div class="container py-4 py-lg-5">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <a href="index.html" class="brand brand-footer">${esc(site.brand)}</a>
+            <p class="small mt-2 mb-3 text-white-50">${esc(site.tagline)}</p>
+            <a class="footer-phone" href="tel:${esc(f.contact.phone.replace(/\D/g, ''))}"><i class="fa-solid fa-phone me-2"></i>${esc(f.contact.phone)}</a>
+            <p class="small text-white-50 mb-3">${esc(f.contact.note)}</p>
+            <div class="social d-flex gap-2">
+              ${each(f.social, s => `<a href="${href(s.href)}" ${newTab(s.href)} aria-label="${esc(s.network)}"><i class="fa-brands fa-${esc(s.network)}"></i></a>`)}
+            </div>
+          </div>
+          <div class="col-lg-8"><div class="row g-0 g-lg-4">${each(f.groups, group)}</div></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-1 py-3 small">
+          <span>${esc(f.copyright)}</span>
+          <span>${f.legal.map(esc).join(' &middot; ')}</span>
+        </div>
+      </div>
+    </footer>
+    <button class="btn btn-dark rounded-circle shadow back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>`;
+}
+
+// ---------- products ----------
+const priceTag = p => `${p.oldPrice ? `<del>${money(p.oldPrice)}</del>` : ''}${money(p.price)}`;
+const offBadge = (p, cls = '') => (percentOff(p) ? `<span class="badge text-bg-danger ${cls}">${percentOff(p)}% OFF</span>` : '');
+const wishButton = (p, cls = '') => `<button class="btn btn-wish ${cls} ${Store.isWished(p.id) ? 'active' : ''}" data-wish="${esc(p.id)}" aria-label="Add to wishlist" title="Wishlist"><i class="fa-solid fa-heart"></i></button>`;
+
+function productCard(p) {
+  const url = productUrl(p.id);
+  return `
+    <div class="col reveal">
+      <div class="card product-card h-100">
+        <div class="img-wrap">
+          <a href="${esc(url)}"><img src="${href(p.image)}" alt="${esc(p.name)}" loading="lazy"></a>
+          ${offBadge(p, 'badge-off')}
+          <div class="card-actions">
+            ${wishButton(p)}
+            <button class="btn" data-quick="${esc(p.id)}" aria-label="Quick view" title="Quick view"><i class="fa-solid fa-eye"></i></button>
+            <button class="btn" data-share="${esc(url)}" data-name="${esc(p.name)}" aria-label="Share" title="Share"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="card-body px-1 pb-2">
+          <h3 class="card-title"><a href="${esc(url)}">${esc(p.name)}</a></h3>
+          <p class="small text-secondary mb-1 text-truncate">${esc(p.description)}</p>
+          <div class="price">${priceTag(p)}</div>
+        </div>
+        <div class="px-1 pb-2 mt-auto">
+          <button class="btn btn-dark btn-sm w-100 btn-add" data-add="${esc(p.id)}"><i class="fa-solid fa-bag-shopping me-1"></i> Add To Cart</button>
+        </div>
+      </div>
+    </div>`;
+}
+
+const productGrid = products =>
+  `<div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-sm-3 g-md-4">${each(products, productCard)}</div>`;
+
+// Size choices + quantity stepper, used by the product page AND the quick-view popup.
+function sizePicker(sizes, prefix) {
+  return `<div class="d-flex flex-wrap gap-2 mb-3" role="radiogroup" aria-label="Size">
+    ${each(sizes, (s, i) => `
+      <input type="radio" class="btn-check" name="${prefix}size" id="${prefix}size${i}" value="${i}" ${i === 0 ? 'checked' : ''}>
+      <label class="btn btn-outline-dark btn-sm" for="${prefix}size${i}">${esc(s.label)}${s.extra ? ` <small>(+${money(s.extra)})</small>` : ''}</label>`)}
+  </div>`;
+}
+function qtyStepper(id, value = 1) {
+  return `<div class="input-group qty-stepper" data-stepper>
+    <button class="btn btn-outline-dark" type="button" data-step="-1" aria-label="Less">-</button>
+    <input type="number" class="form-control qty-input" id="${id}" value="${value}" min="1" max="20" aria-label="Quantity">
+    <button class="btn btn-outline-dark" type="button" data-step="1" aria-label="More">+</button>
+  </div>`;
+}
+
+// ---------- cart lines (used by the cart page AND the slide-in drawer) ----------
+// summary = cartSummary() from pages.js
+function cartLines(summary, compact = false) {
+  return `<ul class="list-group ${compact ? 'list-group-flush' : ''}">
+    ${each(summary.lines, l => `
+      <li class="list-group-item cart-line py-3">
+        <a href="${esc(productUrl(l.id))}"><img class="cart-thumb" src="${href(l.product.image)}" alt=""></a>
+        <div class="min-w-0">
+          <a class="fw-semibold d-block text-truncate" href="${esc(productUrl(l.id))}">${esc(l.product.name)}</a>
+          <div class="small text-secondary">${esc(l.size)} &middot; ${money(l.unit)} each</div>
+          <div class="input-group input-group-sm mt-2 qty-mini">
+            <button class="btn btn-outline-dark" data-line="${l.index}" data-change="-1" aria-label="Less">-</button>
+            <span class="form-control text-center">${l.qty}</span>
+            <button class="btn btn-outline-dark" data-line="${l.index}" data-change="1" aria-label="More">+</button>
+          </div>
+        </div>
+        <div class="text-end">
+          <div class="price">${money(l.unit * l.qty)}</div>
+          <button class="btn btn-sm btn-link text-danger px-0" data-remove="${l.index}" aria-label="Remove"><i class="fa-solid fa-trash"></i><span class="d-none d-sm-inline"> Remove</span></button>
+        </div>
+      </li>`)}
+  </ul>`;
+}
+function cartTotals(summary) {
+  const row = (label, value, cls = '') => `<div class="d-flex justify-content-between ${cls}"><span>${label}</span><span>${value}</span></div>`;
+  const toFree = SITE.freeDeliveryOver - summary.subtotal;
+  const pct = Math.min(100, Math.round(summary.subtotal / SITE.freeDeliveryOver * 100));
+  return `
+    ${row('Subtotal', money(summary.subtotal))}
+    ${summary.savings ? row('You save', money(summary.savings), 'text-success') : ''}
+    ${row('Delivery', summary.delivery ? money(summary.delivery) : 'FREE')}
+    <div class="small text-secondary mt-2">${toFree > 0 ? `Add ${money(toFree)} more for FREE delivery` : 'You get FREE delivery!'}</div>
+    <div class="progress my-2" style="height: 6px" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar bg-success" style="width: ${pct}%"></div></div>
+    <hr>
+    ${row('Total', money(summary.total), 'fw-bold fs-5 cart-total')}`;
+}
+
+// Empty containers for the drawer and the quick-view popup; app.js fills them.
+function renderOverlays() {
+  return `
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerTitle">
+      <div class="offcanvas-header border-bottom">
+        <h2 class="offcanvas-title h5" id="cartDrawerTitle"><i class="fa-solid fa-bag-shopping me-2"></i>Your Cart</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body p-0 d-flex flex-column" id="cartDrawerBody"></div>
+    </div>
+    <div class="modal fade" id="quickView" tabindex="-1" aria-label="Quick view" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-fullscreen-sm-down"><div class="modal-content" id="quickViewBody"></div></div>
+    </div>`;
+}
+
+// ---------- content blocks (headings, paragraphs, banners, ...) ----------
+
+// Questions (and short titles) followed by their answers become a Bootstrap accordion.
+function groupFaq(blocks) {
+  const out = [];
+  const isText = b => ['paragraph', 'list'].includes(b?.type);
+  blocks.forEach((b, i) => {
+    const prev = out[out.length - 1];
+    // a question, OR any short title that has an answer right after it
+    if (b.type === 'subheading' && (b.text.endsWith('?') || isText(blocks[i + 1]))) {
+      const item = { q: b.text, blocks: [] };
+      if (prev?.type === 'faq') prev.items.push(item); else out.push({ type: 'faq', items: [item] });
+    } else if (prev?.type === 'faq' && ['paragraph', 'list'].includes(b.type)) {
+      prev.items[prev.items.length - 1].blocks.push(b);
+    } else out.push(b);
+  });
+  return out;
+}
+
+// A small heading followed by a list of links (e.g. the Sitemap) becomes one card;
+// several of those in a row become a grid of cards.
+function groupLinkCards(blocks) {
+  const out = [];
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i], next = blocks[i + 1];
+    if (b.type === 'heading' && b.level >= 3 && next?.type === 'links' && next.items.length > 3) {
+      const card = { title: b.text, items: next.items };
+      const prev = out[out.length - 1];
+      if (prev?.type === 'linkCards') prev.groups.push(card); else out.push({ type: 'linkCards', groups: [card] });
+      i++; // the links block is used up
+    } else out.push(b);
+  }
+  return out;
+}
+
+let faqCounter = 0;
+let bannerCounter = 0; // every second banner puts its photo on the right
+const renderBlocks = blocks => each(groupFaq(groupLinkCards(blocks || [])), renderBlock);
+
+// One function per block type. Add a new type = add one line here.
+const BLOCKS = {
+  heading: b => (b.level <= 2 ? `<h2 class="section-title reveal">${esc(b.text)}</h2>` : `<h3 class="content-heading">${esc(b.text)}</h3>`),
+  subheading: b => `<h4 class="h6 fw-bold mt-4 mb-2">${esc(b.text)}</h4>`,
+  paragraph: b => `<p class="${b.lead ? 'lead text-center text-secondary mx-auto readable-narrow' : ''}">${esc(b.text)}</p>`,
+  list: b => `<ul>${each(b.items, i => `<li class="mb-1">${esc(i)}</li>`)}</ul>`,
+  image: b => `<img src="${href(b.src)}" alt="${esc(b.alt)}" class="content-img reveal" loading="lazy">`,
+  button: b => `<div class="text-center my-4"><a class="btn btn-dark btn-lg px-5" href="${href(b.href)}">${esc(b.text)}</a></div>`,
+  links: b => `<ul class="link-columns mb-4">${each(b.items, l => `<li><a href="${href(l.href)}" ${newTab(l.href)}>${esc(l.label)}</a></li>`)}</ul>`,
+  linkCards: b => `<div class="link-cards mb-4">${each(b.groups, g => `
+    <div class="card border-0 bg-body-tertiary reveal"><div class="card-body">
+      <h3 class="h6 text-uppercase fw-bold mb-3">${esc(g.title)}</h3>
+      <ul class="list-unstyled link-list mb-0">${each(g.items, l => `<li><a href="${href(l.href)}">${esc(l.label)}</a></li>`)}</ul>
+    </div></div>`)}</div>`,
+  // Icon cards: { items: [{ icon, title, text, href? }] } - help options, benefits ...
+  actions: b => `<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-${Math.min(b.items.length, 4)} g-3 my-3">${each(b.items, a => `
+    <div class="col reveal"><div class="card action-card h-100 ${a.href ? 'clickable' : ''}"><div class="card-body">
+      <span class="action-icon"><i class="fa-solid ${esc(a.icon)}"></i></span>
+      <h3 class="h6 fw-bold mt-3 mb-1">${a.href ? `<a class="stretched-link" href="${href(a.href)}" ${newTab(a.href)}>${esc(a.title)}</a>` : esc(a.title)}</h3>
+      ${a.text ? `<p class="small text-secondary mb-0">${esc(a.text)}</p>` : ''}
+    </div></div></div>`)}</div>`,
+  products: b => productGrid(b.productIds.map(id => PRODUCTS_BY_ID[id]).filter(Boolean)),
+  tiles: b => `<div class="row row-cols-2 row-cols-md-4 g-2 g-md-3 my-3">
+    ${each(b.items, t => `<div class="col reveal"><a class="tile" href="${href(t.href)}"><img src="${href(t.image)}" alt="${esc(t.label)}" loading="lazy"><span>${esc(t.label)}</span></a></div>`)}
+  </div>`,
+  banner: b => `<section class="banner row g-0 align-items-center my-4 my-md-5 reveal ${bannerCounter++ % 2 ? 'flex-md-row-reverse' : ''}">
+    <div class="col-md-6"><img src="${href(b.image)}" alt="${esc(b.heading)}" loading="lazy"></div>
+    <div class="col-md-6 p-4 p-lg-5 text-center">
+      <h2 class="banner-title mb-3">${esc(b.heading)}</h2>
+      ${b.text ? `<p class="lead">${esc(b.text)}</p>` : ''}
+      ${b.button ? `<a class="btn btn-dark btn-lg px-5" href="${href(b.button.href)}">${esc(b.button.text)}</a>` : ''}
+    </div>
+  </section>`,
+  cards: b => `<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-${Math.min(b.items.length, 3)} g-4 mb-4">
+    ${each(b.items, c => `<div class="col reveal"><div class="card h-100 lift">
+      <img src="${href(c.image)}" class="card-img-top object-fit-cover" style="height: 240px" alt="${esc(c.title)}" loading="lazy">
+      <div class="card-body">
+        <h5 class="card-title">${esc(c.title)}</h5>
+        ${c.text ? `<p class="card-text">${esc(c.text)}</p>` : ''}
+        ${c.button ? `<a class="btn btn-outline-dark" href="${href(c.button.href)}">${esc(c.button.text)}</a>` : ''}
+      </div></div></div>`)}
+  </div>`,
+  faq: b => {
+    const id = 'faq' + (++faqCounter);
+    return `<div class="accordion mb-4" id="${id}">
+      ${each(b.items, (item, i) => `
+        <div class="accordion-item">
+          <h4 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#${id}-${i}">${esc(item.q)}</button>
+          </h4>
+          <div id="${id}-${i}" class="accordion-collapse collapse" data-bs-parent="#${id}">
+            <div class="accordion-body">${each(item.blocks, renderBlock)}</div>
+          </div>
+        </div>`)}
+    </div>`;
+  },
+  hero: b => `<section class="hero p-4 p-md-5 mb-4">
+    <h1 class="h3 mb-1">${esc(b.heading)}</h1>
+    <p class="text-secondary">${esc(b.text)}</p>
+    <form id="heroForm" class="row g-3 align-items-end" novalidate>
+      <div class="col-sm-6 col-md-5">
+        <label class="form-label" for="heroZip">${esc(b.zipLabel)}</label>
+        <input class="form-control form-control-lg" id="heroZip" name="zip" placeholder="${esc(b.zipPlaceholder)}" inputmode="numeric" pattern="[0-9]{5,6}" title="5 or 6 digits">
+        <div class="invalid-feedback">Enter a 5 or 6 digit code.</div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <label class="form-label" for="heroDate">${esc(b.dateLabel)}</label>
+        <input class="form-control form-control-lg" id="heroDate" name="date" type="date">
+      </div>
+      <div class="col-md-3"><button class="btn btn-dark btn-lg w-100">${esc(b.button.text)}</button></div>
+    </form>
+  </section>`
+};
+const renderBlock = b => (BLOCKS[b.type] ? BLOCKS[b.type](b) : '');
+
+// Breadcrumb from [{label, href}]
+function renderBreadcrumb(items) {
+  if (!items || !items.length) return '';
+  return `<nav aria-label="breadcrumb"><ol class="breadcrumb small">
+    ${each(items, c => (c.href
+      ? `<li class="breadcrumb-item"><a href="${href(c.href)}">${esc(c.label)}</a></li>`
+      : `<li class="breadcrumb-item active" aria-current="page">${esc(c.label)}</li>`))}
+  </ol></nav>`;
+}
+
+// One Bootstrap form field from JSON: { name, label, type, required, pattern, help, autocomplete }
+function formField(f, value = '') {
+  const attrs = [
+    `class="form-control" id="f_${esc(f.name)}" name="${esc(f.name)}"`,
+    f.autocomplete && `autocomplete="${esc(f.autocomplete)}"`,
+    f.required && 'required',
+    f.pattern && `pattern="${esc(f.pattern)}"`
+  ].filter(Boolean).join(' ');
+  const input = f.type === 'textarea'
+    ? `<textarea ${attrs} rows="2">${esc(value)}</textarea>`
+    : `<input type="${esc(f.type)}" ${attrs} value="${esc(value)}">`;
+  const feedback = `<div class="invalid-feedback">${f.help ? esc(f.help) : `Please fill in ${esc(f.label.toLowerCase())}.`}</div>`;
+  // Password fields get an "eye" button to show / hide what you typed.
+  const field = f.type === 'password'
+    ? `<div class="input-group has-validation">${input}<button class="btn btn-outline-secondary" type="button" data-toggle-password="f_${esc(f.name)}" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>${feedback}</div>`
+    : input + feedback;
+  return `<div class="mb-3">
+    <label class="form-label" for="f_${esc(f.name)}">${esc(f.label)}</label>
+    ${field}
+    ${f.help ? `<div class="form-text">${esc(f.help)}</div>` : ''}
+  </div>`;
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "valentine-day",
+  "file": "Valentine Day.html",
+  "template": "category",
+  "title": "Valentine's Day Best Sellers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Valentine's Day",
+      "href": null
+    },
+    {
+      "label": "Valentine's Day Best Sellers",
+      "href": null
+    }
+  ],
+  "heading": "Valentine's Day Best Sellers",
+  "intro": "When you’re looking for Valentine’s best-selling gifts to send to that special someone, you’ll find everything you need online at Proflowers. Say “I love you” with gorgeous Valentine’s Day flower bouquets or delectable gift baskets, chocolate-covered treats, and seasonal gifts all delivered in time for Valentine’s Day 2025.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Valentine’s Best-Selling Flowers for Your Sweetheart"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers offers a wide array of Valentine’s best-selling flowers specifically styled to please your sweetheart this Valentine’s Day. Choose from luxuriously created flower bouquets comprised of multi-colored roses, lilies, asters, and greenery for an impressive Valentine’s flower arrangement she’ll never forget. Keep it classic with an elegant rose bouquet in red, pink, white, yellow, or multicolored arrangements. Make it memorable with artfully arranged wildflowers in a rainbow of colors and textures. Our online selection of best-selling Valentine’s Day flowers makes it easy to choose the ideal bouquet that reflects the love you share. Shop by style, color, or flower preference to find the perfect flower arrangement for Valentine’s Day."
+    },
+    {
+      "type": "subheading",
+      "text": "Valentine’s Day Best-Sellers Delivered by Feb. 14"
+    },
+    {
+      "type": "paragraph",
+      "text": "What’s the best way to make a good impression on Valentine’s Day? Don’t settle for stale, store-bought candy or wilted, picked-over flowers. Show that special someone how much they mean to you with our wide assortment of Valentine’s Day best-selling gifts online at Proflowers. We’ve created beautifully wrapped, specialty gift baskets and scrumptious treats to indulge your sweetheart with his or her favorite treats. Our featured best-sellers include gourmet food gift baskets with varieties of meats, cheeses, nuts, spreads, coffee, and tea. If your sweetheart has a sweet tooth, you can select juicy, hand-dipped Belgian chocolate-covered strawberries. You can also choose gift boxes and baskets containing a variety of chocolate-covered nuts, candies, pretzels, cookies, cake pops, and other best-selling gift options. Your Valentine’s gifts will be carefully packaged and delivered in time for Valentine’s day in an artfully packaged gift basket or box. Simply choose your preferred delivery time and location, and your recipient will receive their best-selling gift basket at their home or office on Feb. 14. Order today to ensure Valentine’s Day delivery!"
+    }
+  ],
+  "productIds": [
+    "valentine-day-1",
+    "valentine-day-2",
+    "valentine-day-3",
+    "valentine-day-4",
+    "valentine-day-5",
+    "valentine-day-6",
+    "valentine-day-7",
+    "valentine-day-8",
+    "valentine-day-9",
+    "valentine-day-10",
+    "valentine-day-11",
+    "valentine-day-12",
+    "valentine-day-13",
+    "valentine-day-14",
+    "valentine-day-15",
+    "valentine-day-16",
+    "valentine-day-17",
+    "valentine-day-18"
+  ]
+}

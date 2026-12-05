@@ -1,0 +1,34 @@
+{
+  "slug": "sign-in",
+  "file": "Sign In.html",
+  "template": "signin",
+  "title": "Sign In",
+  "heading": "SIGN IN",
+  "subheading": "Sign into your account",
+  "fields": [
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "autocomplete": "email"
+    },
+    {
+      "name": "password",
+      "label": "Password",
+      "type": "password",
+      "required": true,
+      "autocomplete": "current-password"
+    }
+  ],
+  "button": "Sign Into Your Account",
+  "forgotText": "Forgot Password?",
+  "forgotMessage": "This is a practice site, so passwords cannot be emailed. Create a new account instead.",
+  "signupText": "New here?",
+  "signupLink": {
+    "label": "Create An Account",
+    "href": "Sign Up.html"
+  },
+  "wrongLogin": "Email or password is not correct.",
+  "welcome": "Welcome back"
+}

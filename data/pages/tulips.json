@@ -1,0 +1,145 @@
+{
+  "slug": "tulips",
+  "file": "Tulips.html",
+  "template": "category",
+  "title": "Tulips & Tulip Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Tulips",
+      "href": null
+    }
+  ],
+  "heading": "Tulips & Tulip Bouquets",
+  "intro": "Tulips are a timeless and playful bloom, and the ideal gift for a variety of situations. With their wide variety of colorful blossoms, you can usually be sure that there’s a tulip for whatever occasion you could dream of. Say thank you to a loved one for something they did for you, remind a college student away from home that you’re thinking of them, or just brighten your best friend’s day with a radiant bouquet! The options are endless with this springtime favorite. Send a tulip flower delivery today!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Tulips & Tulip Bouquets FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "When should you plant tulips?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tulips are a classic springtime flower, but in order to see their lovely pastel hues, be sure to plant them in the fall. They do well in colder climates—as you might know, they are a point of national pride in the Netherlands— but, before the winter freeze, their bulbs must be established in the earth. Because the varieties of tulips bloom at different times and at their own rates, if you plant different types in your bulb gardens, your flowerbed could have these lovely little blooms from early winter until late spring!"
+    },
+    {
+      "type": "subheading",
+      "text": "What does a tulip flower symbolize?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tulips are a timeless symbol of joy and rebirth. This is because they bloom in the spring, and are such a sharp contrast with the grays and white of bitter winter. Tulipflower arrangements have historically been used to symbolize the coming of warmer days and the end of the long and cold winter season. Today, you can send a tulip delivery in the spring or summertime as a way to commemorate any event of the season! From April baby showers to May graduations, and June weddings to new jobs in August, tulip bouquets are a surefire way to spread joy."
+    },
+    {
+      "type": "subheading",
+      "text": "What does it mean when someone gives you tulips?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Since a tulips delivery celebrates so many occasions in life, the meaning depends on the individual. Tulips are a universal delight. If you have a green thumb, perhaps tulips were chosen especially for you so you could plant the bulbs come fall. That way, you can savor these lovely blooms spring after spring, and remember who sent them to you. Tulips can brighten your garden for years to come!"
+    },
+    {
+      "type": "subheading",
+      "text": "What occasions do you send tulips?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tulips for delivery make a great gift for events such as:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Easter — since they symbolize rebirth and come in playful pastel colors, they are ideal for this holiday.",
+        "Birthdays — these fun and festive blooms mirror the colorful look of balloons! Tulips are a wonderful choice for birthday flowers for those born in the spring.",
+        "Baby showers — nothing livens up the decor quite like flower arrangements of gorgeous pink tulips.",
+        "Bridal showers — white tulips are a fun way to say congrats to the bride-to-be!",
+        "Graduations – a new graduate appreciates a gift of tulips to acknowledge their hard work!",
+        "A new job or promotion – send tulips to congratulate someone on their new job or promotion. They’ll appreciate the gesture.",
+        "Mother’s Day – If your mom likes tulips, send her a tulip bouquet to celebrate her special day!",
+        "A welcome gift – have a new neighbor? Having tulips delivered is a wonderful way to welcome someone to the neighborhood!"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter the fun occasion, tulip arrangements are an excellent choice for a same day flower delivery! If you’re planning a party, choose tulips as table centerpieces. Not only are they decorative and colorful, but you can devise a way for a guest at each table to take a centerpiece home. That’s especially true if your event is a fundraiser."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tulips are also suitable in more somber times. Send white tulips as sympathy flowers to someone who has lost a loved one. Sending flowers lets those in mourning know you care and are thinking of them in this difficult time."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tulips delivery and more!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Along with tulips bouquet delivery, Proflowers has a wide selection of blooms for any and all occasions. Shop All Flowers to find the ideal bouquet, arrangement, or plant. For instance, while tulips are a celebration of spring, a rose delivery is cause for celebration any time of year. Flowers bring beauty and joy to the recipient!"
+    }
+  ],
+  "productIds": [
+    "tulips-1"
+  ]
+}

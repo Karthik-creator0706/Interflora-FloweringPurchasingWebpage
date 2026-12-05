@@ -1,0 +1,112 @@
+{
+  "slug": "mothers-day",
+  "file": "Mothers Day.html",
+  "template": "category",
+  "title": "Mother's Day 2025 Best Sellers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Mother's Day",
+      "href": "Mothers Day.html"
+    },
+    {
+      "label": "Mother's Day Best Sellers",
+      "href": null
+    }
+  ],
+  "heading": "Mother's Day 2025 Best Sellers",
+  "intro": "The best-selling flowers and gifts for Mother's Day are often the ones that capture just how much she means to you with a simple, thoughtful gesture. Even if you just want to add a colorful touch to a larger or more practical gift, Mother's Day flowers will be a warm reminder that you care long after the day has passed. We have best-selling Mother's Day baskets, plants, and flowers that any of the women in your life are sure to love.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Surprise Mom With Vibrant Mother's Day Plants"
+    },
+    {
+      "type": "paragraph",
+      "text": "While flowers are fragrant and beautiful, even the freshest ones can't last forever. If you want a green Mother's Day gift she can continue to enjoy well past the second Sunday in May, try a low-maintenance succulent or a flowering houseplant. One of our best-selling plants for Mother's Day will help freshen up her favorite space in the house while recognizing her caring, nurturing side."
+    },
+    {
+      "type": "subheading",
+      "text": "Celebrate Mother's Day With Best-Selling Gift Baskets"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of the best-selling Mother's Day gifts are those that give her the opportunity to just relax and unwind for a day. Our carefully arranged spa gift baskets include bath bombs, lotions, essential oils, teas, and scented candles—everything she'll need to treat herself without leaving the comfort of her own home. If she has a sweet tooth, try a gift basket of decadent Godiva chocolates she can share with the whole family. Proflowers makes it easy to have stunning gifts delivered, whether you're looking for some best-selling flowers for Mother's Day or you want to surprise your wife with a gift basket of sweet treats!"
+    }
+  ],
+  "productIds": [
+    "mothers-day-1",
+    "mothers-day-2",
+    "mothers-day-3",
+    "mothers-day-4",
+    "mothers-day-5",
+    "mothers-day-6",
+    "mothers-day-7",
+    "mothers-day-8",
+    "mothers-day-9",
+    "mothers-day-10",
+    "mothers-day-11",
+    "mothers-day-12",
+    "mothers-day-13",
+    "mothers-day-14",
+    "mothers-day-15",
+    "mothers-day-16",
+    "mothers-day-17",
+    "mothers-day-18"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "meat-and-cheese",
+  "file": "Meat & Cheese.html",
+  "template": "category",
+  "title": "Charcuterie & Cheese Gift Baskets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Charcuterie & Cheese Gift Baskets",
+      "href": null
+    }
+  ],
+  "heading": "Charcuterie & Cheese Gift Baskets",
+  "intro": "Being a classic food pairing, you truly can’t go wrong with charcuterie and cheese gifts from Proflowers. Charcuterie gifts have so many different delicious combinations, so our assorted baskets are a great gift for the special people in your life. Send a meat and cheese gift basket with us today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "meat-and-cheese-1",
+    "meat-and-cheese-2",
+    "meat-and-cheese-3",
+    "meat-and-cheese-4",
+    "meat-and-cheese-5",
+    "meat-and-cheese-6",
+    "meat-and-cheese-7"
+  ]
+}

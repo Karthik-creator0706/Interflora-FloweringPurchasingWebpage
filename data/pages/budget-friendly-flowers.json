@@ -1,0 +1,151 @@
+{
+  "slug": "budget-friendly-flowers",
+  "file": "Budget Friendly Flowers.html",
+  "template": "category",
+  "title": "Budget-Friendly Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Budget-Friendly Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Budget-Friendly Flowers",
+  "intro": "There's no need to break the bank when looking for a special gift to send to someone you love. At Proflowers, we have a wide array of affordable flowers to choose from that are beautiful, vibrant, and carefully curated. You can send budget-friendly flowers that will arrive fast and fresh. Just scroll through our collection to see what beautiful blooms catch your eye! From roses to lilies and everything in between, we have flowers perfect for any budget.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Budget-Friendly Flowers & Bouquets FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "How much does flower delivery cost?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cost of flower delivery depends on the type of bouquet you order. We have flower arrangements coming in at all price points. However, if you're looking for cheap flowers, you're in the right place. As you browse through our affordable flowers online, you'll find gerbera daisies, roses, irises, and much more! With our affordable flower delivery, you'll be able to make anyone's birthday, promotion, graduation, or celebratory event one to remember."
+    },
+    {
+      "type": "subheading",
+      "text": "What flowers are the most affordable?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Generally, the most affordable bouquets are those that come with fewer stems. But don't worry, our affordable flowers are just as elegant and jaw-dropping as any arrangement found on our site. If you're looking to send budget-friendly flowers to someone special, browse our elegant roses, colorful alstroemeria, and timeless irises. No matter what you send for their birthday, Mother's Day, Christmas, or any event, they're sure to love it if it comes from Proflowers."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some popular choices for affordable flowers include:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carnations: a hardy and beautiful flower that blooms in late spring and comes in a wide variety of colors, including white, purple, and pink. They work well with a wide range of other flowers to create a unique floral arrangement."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daisies: a beautiful feature in any floral arrangement sure to brighten anyone's day. Daisies bloom in late spring and also come in a beautiful range of colors to suit everyone's taste."
+    },
+    {
+      "type": "paragraph",
+      "text": "Chrysanthemums: available in late summer or fall, these are a perfect choice for a gift for a loved one, representing love, joy, happiness, and longevity."
+    },
+    {
+      "type": "subheading",
+      "text": "Do budget-friendly flower arrangements sacrifice quality?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No! Absolutely not. With a Proflowers arrangement, you don't have to worry about sacrificing quality for cost. All of our affordable arrangements are made with premium flowers by local florists for guaranteed freshness. They take great care in creating beautiful floral arrangements for each of our customers. They know how to properly care for and store flowers to keep them fresh before sending them directly to you or your loved one. Our local florists are also passionate about customer satisfaction and use high-quality flowers in their creations."
+    },
+    {
+      "type": "paragraph",
+      "text": "Choosing an arrangement in season means you're guaranteed beautiful, fresh flowers delivered straight to your home or to someone you love—typically at a price your wallet will love! Whether you're looking for special birthday flowers or an impromptu rose delivery for the special person in your life, keep an eye out for our regular deals to take advantage of our affordable flowers. We even offer a range of sympathy flowers at affordable prices so you can show how much you care with a beautiful floral arrangement."
+    }
+  ],
+  "productIds": [
+    "budget-friendly-flowers-1",
+    "budget-friendly-flowers-2",
+    "budget-friendly-flowers-3",
+    "budget-friendly-flowers-4",
+    "budget-friendly-flowers-5",
+    "budget-friendly-flowers-6",
+    "budget-friendly-flowers-7",
+    "budget-friendly-flowers-8",
+    "budget-friendly-flowers-9",
+    "budget-friendly-flowers-10",
+    "budget-friendly-flowers-11",
+    "budget-friendly-flowers-12",
+    "budget-friendly-flowers-13",
+    "budget-friendly-flowers-14",
+    "budget-friendly-flowers-15",
+    "budget-friendly-flowers-16",
+    "budget-friendly-flowers-17",
+    "budget-friendly-flowers-18",
+    "budget-friendly-flowers-19",
+    "budget-friendly-flowers-20",
+    "budget-friendly-flowers-21",
+    "budget-friendly-flowers-22",
+    "budget-friendly-flowers-23",
+    "budget-friendly-flowers-24"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "all-best-sellers",
+  "file": "All Best Sellers.html",
+  "template": "category",
+  "title": "Interflora Best Sellers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "All Best Sellers",
+      "href": null
+    }
+  ],
+  "heading": "Interflora Best Sellers",
+  "intro": "If there's a special occasion that needs celebrating, then Proflowers has a gift to suit the occasion. Whether you want to celebrate an anniversary, birthday, new baby, new job, or holiday, our online collection of gourmet food baskets, chocolate covered sweets and strawberries, specialty flower bouquets and plants offers a variety of special ways to show how much you care.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Proflowers Best Sellers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing brightens up someone's day better than a vibrant bouquet of gorgeous flowers, no matter the occasion. When you want to show someone you care or highlight a special occasion, Proflowers makes it easy for you to do just that with the click of a button. Our online collection of best-selling flowers offers a variety of bouquet styles, colors, and sentiments that are perfect for birthdays, holidays, to say I’m sorry or congratulations. Proflowers also offers nationwide delivery to homes and businesses to make gift-giving a breeze. When you need to send a gift with meaning, you can’t go wrong with a magnificent bouquet of colorful blossoms."
+    },
+    {
+      "type": "subheading",
+      "text": "Best Selling Plants"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want a gift that will keep giving all year long, Proflowers provides a huge variety of green and flowering plants, as well as unique succulents, bonsai, cacti, and bamboo. Giving the gift of potted plants is an amazing way to liven up indoor spaces to create a calming atmosphere and remove toxins from the air. Check out our online selection of best-selling plants that include everything from larger indoor trees, flowering floor plants, to smaller green plants and low maintenance succulents that are prefect for windowsills, dorm rooms, and desktops."
+    },
+    {
+      "type": "subheading",
+      "text": "Best Selling Gift Baskets"
+    },
+    {
+      "type": "paragraph",
+      "text": "No special occasion is complete without a special tasty treat! That’s why Proflowers wants to up your gift-giving game by offering a scrumptious variety of gourmet food baskets, chocolate covered sweet treats, baked goods, fresh fruits, and more. We know giving unique and artfully designed gifts is a special way to show your loved ones how much you care, which is why we offer dozens of tasty gifts available for quick and easy delivery, sure to highlight any special occasion."
+    }
+  ],
+  "productIds": [
+    "all-best-sellers-1",
+    "all-best-sellers-2",
+    "all-best-sellers-3",
+    "all-best-sellers-4",
+    "all-best-sellers-5",
+    "all-best-sellers-6",
+    "all-best-sellers-7",
+    "all-best-sellers-8",
+    "all-best-sellers-9",
+    "all-best-sellers-10",
+    "all-best-sellers-11",
+    "all-best-sellers-12",
+    "all-best-sellers-13",
+    "all-best-sellers-14",
+    "all-best-sellers-15",
+    "all-best-sellers-16",
+    "all-best-sellers-17",
+    "all-best-sellers-18",
+    "all-best-sellers-19",
+    "all-best-sellers-20",
+    "all-best-sellers-21",
+    "all-best-sellers-22",
+    "all-best-sellers-23",
+    "all-best-sellers-24"
+  ]
+}

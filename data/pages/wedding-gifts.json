@@ -1,0 +1,107 @@
+{
+  "slug": "wedding-gifts",
+  "file": "Wedding Gifts.html",
+  "template": "category",
+  "title": "Wedding Gifts, Flowers & Plants",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Wedding Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Wedding Gifts, Flowers & Plants",
+  "intro": "Proflowers’ extensive selection of wedding gifts can be shipped to any state in the U.S. Surprise brides, grooms and engaged couples with enchanting romantic flowers, gourmet gifts and personalized gifts from Proflowers.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Wedding Flower Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "Send unique wedding gifts like orchids, lucky plants and gourmet wedding gift baskets to the happy bride and groom. We also deliver wedding anniversary gifts. Explore Proflowers’ extensive selection of wedding gift ideas that are sure to surprise and delight your favorite couple. Send fast and fresh flowers and gourmet gifts today!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many of our flowers can live for years with the right care. The stunning orchid for example, continues to re-bloom for decades with just a little attention. The Amaryllis also blooms for eight weeks and then fades, leaving lovely fronds behind. All of our easy-care plants come with instructions to ensure they continue to thrive. Order romantic flowers online for engagement parties, wedding venues, or a special anniversary celebration. Proflowers’ extensive variety ensures you’ll find the right selection for your particular style. Choose from wedding gift ideas like orchids, wreaths, bouquets and even hand-decorated bride and groom chocolate strawberries. Need something beautiful for an engagement party? We offer engagement flower delivery nationwide. Engagement flowers honor the devoted couple’s commitment to one another. Send a traditional wedding gift or a contemporary update on a traditional idea. Explore Proflowers’ unique wedding gift ideas to spark your own creative gift-giving. And maybe she’s turning 30 this year as well? Shop 30th birthday gifts from Proflowers and have the perfect birthday gift to surprise her on her birthday."
+    }
+  ],
+  "productIds": [],
+  "suggestions": [
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Get Well",
+      "href": "Get Well.html"
+    },
+    {
+      "label": "Thank You",
+      "href": "Thank You.html"
+    },
+    {
+      "label": "Anniversary",
+      "href": "Anniversary.html"
+    }
+  ]
+}

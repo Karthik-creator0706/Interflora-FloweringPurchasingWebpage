@@ -1,0 +1,160 @@
+{
+  "slug": "new-job",
+  "file": "New Job.html",
+  "template": "category",
+  "title": "New Job Flowers and Gifts Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "New Job",
+      "href": null
+    }
+  ],
+  "heading": "New Job Flowers and Gifts Delivery",
+  "intro": "Want to congratulate someone special on their new job? Hard work, ambition, and perseverance are key strengths that help people achieve their career goals and deserve to be celebrated accordingly. Whether you're honoring a promotion or a brand new career path, sending a thoughtful message with a bouquet of fresh flowers from Proflowers is the perfect way to show you care.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Send Congratulations Flowers for New Jobs, Corporate Gifts, and More"
+    },
+    {
+      "type": "paragraph",
+      "text": "From corporate gift baskets to vibrant flowers, we're here to help you celebrate your loved one's achievements with one-of-a-kind gifts for every occasion. Shop our congratulations flowers to send thoughtfully curated and gorgeous new job flowers and more."
+    },
+    {
+      "type": "subheading",
+      "text": "Are flowers a good congratulations gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Searching for the perfect way to say \"congratulations?\" When your loved ones have accomplished an amazing career milestone, a simple card or phone call isn't enough. Instead, express your happiness and pride with something extra special—and that's where flowers can make all the difference. They never fail to leave a lasting impression. Plus, you can send food gift baskets filled with gourmet chocolate and snacks to elevate the celebration with tasty treats."
+    },
+    {
+      "type": "subheading",
+      "text": "What kind of flowers for congratulations on a new job?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It's hard to go wrong when sending floral arrangements to congratulate someone on a recent success or milestone. So when you're looking to send congratulations flowers, they are a great way to send a positive message. For example, a bouquet with fresh blooms sends a clear statement of support and hope for the future. Here are some of the best congratulations flowers for new jobs."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sunflower bouquets to brighten your loved one's space with a pop of bright yellow",
+        "Orange tulips or roses for enthusiasm and energy",
+        "Orchid arrangements symbolize strength and integrity"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Want to take your congratulations gift to the next level? Explore our corporate gift collection for thoughtfully curated items, from premium charcuterie baskets to mouth-watering fruit trays."
+    },
+    {
+      "type": "subheading",
+      "text": "What color flowers should you send for a new job?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want to send a special message, you'll need to choose the best blooms. For centuries, different colored flowers have conveyed different meanings and sentiments."
+    },
+    {
+      "type": "paragraph",
+      "text": "Not sure where to start? Some of the best flowers for new jobs include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Yellow roses and tulips symbolize friendship and happiness, and vibrant roses and tulips are the perfect way to celebrate your loved one's accomplishments.",
+        "Pink tulips and other pastel blooms represent confidence, happiness, and love, making them an excellent option.",
+        "Blue irises are perfect if you're looking for something bolder. They are elegant and sophisticated flowers symbolizing hope and admiration—ideal for congratulating a loved one on their remarkable achievements."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Can you send new job flowers with same-day delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even if the calendar catches up to you, Proflowers offers same-day flower delivery so you can congratulate your special someone on their achievements without missing a beat. Thinking of sending a beautiful bouquet or office-warming gift? With our best-selling flowers at your fingertips, you'll never have to worry about sorting through day-old bouquets at the market. Instead, your recipient can enjoy fresh, vibrant flowers specially arranged by our local florists."
+    }
+  ],
+  "productIds": [],
+  "suggestions": [
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Get Well",
+      "href": "Get Well.html"
+    },
+    {
+      "label": "Thank You",
+      "href": "Thank You.html"
+    },
+    {
+      "label": "Anniversary",
+      "href": "Anniversary.html"
+    }
+  ]
+}

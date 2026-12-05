@@ -1,0 +1,159 @@
+{
+  "slug": "retirement",
+  "file": "Retirement.html",
+  "template": "category",
+  "title": "Retirement Flowers & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Retirement Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Retirement Flowers & Gifts",
+  "intro": "Send retirement flowers and gifts that honor a loved one’s lifetime career accomplishments. Proflowers gets your best wishes to retiring family, teachers, marines, nurses, and more in any state in the U.S. Order your retirement delivery gifts today!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Best retirement gifts for your favorite retirees"
+    },
+    {
+      "type": "paragraph",
+      "text": "Send retirement gifts that convey your joy over a loved one’s exciting new life. Even when you can’t be there in person to attend the retirement event, your gift reaches across the miles to express your well wishes. You will find Proflowers offers a wide selection of unique and exciting gift options."
+    },
+    {
+      "type": "subheading",
+      "text": "Browse our food gift baskets that are brimming with savory snacks, fruits, cheeses, cured meats, and more! What better way to usher in a new era than with a retirement flowers delivery featuring their favorite blooms? Send a show-stopping bouquet of spring-fresh flowers. Or, if they have a green thumb, why not send a pretty rose plant that can eventually adorn their garden?"
+    },
+    {
+      "type": "subheading",
+      "text": "Retirement flowers mark a new chapter in life"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our retirement flowers promise something for everyone, whether you’re sending them to a colleague, family member, or a good friend. What types of flowers are appropriate for gifting a new retiree? Take a look at some of our top-selling blooms:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Calla Lilies are said to represent new beginnings, making them a perfect retirement gift",
+        "Sunflowers symbolize good fortune and longevity in many cultures",
+        "Roses are a classic choice for celebrating some much-deserved rest and relaxation",
+        "Daffodils are an excellent choice as they convey renewal and rebirth"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Retirement gifts for him and her"
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking for retirement gifts for women? We have lots of them! These days, many retirees look forward to enjoying their sports and leisure activities, and some even begin a second career. Retirement is no longer just a time of rest. Many women learn new hobbies, take on part-time work and invest time into fixing up their homes. The ideal present conveys your best wishes and respect for a long career, and is always appreciated. Our spa gift baskets will definitely do the trick for the lady – or man – who appreciates a little at-home pampering. Filled with luxurious bath essentials and aromatic oils, these baskets definitely promote self-care!"
+    },
+    {
+      "type": "paragraph",
+      "text": "We offer everything from chocolate covered strawberries to delightful candy gift baskets overflowing with artisanal treats. Whether you need a gift for a retirement party or someone retiring quietly after a long career, Proflowers can help you get the job done."
+    },
+    {
+      "type": "subheading",
+      "text": "Celebrate their lifetime accomplishments"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nurses, firefighters, teachers, and members of the military spend decades making the lives of others more comfortable, safe, and productive. Retirement celebrations allow the rest of us to show our gratitude and reach out with a thoughtful gift. Proflowers gets retirement gifts delivery right every time, whether you need it on the same day, the next day, or on a scheduled date."
+    },
+    {
+      "type": "subheading",
+      "text": "Retirement gift ideas"
+    },
+    {
+      "type": "paragraph",
+      "text": "We can help you celebrate a retiree’s next chapter in life by delivering the perfect gift. From eye-catching floral arrangements to scrumptious edibles, there is no shortage of options. If your father is soon retiring from a long and illustrious career, now is the time to start planning! Our chocolate gift baskets are pure, mouthwatering bliss. Meticulously curated, these baskets are all about variety and feature a smorgasbord of options like donut pops, sandwich cookies, and chocolate-dipped fruits. There are rich cheesecake bites drenched in velvety chocolate and multi-flavored brownie bites topped with sweet goodness."
+    },
+    {
+      "type": "paragraph",
+      "text": "Find plenty of other great retirement gift ideas and shop all gift baskets at Proflowers!"
+    }
+  ],
+  "productIds": [
+    "retirement-1",
+    "retirement-2",
+    "retirement-3",
+    "retirement-4",
+    "retirement-5",
+    "retirement-6",
+    "retirement-7",
+    "retirement-8",
+    "retirement-9",
+    "retirement-10",
+    "retirement-11",
+    "retirement-12",
+    "retirement-13",
+    "retirement-14",
+    "retirement-15",
+    "retirement-16",
+    "retirement-17",
+    "retirement-18",
+    "retirement-19",
+    "retirement-20"
+  ]
+}

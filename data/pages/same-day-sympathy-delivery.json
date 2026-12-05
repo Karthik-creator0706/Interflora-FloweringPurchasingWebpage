@@ -1,0 +1,130 @@
+{
+  "slug": "same-day-sympathy-delivery",
+  "file": "Same Day Sympathy Delivery.html",
+  "template": "category",
+  "title": "Same Day Sympathy Flowers & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Same Day Sympathy",
+      "href": null
+    }
+  ],
+  "heading": "Same Day Sympathy Flowers & Gifts",
+  "intro": "Show them you care with same day sympathy flowers and gifts from Proflowers. From beautifully designed gift baskets to sympathy bouquets and floral arrangements, you will find the right gift to extend your condolences. Order by 2 pm in the recipient’s time zone for same day delivery Monday-Friday, or 1 pm on weekends.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Same-Day Sympathy Flowers and Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "Losing a loved one is a difficult experience, and knowing how to help or comfort someone who is going through it can be nearly as hard. Fortunately, Proflowers offers a wide selection of same day sympathy flowers and gifts to express your condolences when your words cannot. Whether you want to send flowers across town or across the country, there’s no better place to start than with Proflowers."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our team of dedicated floral artists will hand-arrange a gorgeous sympathy flower arrangement for your loved one. As an added convenience, you can have your floral gift hand-delivered to a church or mortuary. We guarantee our flowers to be the freshest, highest quality available. Choose from simple, yet tasteful floral arrangements, as well as a variety of funeral wreaths and casket sprays to let the family know you are thinking of them during this very difficult time. We also offer religious arrangements like funeral crosses and arrangements in a choice of color schemes."
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter what your budget is, we can create the perfect gift you to share your heart-felt sentiments during their time of loss. Flowers are a wonderful way to memorialize the life of the person and one the family of the deceased will appreciate. Same day sympathy gifts, like our gift baskets filled with a variety of delicious gourmet food items are another thoughtful choice. When a loved one passes, there are so many details to take care of and arrangements to be made. Often the grieving family members become so busy handling everything they need to do that they forget to take care of themselves. A gift basket of tasty snacks is a great way to help them keep their energy up during this busy and stressful time. We even carry an assortment of unique sympathy gift ideas that combine our beautiful flowers and plants with some of our assorted fruit and gourmet foods."
+    },
+    {
+      "type": "subheading",
+      "text": "How Long Do You Have to Send a Sympathy Gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "While it’s always good to send a sympathy gift as soon as possible, the fact is that you may not hear the news right away. A same day sympathy gift basket delivery is the day you order it, not on the date of the person’s demise. When it comes to funeral roses or any other floral arrangements specifically for the funeral, you must send the order in time to arrive for the viewing and service. Since sympathy gifts are sent to the home, the timeframe is more flexible."
+    },
+    {
+      "type": "subheading",
+      "text": "The right choice for expressing your condolences"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shop All Sympathy to find our complete selection of flowers and gifts to find the right choice for expressing your condolences. At Proflowers, we offer beautiful sympathy plants to show your support for someone in this difficult time. If a good friend died, yellow roses show the depth of that friendship. Proflowers has the right gift to let someone know you are profoundly sorry for their loss."
+    }
+  ],
+  "productIds": [
+    "same-day-sympathy-delivery-1",
+    "same-day-sympathy-delivery-2",
+    "same-day-sympathy-delivery-3",
+    "same-day-sympathy-delivery-4",
+    "same-day-sympathy-delivery-5",
+    "same-day-sympathy-delivery-6",
+    "same-day-sympathy-delivery-7",
+    "same-day-sympathy-delivery-8",
+    "same-day-sympathy-delivery-9",
+    "same-day-sympathy-delivery-10",
+    "same-day-sympathy-delivery-11",
+    "same-day-sympathy-delivery-12",
+    "same-day-sympathy-delivery-13",
+    "same-day-sympathy-delivery-14",
+    "same-day-sympathy-delivery-15",
+    "same-day-sympathy-delivery-16",
+    "same-day-sympathy-delivery-17",
+    "same-day-sympathy-delivery-18",
+    "same-day-sympathy-delivery-19",
+    "same-day-sympathy-delivery-20"
+  ]
+}

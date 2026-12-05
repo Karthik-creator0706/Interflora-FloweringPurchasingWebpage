@@ -1,0 +1,160 @@
+{
+  "slug": "graduation",
+  "file": "Graduation.html",
+  "template": "category",
+  "title": "Graduation Flowers & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Occasions",
+      "href": null
+    },
+    {
+      "label": "Graduation",
+      "href": null
+    }
+  ],
+  "heading": "Graduation Flowers & Gifts",
+  "intro": "A graduation is a momentous occasion that should be celebrated in the highest regard. And whether it is from 8th grade, high school, college, grad school, or beyond, sending graduation flowers to help the scholar celebrate is a great gesture! And we at Proflowers have a plethora of arrangements and gifts to choose from for their celebration, so whoever the grad is, we have something perfect for them.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Graduation Flowers & Gifts FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What are the best flowers for a graduation flower arrangement?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are so many beautiful flowers from Proflowers, every single one would be a great choice for a graduation flower arrangement. But, if you are searching for some inspiration, know that we have your back. Our Congratulations flowers or our multi-colored bouquets give a great mix of beauty, class, and thoughtfulness all wrapped in one. Plus, if you are unaware of the grad's favorite flowers, a mixed bouquet is the ideal way to go."
+    },
+    {
+      "type": "subheading",
+      "text": "What flower represents graduation?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No specific flower represents graduation, so you can't go wrong with whatever you choose. However, carnations have long been a graduation bouquet standard. Orchids are another favorite. Having a party to celebrate the graduation? Order graduation flowers as table centerpieces. Tulips make classic centerpieces, as do bouquets of roses. Of course, you can order different types of graduation flowers to decorate the various tables or otherwise complement the surroundings."
+    },
+    {
+      "type": "subheading",
+      "text": "What color should graduation flowers be?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There's no hard and fast rule about the color of graduation flowers, but many people like to send bouquets or flower arrangements featuring the school's colors. For instance, if the school colors are red and yellow, send a bouquet with blooms in those shades."
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditionally, white flowers symbolize a new beginning, which is what graduation represents. How about sending a graduation flower delivery of white roses? The color of the flowers also depends on your relationship with the graduate. If the person is your significant other, send red flowers. If the graduate is a good friend, that's a status indicated by yellow blooms. Pink flowers symbolize happiness, which is what everyone wishes for the new grad! Shop All Flowers to find the right type and color for your particular graduate!"
+    },
+    {
+      "type": "subheading",
+      "text": "Is it thoughtful to send a graduation flower bouquet to a graduate?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The short answer to this one is yes! Sending a recent grad a graduation flower bouquet is an extremely thoughtful gesture, especially if you are unable to make it to the ceremony or celebration afterward. Though they would probably love to see you, getting a stunning bouquet full of beautiful blooms like yellow roses, irises, lilies, or tulips from you will come in a close second. Sending flowers is always appreciated!"
+    },
+    {
+      "type": "subheading",
+      "text": "What gifts can I send besides a graduation flower delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers has plenty of options to send a graduate, besides flowers. You can choose from our wide variety of gift baskets, gourmet food items, or plants. Money trees make for a popular item for graduates as they are meant to be for those that are starting a new career or a new life venture."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I send a graduation bouquet with same day delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Of course! Proflowers' same day flower delivery is a service that can be used for every occasion, which of course includes graduations. Order in the morning and the grad will receive them by that same evening, making for a lovely addition to their esteemed accomplishments."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I bring flowers to a graduation ceremony?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Certainly! If you are attending the graduation in person, there's nothing like presenting the new graduate with a beautiful flower bouquet! You have the added benefit of seeing their reaction to these lovely blooms in real-time. Proflowers can send a graduation flowers delivery to your home or workplace for you to bring to the ceremony."
+    }
+  ],
+  "productIds": [],
+  "suggestions": [
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Get Well",
+      "href": "Get Well.html"
+    },
+    {
+      "label": "Thank You",
+      "href": "Thank You.html"
+    },
+    {
+      "label": "Anniversary",
+      "href": "Anniversary.html"
+    }
+  ]
+}

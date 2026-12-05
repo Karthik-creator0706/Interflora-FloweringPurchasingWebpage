@@ -1,0 +1,97 @@
+{
+  "slug": "birthday-bundles",
+  "file": "Birthday Bundles.html",
+  "template": "category",
+  "title": "Birthday Flower, Plant & Gift Bundles and Gift Sets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Bundles",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Flower, Plant & Gift Bundles and Gift Sets",
+  "intro": null,
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "birthday-bundles-1",
+    "birthday-bundles-2",
+    "birthday-bundles-3",
+    "birthday-bundles-4",
+    "birthday-bundles-5",
+    "birthday-bundles-6",
+    "birthday-bundles-7",
+    "birthday-bundles-8",
+    "birthday-bundles-9",
+    "birthday-bundles-10",
+    "birthday-bundles-11",
+    "birthday-bundles-12",
+    "birthday-bundles-13",
+    "birthday-bundles-14",
+    "birthday-bundles-15",
+    "birthday-bundles-16",
+    "birthday-bundles-17",
+    "birthday-bundles-18",
+    "birthday-bundles-19",
+    "birthday-bundles-20"
+  ]
+}

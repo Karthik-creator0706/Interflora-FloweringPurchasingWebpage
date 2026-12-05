@@ -1,0 +1,97 @@
+{
+  "slug": "funeral-plants",
+  "file": "Funeral Plants.html",
+  "template": "category",
+  "title": "Funeral Plants",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Funeral Plants",
+      "href": null
+    }
+  ],
+  "heading": "Funeral Plants",
+  "intro": "Consider sending funeral plants to a mourning family that will last longer than a bouquet of cut flowers. Funeral plants show respect and are a beautiful gesture for expressing your condolences.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Selecting a Funeral Plant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Funeral plants are a tasteful gesture following the passing of a friend or loved one. Knowing what to do when someone you know has lost a friend or family member can be difficult; however, Proflowers is here to help you send a sympathy gift that will show them how much you care and are thinking of them during this challenging time. A lovely funeral plant is the ideal choice. Not only is it appropriate for displaying during the funeral, they are a great way to respectfully pay tribute to the life and memory of the person who has passed. It is often comforting for the person who suffered the loss to have a small reminder of him or her and the important part they played in their life."
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers offers a wide selection of plants to help you express your deepest condolences. Sending a funeral plant or floral arrangement doesn’t have to break your budget. We carry a range of options from which to choose, so you are certain to find something that looks amazing without exceeding your price point. We understand that this is a very difficult time. Therefore, we make it easy to shop for and send a thoughtful sympathy gift, right from the comfort of your home or office. Flowering plants are another fantastic option for showing your condolences. From the elegant white peace lily or orchid to fragrant gardenias and classic calla lilies, you will find the right plant for every situation and style. And whenever you have any questions, you can always speak with one of our helpful customer service specialists. They can help select and send your gift in no time."
+    }
+  ],
+  "productIds": [
+    "funeral-plants-1",
+    "funeral-plants-2",
+    "funeral-plants-3",
+    "funeral-plants-4",
+    "funeral-plants-5",
+    "funeral-plants-6",
+    "funeral-plants-7"
+  ]
+}

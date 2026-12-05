@@ -1,0 +1,159 @@
+{
+  "slug": "summer-flowers",
+  "file": "Summer Flowers.html",
+  "template": "category",
+  "title": "Summer Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Summer Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Summer Flowers",
+  "intro": "Summer is the season that brings sunshine, beach days, relaxation, and time for good memories! So, how do you enhance this time of year and make it even more memorable? With flowers, of course. A gorgeous summer floral arrangement will brighten any space in your home or office. Proflowers has a wide variety of summer flower bouquets and summer flower arrangements to choose from, meaning you are bound to find the perfect choice for any occasion.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Summer Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What are some of the most popular summer bouquet flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the most popular summer flowers to use in bouquets are sunflowers. They are beautiful, sun-shaped flowers that bring just as much shine to a bouquet as the sun brings to the sky on a summer day. Plus, they pair well with so many other flowers, they make for a versatile bouquet for all. Some other beautiful summer bouquet options include marigolds, peonies, gerbera daisies, bougainvilleas, and roses. All are attractive options to add some sunshine to a floral arrangement that instantly brightens a room for a sunny day! Sending flowers to someone you love or buying some for yourself can instantly help to brighten your summer day and get you and your loved ones imagining vacations and long summer holiday weekends away."
+    },
+    {
+      "type": "subheading",
+      "text": "Should I use flowers to decorate for a summer party?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re hosting a backyard picnic or BBQ this summer, what better way to decorate than with a beautiful bright summer floral arrangement? We have a wide selection of stunning summer arrangements to choose from, depending on the style of your celebration. All of our bouquets are available for delivery throughout the season. We can arrange same day flower delivery if you’re throwing a last-minute get-together or simply got so caught up in the planning details that you forgot to think about the decorations! We work with locally-based florists who have access to the freshest flowers to guarantee freshness for your delivery, and we can deliver to homes and businesses wherever you’re located."
+    },
+    {
+      "type": "subheading",
+      "text": "What occasions are appropriate to send a summer flower bouquet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are plenty of special occasions to send a loved one a summer flower bouquet. Since summer is wedding season, you can send a bouquet to celebrate the couple for their summer wedding. Or maybe you want to send a thank you bouquet to your kiddo’s teacher for getting them through the year unscathed? You can send some daisies their way to show your appreciation and gratitude. No matter what occasion pops up this summer, Proflowers has something perfect for everyone."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some other great summer occasions that benefit from sending a beautiful summer bouquet include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fourth of July: With so many families planning celebrations for Independence Day, it’s an excellent opportunity to decorate your family dining table or outdoor picnic space with a stunning centerpiece.",
+        "Friendship Day: Did you know that Friendship Day is held every year on August 1? What better occasion to send a bright floral arrangement to a special friend to show them how much you care? You can also consider sending a special treat, like some of our delicious chocolate-dipped strawberries or one of our many gourmet food baskets to make this special occasion to celebrate the friends in your life.",
+        "Labor Day: This special event marks the final weekend before most elementary and high school students return to school from the summer break. It’s a great chance to celebrate one last weekend in summer and decorate your summer BBQ with some beautiful summer blooms."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Can I use same day delivery for summer flowers delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our flower delivery service is able to be utilized every day of the year, summer included. We at Proflowers know that, during the regular year, life gets hectic and overwhelming, and some people use the summer season to catch up on their summer garden, BBQs, and seeing your loved ones and showing them how much you care. Having a fresh summer bouquet there from a local florist will add life and love to any occasion, and our last-minute delivery services make it so every celebration has natural beauty involved."
+    },
+    {
+      "type": "subheading",
+      "text": "What colors are popular for summer floral arrangements?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you think of summer, you most likely think of bright colors. Fluorescent bathing suits, bright, juicy watermelons, and lively colorful flowers. When choosing a summer floral arrangement for summer flower delivery, browse Proflowers’ yellow bouquets and pink arrangements. They offer a wide selection of colorful, eye-catching, vibrant flowers that are ideal for summertime. At Proflowers, we can help you find the perfect summer plants and summer gifts or arrange a last-minute flower delivery. Shop all flowers today to send yours."
+    }
+  ],
+  "productIds": [
+    "summer-flowers-1",
+    "summer-flowers-2",
+    "summer-flowers-3",
+    "summer-flowers-4",
+    "summer-flowers-5",
+    "summer-flowers-6",
+    "summer-flowers-7",
+    "summer-flowers-8",
+    "summer-flowers-9",
+    "summer-flowers-10",
+    "summer-flowers-11",
+    "summer-flowers-12",
+    "summer-flowers-13",
+    "summer-flowers-14",
+    "summer-flowers-15",
+    "summer-flowers-16",
+    "summer-flowers-17",
+    "summer-flowers-18",
+    "summer-flowers-19",
+    "summer-flowers-20",
+    "summer-flowers-21",
+    "summer-flowers-22",
+    "summer-flowers-23",
+    "summer-flowers-24"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "candy-sweets",
+  "file": "Candy Sweets.html",
+  "template": "category",
+  "title": "Candy Gifts & Confections",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Candy Gifts & Confections",
+      "href": null
+    }
+  ],
+  "heading": "Candy Gifts & Confections",
+  "intro": "Lavish loved ones with candy gifts that drain willpower but boost happiness levels! Filled with premium chocolate, scrumptious candies, and other confections, Proflowers’ candy gift baskets pamper deserving dads, grandmas, teachers, and more! Order candy delivery today.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Yummy Candy Bouquets from Proflowers!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Surprise loved ones with decadent candy bouquets that are filled with salty pretzels, rich chocolates, and delicious treats to hit every taste bud with astounding flavors. Candy arrangements are the perfect gift for moms, dads, grandparents, friends, teachers, coworkers, and so much more. With a gift like this, your loved ones will be forever thankful and satisfied!"
+    },
+    {
+      "type": "subheading",
+      "text": "Send Candy Bouquets"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, you can get candy bouquet delivery for any special occasion. Do you have a little sibling who is notorious for sneaking candy bars into the shopping cart when mom isn’t looking? Send a candy bouquet while you’re away at college to satisfy their sugar cravings. Or maybe your friend or coworker just graduated from a graduate program. Our candy bouquet delivery can be sent straight to their doorstep (or dorm!) so they know how proud you are of their accomplishments!"
+    },
+    {
+      "type": "subheading",
+      "text": "Gourmet Food Gifts Delivered"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proflowers knows there are many personalities in your life, which is why we have numerous mouth-watering gourmet food gifts you can get delivered when you’re far away from a loved one. From juicy fruit assortments to savory meats and cheese baskets, we have gourmet gift baskets for you. From the health conscious to the chocoholics, our selection of gift baskets will light up of the faces on any of your closest friends and relatives!"
+    },
+    {
+      "type": "subheading",
+      "text": "Gourmet Food Gifts for Every Occasion"
+    },
+    {
+      "type": "paragraph",
+      "text": "There doesn’t have to be a special occasion to send a gourmet food gift to those closest to you! But if you are looking for the perfect gift to send your gratitude, we have you covered. Get birthday cupcakes delivered straight to the office for a hardworking co-worker or to your best friend’s front porch as they celebrate another trip around the sun! Or maybe a loved one has gotten sick or injured. At Proflowers, we have get well gift baskets with teas, cookies, crackers, and soups to lift the spirits of your friend or family member who’s under the weather. Our selection of gourmet food gifts contains both healthy and indulgent snacks great for any budget to put a smile on someone's face!"
+    }
+  ],
+  "productIds": [
+    "candy-sweets-1",
+    "candy-sweets-2",
+    "candy-sweets-3",
+    "candy-sweets-4",
+    "candy-sweets-5",
+    "candy-sweets-6",
+    "candy-sweets-7",
+    "candy-sweets-8",
+    "candy-sweets-9",
+    "candy-sweets-10",
+    "candy-sweets-11",
+    "candy-sweets-12",
+    "candy-sweets-13",
+    "candy-sweets-14",
+    "candy-sweets-15",
+    "candy-sweets-16"
+  ]
+}

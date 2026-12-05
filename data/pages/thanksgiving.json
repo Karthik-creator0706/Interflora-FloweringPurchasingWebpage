@@ -1,0 +1,95 @@
+{
+  "slug": "thanksgiving",
+  "file": "Thanksgiving.html",
+  "template": "category",
+  "title": "Thanksgiving Table Décor & Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Thanksgiving",
+      "href": "Thanksgiving.html"
+    },
+    {
+      "label": "Thanksgiving",
+      "href": null
+    }
+  ],
+  "heading": "Thanksgiving Table Décor & Gifts",
+  "intro": "Ring in autumn and don’t forget to thank your gracious host with a gift from our Thanksgiving collection. After all, gratitude is the reason for the Thanksgiving season! Send flowers and gifts with same day delivery available!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [],
+  "productIds": [
+    "thanksgiving-1",
+    "thanksgiving-2",
+    "thanksgiving-3",
+    "thanksgiving-4",
+    "thanksgiving-5",
+    "thanksgiving-6",
+    "thanksgiving-7",
+    "thanksgiving-8",
+    "thanksgiving-9",
+    "thanksgiving-10",
+    "thanksgiving-11",
+    "thanksgiving-12",
+    "thanksgiving-13",
+    "thanksgiving-14",
+    "thanksgiving-15",
+    "thanksgiving-16",
+    "thanksgiving-17",
+    "thanksgiving-18"
+  ]
+}

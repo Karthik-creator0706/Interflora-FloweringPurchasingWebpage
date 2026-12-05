@@ -1,0 +1,112 @@
+{
+  "slug": "for-wife",
+  "file": "For Wife.html",
+  "template": "category",
+  "title": "Birthday Flowers for Wife",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Flowers for Wife",
+      "href": null
+    }
+  ],
+  "heading": "Birthday Flowers for Wife",
+  "intro": "Want to be the spouse of the year? Order birthday flowers for your wife! Choose a classic bouquet of roses, gift packages or even a cake – gifts that are timeless, just like her.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Birthday Flowers and Gifts for Your Wife"
+    },
+    {
+      "type": "paragraph",
+      "text": "The one you’ve vowed to share your life with, the one who’s there for you through thick and thin, your wife, will have a birthday every year. How will you choose to celebrate the amazing woman she is when her next birthday comes along? With that in mind, Proflowers has designed a collection of thoughtful gifts for that special lady in your life. Above, you’ll find an assortment of birthday flower bouquets we feel will hit the mark with your wife. Each represents an opportunity for you make an impression and a lasting memory."
+    },
+    {
+      "type": "paragraph",
+      "text": "Flowers are just the beginning of all the incredible gifts you will find here. From beautifully designed spa gift baskets and wine gift baskets to indulgent chocolate gift baskets and truffles, you know you will find the perfect gift for your special spouse. Whether your wife is a true romantic, outdoor lover or gourmet foodie, there’s something here for all of them. Just take a look at our incredible selection. We know you won’t be disappointed."
+    },
+    {
+      "type": "paragraph",
+      "text": "And speaking of romance, what could be more romantic than a bouquet of amazing long-stemmed roses. And you can trust that all of our flowers will arrive looking just as fresh and lovely as you expect. That’s because we choose only the best blooms to create our unique floral arrangements, and we deliver them at that peak of freshness right to their front door."
+    },
+    {
+      "type": "paragraph",
+      "text": "When choosing to send your wife a gift from Proflowers, you should know that we stand behind a 100% satisfaction guarantee. Your gift may be delivered direct to your home, or if you choose to, surprise her at work by sending it to her office. Show her what a great husband you are, by selecting a birthday gift of beauty, fragrance, and class. Next time you want a gift that is sure to take her breath away, make Proflowers your first and last stop."
+    }
+  ],
+  "productIds": [
+    "for-wife-1",
+    "for-wife-2",
+    "for-wife-3",
+    "for-wife-4",
+    "for-wife-5",
+    "for-wife-6",
+    "for-wife-7",
+    "for-wife-8",
+    "for-wife-9",
+    "for-wife-10",
+    "for-wife-11",
+    "for-wife-12",
+    "for-wife-13",
+    "for-wife-14"
+  ]
+}

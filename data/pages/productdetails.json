@@ -1,0 +1,9 @@
+{
+  "slug": "productdetails",
+  "file": "ProductDetails.html",
+  "template": "product",
+  "title": "Product Details",
+  "notFound": "Sorry, we could not find that product.",
+  "relatedHeading": "You May Also Like",
+  "recentHeading": "Recently Viewed"
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "sunflower",
+  "file": "Sunflower.html",
+  "template": "category",
+  "title": "Sunflower Bouquet",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Sunflower",
+      "href": null
+    }
+  ],
+  "heading": "Sunflower Bouquet",
+  "intro": "Sunflowers are the quintessential summer flower. They embody the warm rays of the sun, their vivacious yellow hues bring cheer to any room, and they offer a folksy flair as a decoration for any event. You can get a sunflower bouquet delivery as a thoughtful Mother's Day gift, for a springtime or summer birthday, or even to add to an autumn wreath that echoes the waning days of summer. The beauty is off the charts when it comes to the joy, happiness, and warmth that sunflowers bring to a space. All you have to do to bring that beauty to your home is place a sunflower bouquet order from us at Proflowers. Trust us when we say you will be glad you did!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Can I send a sunflower delivery year-round?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though there are some breeds of sunflowers that are only available during the summer and early fall, you are still able to send sunflowers year-round! This of course is good news if you have someone in your life that adorns sunflowers. Plus, this is a win for you because who doesn’t want to add a bright, sun-like flower to their space when it is cold and dreary outside? Ordering sunflowers is a surefire way to brighten any space."
+    },
+    {
+      "type": "subheading",
+      "text": "What does a sunflower bouquet symbolize?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunflowers symbolize, well, the sun! Their radiant yellow petals are reminiscent of the rays of the bright sun on a clear day, and can bring thoughts of warm summer days no matter the season. In addition to their namesake, sunflowers also represent loyalty, love, and admiration."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunflower arrangements lack the more intense romantic connotations carried by roses, so they make a thoughtful gift for anyone in your life that you want to show your appreciation for. Consider a sunflower delivery when sending thank-you flowers to a cherished friend. They can also be a pleasant reminder of your loyalty to a significant other or a centerpiece for the table at a family get-together. A sunflower bouquet can be a stunning choice for a wide variety of occasions."
+    },
+    {
+      "type": "subheading",
+      "text": "What flowers pair well with sunflower bouquets?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though sunflowers are showstoppers all on their own, there are quite a few different flowers that pair well with sunflowers, and the good news is that each arrangement will look unique and stunning in their own way! That means you can order sunflowers year-round and have the arrangements look different each time. Some popular playful sunflower arrangement pairings include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sunflowers and daisies",
+        "Sunflowers and irises",
+        "Sunflowers and red roses",
+        "Sunflowers and lilies"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The bottom line is that when ordering a sunflower delivery, you want to pick flower pairings that you think the recipient will like best. See which beautiful Proflowers blooms really speak to you when you are scrolling our website. And know that as long as you put your heart and efforts into picking something for that special someone, they are bound to be appreciative of the thought and time you put into picking out that perfect sunflower bouquet delivery."
+    },
+    {
+      "type": "subheading",
+      "text": "Who should I send a sunflower bouquet delivery to?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though sunflowers might not be the first option that comes to mind when you think of romantic flowers, they can be romantic for the right individual. They are also the perfect choice if you are looking to cheer someone up with a one of a kind sunflower bouquet delivery."
+    },
+    {
+      "type": "subheading",
+      "text": "How long does a sunflower delivery last?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Properly taken care of, sunflower bouquets can last almost two weeks! If you're looking for a bouquet of flowers that will light up the room for days to come, sunflowers make a sensible and beautiful choice."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are just a few steps you'll need to take to keep your sunflower bouquet looking healthy and fresh. First, cut the stems to fit the vase or pot your flowers will be resting in. Then, pour in one packet of flower food and mix well. Once the food has settled, you're ready to place the flowers in the vase. Replace the water every two days to keep flowers fresh for longer."
+    },
+    {
+      "type": "subheading",
+      "text": "Why are sunflower bouquet arrangements special?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunflowers are special because of their unique beauty. Some sunflowers can have diameters as big as dinner plates, and others are smaller and delicate in appearance. What they all have in common, however, is their ability to remind us of the sunshine and the joys of a day spent outside. These notoriously bright flowers are also friendly and folksy. Compared to more ornate flowers like orchids, sunflowers have a down-to-earth charm that can impress without intimidating. Proflowers makes ordering and shipping easy with our fast and direct sunflower delivery. Consider sending flowers to someone you love today!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Order a Sunflower Bouquet Delivery to Your Door for Any Occasion"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunflower bouquets are perfect just because flowers or celebration flowers for major life events like anniversaries, holidays, and birthdays. With proper care, you or a loved one will be able to enjoy the unrelenting beauty of sunflower flower arrangements for weeks to come!"
+    }
+  ],
+  "productIds": [
+    "sunflower-1",
+    "sunflower-2",
+    "sunflower-3",
+    "sunflower-4",
+    "sunflower-5",
+    "sunflower-6",
+    "sunflower-7",
+    "sunflower-8",
+    "sunflower-9",
+    "sunflower-10",
+    "sunflower-11",
+    "sunflower-12",
+    "sunflower-13",
+    "sunflower-14",
+    "sunflower-15",
+    "sunflower-16",
+    "sunflower-17",
+    "sunflower-18",
+    "sunflower-19",
+    "sunflower-20",
+    "sunflower-21",
+    "sunflower-22",
+    "sunflower-23",
+    "sunflower-24"
+  ]
+}

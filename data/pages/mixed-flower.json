@@ -1,0 +1,118 @@
+{
+  "slug": "mixed-flower",
+  "file": "Mixed Flower.html",
+  "template": "category",
+  "title": "Mixed Bouquets",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Mixed Flower Bouquets",
+      "href": null
+    }
+  ],
+  "heading": "Mixed Bouquets",
+  "intro": "Want to mix things up? Wrap up a floral gift that blooms with plenty of bold and beautiful style and check out our outstanding range of stunning mixed flower bouquets. Shop now and discover everything from roses and carnations, to lilies and daisies. Order by 2PM in the recipient’s time zone for same day delivery Monday-Friday. (Saturday, Sunday and Holiday cutoff times may vary.)",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Same-Day Mixed Bouquets"
+    },
+    {
+      "type": "paragraph",
+      "text": "Send colorful mixed flower arrangements to friends and family near or far with Proflowers’ convenient same-day flower delivery and discover the benefits of fast and easy online shopping. We even offer Sunday flower delivery, making us the perfect choice for all of your special occasions. Along with our incredible customer service, all of our same-day flower delivery orders are filled by a professional local neighborhood florist. We hand-arrange and hand-delivery your bouquet or arrangement to your loved one, as quickly as the same day. And every bouquet is quality-inspected for freshness."
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking for an extra special flower gift? Mixed bouquets make a big impression and are just right for every occasion. Proflowers offers a unique selection of premium or deluxe sized bouquets that are sure to truly wow. For a gift with a romantic flair, include a luxurious tray of premium chocolate truffles, a colorful bouquet of balloons or a cuddly stuffed animal. You’ll find a wide range of gift accessories right at your fingertips to help you create a fabulously fresh floral gift that hits the right note. Birthday bouquets, congratulations gifts, thank you surprises and impromptu flower gifts don’t get any better than this!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Service with a smile and fresh, beautiful blooms is what makes us the best flower delivery choice around. We make it easy to coordinate fabulous last-minute gifts, as well. Browse our incredible collection of gifts and choose from a range of handy delivery dates, including next-day and same-day shipping options. When you order with us, you'll enjoy traditional flower delivery with a smile. After all, when you want a floral surprise that makes a great impression, nothing can compare to our personal service and a floral gift that's freshly arranged and ready to display. From exotic orchids to elegant hydrangeas and charming mixed flower baskets, you’ll love the amazing assortment of flower gift options."
+    }
+  ],
+  "productIds": [
+    "mixed-flower-1",
+    "mixed-flower-2",
+    "mixed-flower-3",
+    "mixed-flower-4",
+    "mixed-flower-5",
+    "mixed-flower-6",
+    "mixed-flower-7",
+    "mixed-flower-8",
+    "mixed-flower-9",
+    "mixed-flower-10",
+    "mixed-flower-11",
+    "mixed-flower-12",
+    "mixed-flower-13",
+    "mixed-flower-14",
+    "mixed-flower-15",
+    "mixed-flower-16",
+    "mixed-flower-17",
+    "mixed-flower-18",
+    "mixed-flower-19",
+    "mixed-flower-20",
+    "mixed-flower-21",
+    "mixed-flower-22",
+    "mixed-flower-23",
+    "mixed-flower-24"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "slug": "birthday-flowers",
+  "file": "Birthday Flowers.html",
+  "template": "category",
+  "title": "Happy Birthday Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Flowers & Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Happy Birthday Flowers",
+  "intro": "Nothing brightens a day more than a surprise birthday flowers delivery. Celebrate another turn around the sun with vibrant bouquets filled with gorgeous blooms from Proflowers. Order next day or same day flower delivery and make a loved one smile on their special day.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Happy Birthday Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What gifts can I send with happy birthday flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose from a wide assortment of happy birthday gifts for your family, friends, colleagues, and any other special birthday recipient. In addition to our selection of flowers for birthdays, we also offer plenty of gift options to sweeten the delivery. Complement your bountiful bouquets and green vegetation with sweet treats or savory snacks, or opt for a sweet teddy bear to send a birthday hug."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are looking for additional gift ideas to pair with flowers or birthday plants, browse our large selection of cuddly teddy bears, birthday gift baskets, cake pops, and wine gifts. Sending happy birthday flower bouquets lets your favorite birthday guys and gals know how much they mean to you."
+    },
+    {
+      "type": "subheading",
+      "text": "Can I choose same day happy birthday flowers delivery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Need a last-minute birthday gift? Order same day birthday delivery from Proflowers. Send happy birthday flowers online with easy ordering and a wide selection; we work with local florists to ensure your birthday arrangement is crafted by hand and delivered directly to the recipient's door. Whether you're near or far, your loved ones will appreciate the thoughtful gesture of a surprise birthday flower delivery to their home or office. They'll be proud to display their beautiful birthday arrangement or happy birthday bouquet for all to see how much they are loved. Simply browse our assortment of birthday bouquets eligible for same day delivery, place your order before 2 pm, and we will take care of the rest!"
+    },
+    {
+      "type": "subheading",
+      "text": "How many flowers are in a birthday bouquet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "An unexpected delivery of beautiful flowers can make any birthday memorable. If you’re wondering how many blooms should be included in your birthday gift bouquet, there is no right or wrong answer. Some birthday recipients will be head over heels with a dozen long-stemmed roses, but there is no hard and fast rule about the quantity of flowers in your delivery. It’s all about the message and sentiments your gift conveys."
+    },
+    {
+      "type": "subheading",
+      "text": "What do your birthday flowers say?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Is it possible to send the wrong message with your birthday flower delivery? Most people aren’t aware that different species of flowers hold their own meanings."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Lilies: Asian lilies come in a rainbow of colors, and make a perfect birthday gift for loved ones and family members. These delicate blooms symbolize purity, devotion and affection.",
+        "Roses: For centuries, roses have been the go-to flower to show one’s true love. This could be romantic or passionate love, as well as platonic love.",
+        "Daisies: These cheerful blooms come alive during late spring and are associated with friendship, joy and happiness.",
+        "Tulips: Famous for their pretty colors and bell-shaped flowers, tulips are a popular springtime bloom that represent perfect love as well as new beginnings.",
+        "Orchids: Depending on their color, orchids can represent determination, gracefulness, innocence and prosperity."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Popular flowers for birthday delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "The best birthday flower gifts are those that cater to the recipient. Know the birthday person loves orchids? Send orchids online from our selection of potted and mixed orchid bouquets! For a romantic gesture, pair a lovely birthday flower bouquet with dipped strawberries or a bottle of wine. Whether you're going to send birthday flowers to a friend, significant other or family member, consider their favorite buds and you're sure to delight."
+    },
+    {
+      "type": "subheading",
+      "text": "Send birthday flowers and gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rest assured that your birthday flowers delivery will arrive on the date you selected in perfect condition. Your flower delivery will also include a personal birthday message, penned by you. When you want a statement-making gift that screams “Happy Birthday,” there is no better choice than a magnificent floral bouquet. Shop our extensive Birthday Collection of flowers, baskets, and edible treats, and send the perfect gift to your loved one with Proflowers."
+    }
+  ],
+  "productIds": [
+    "birthday-flowers-1",
+    "birthday-flowers-2",
+    "birthday-flowers-3",
+    "birthday-flowers-4",
+    "birthday-flowers-5",
+    "birthday-flowers-6",
+    "birthday-flowers-7",
+    "birthday-flowers-8",
+    "birthday-flowers-9",
+    "birthday-flowers-10",
+    "birthday-flowers-11",
+    "birthday-flowers-12",
+    "birthday-flowers-13",
+    "birthday-flowers-14",
+    "birthday-flowers-15",
+    "birthday-flowers-16",
+    "birthday-flowers-17",
+    "birthday-flowers-18",
+    "birthday-flowers-19",
+    "birthday-flowers-20"
+  ]
+}

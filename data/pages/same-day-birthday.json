@@ -1,0 +1,180 @@
+{
+  "slug": "same-day-birthday",
+  "file": "Same Day Birthday.html",
+  "template": "category",
+  "title": "Same Day Birthday Flowers Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Same Day Birthday Delivery",
+      "href": null
+    }
+  ],
+  "heading": "Same Day Birthday Flowers Delivery",
+  "intro": "There's nothing worse than forgetting a loved one's birthday. But there's no need to panic - just send them a same day birthday delivery. Same day birthday gifts will be the answer to all your worries for those days when you forget a loved one's birthday. All you have to do is pick out a gift and it will ship right to their door. With Proflowers, there are tons of ways you can say happy birthday with a delivery on the same day. Don't panic about forgetting a loved one's birthday, just send them a birthday delivery today with Proflowers.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Same Day Birthday Flower Delivery FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What time do I need to place my order to get my birthday delivery today?"
+    },
+    {
+      "type": "paragraph",
+      "text": "For same day delivery birthday gifts, you need to place your order before 2 pm from Monday to Friday or before 1 pm on Saturday or Sunday."
+    },
+    {
+      "type": "subheading",
+      "text": "What are some thoughtful same day birthday gifts I can send to someone?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are a couple of options that make for great same day birthday gifts. You want to send them something that will transport well, and you can always trust our local florists to deliver! Our same day flower arrangements last a long time and are the perfect way to show a loved one that you're thinking of them on their special day."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to flowers, we also have a wide selection of other gifts to choose from, including birthday plants and gift baskets. Our plants come in all shapes and sizes, and our huge range of options means you can find something for everyone. We have some stunning gardening plants, like our magnolia sapling for someone who has a bit of a green thumb with space to plant outside. Alternatively, we also have plenty of options if you're looking for something small, convenient, and super easy to care for, like our extensive selection of beautiful, unique succulents."
+    },
+    {
+      "type": "subheading",
+      "text": "Is it okay to give flowers for birthday?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, absolutely! Flowers make a perfect birthday gift because they offer so much versatility, and at Proflowers we have a huge birthday collection for you to choose from. When sending your flowers, be sure to include a personal message to send with the bouquet to wish the recipient a very happy birthday!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flowers are a great gift for birthdays if you’re not sure what to buy. Freshly cut flowers in a stunning bouquet can brighten anyone’s day, and with our birthday flower same day delivery option, it’s never too late to come up with that last-minute gift! So, whether you’re sending roses, sunflowers, tulips, orchids, or a beautiful mixed flower arrangement, we’re sure you’ll find something to make the birthday gal or guy’s day extra special. For the best birthday gifts delivered, rely on Proflowers!"
+    },
+    {
+      "type": "subheading",
+      "text": "What are the best flowers for birthdays?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Deciding what type of flowers to send for a birthday gift is a personal choice, but if you’re stuck for ideas, we do have some great suggestions for you to make it easy. Our best selling birthday flower collection can help get you started, featuring some beautiful mixed bouquets like our Hello Sunshine bouquet, which makes a lovely gift for a close friend. Or, choose our Truly Stunning bouquet for the love of your life."
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to birthday flowers delivery same day, we offer the freshest flowers and a huge range of colors. Some popular shades for birthdays include yellow, red, pink, and purple. Another great option is to find out the birth month flower for the person you’re buying for and select that flower in their favorite color. Every month of the year has a unique type of flower:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "January: carnations",
+        "February: violets",
+        "March: daffodils",
+        "April: daisies",
+        "May: lily of the valley",
+        "June: roses",
+        "July: larkspur",
+        "August: gladiolus",
+        "September: asters",
+        "October: calendulas",
+        "November: chrysanthemums",
+        "December: narcissus"
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Will my birthday flower same day delivery arrive safely and on time?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're sending a same day birthday delivery, it's important that the gift arrives safely and on time. We use a network of trusted florists to deliver our gifts to ensure that the delivery arrives in great condition. Every flower delivery is handled with care."
+    },
+    {
+      "type": "subheading",
+      "text": "Do flowers make good same day birthday gifts?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sending flowers is a great way to say happy birthday with same day delivery. Everyone loves a beautiful bouquet of flowers. Plus, every time your loved one goes to look at the bouquet, they’ll think of you. You can send them Happy Birthday roses, which come in a range of colors, or birthday daisies. Either is a classic option that is bound to leave a smile on your loved one's face. Order your birthday flower delivery same day for the special person in your life!"
+    }
+  ],
+  "productIds": [
+    "same-day-birthday-1",
+    "same-day-birthday-2",
+    "same-day-birthday-3",
+    "same-day-birthday-4",
+    "same-day-birthday-5",
+    "same-day-birthday-6",
+    "same-day-birthday-7",
+    "same-day-birthday-8",
+    "same-day-birthday-9",
+    "same-day-birthday-10",
+    "same-day-birthday-11",
+    "same-day-birthday-12",
+    "same-day-birthday-13",
+    "same-day-birthday-14",
+    "same-day-birthday-15",
+    "same-day-birthday-16",
+    "same-day-birthday-17",
+    "same-day-birthday-18",
+    "same-day-birthday-19",
+    "same-day-birthday-20"
+  ]
+}

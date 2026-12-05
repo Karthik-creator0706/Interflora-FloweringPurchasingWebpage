@@ -1,0 +1,21 @@
+{
+  "slug": "interflora-blog",
+  "file": "Interflora Blog.html",
+  "template": "content",
+  "title": "Interflora Blog",
+  "heading": "Interflora Blog",
+  "breadcrumb": [],
+  "blocks": [
+    { "type": "heading", "level": 2, "text": "Shop Popular Occasions" },
+    { "type": "cards", "items": [
+      { "image": "images/blog1.jpg", "title": "Birthday Gifts", "button": { "text": "SHOP BIRTHDAY", "href": "Birthday Flowers.html" } },
+      { "image": "images/blog2.jpg", "title": "Fall Blooms", "button": { "text": "SHOP FALL", "href": "Shop All.html" } },
+      { "image": "images/blog3.jpg", "title": "Everyday Gifting", "button": { "text": "SHOP ALL", "href": "Shop All.html" } }
+    ] },
+    { "type": "heading", "level": 2, "text": "Read More!" },
+    { "type": "cards", "items": [
+      { "image": "images/blog4.jpg", "title": "Fall Flowers Guide", "text": "Learn about the types of fall flowers and Autumn flowers, for weddings, decorations and more." },
+      { "image": "images/blog5.jpg", "title": "Boss's Day Flowers and Gifts", "text": "Boss's Day is the time of the year that we recognize your boss - whether that is your manager, employer, or mentor. There are numerous ways to celebrate this day, but Boss Day flowers are one of the most effective ways to say thank you!" }
+    ] }
+  ]
+}

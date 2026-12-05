@@ -1,0 +1,112 @@
+{
+  "slug": "luxury-flowers",
+  "file": "Luxury Flowers.html",
+  "template": "category",
+  "title": "Luxury Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Luxury Collection",
+      "href": null
+    }
+  ],
+  "heading": "Luxury Flowers",
+  "intro": "Luxury gift shopping starts here and it starts with our unparalleled range of luxurious bouquets, premium potted orchids and deluxe floral displays. Choose from romantic roses, unique mixed bouquets and exotic blooms in a memorable array of designs. Order by 2PM in the recipient’s time zone for same day delivery Monday-Friday. (Saturday, Sunday and Holiday cutoff times may vary.)",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Luxury Collection"
+    },
+    {
+      "type": "subheading",
+      "text": "Looking for a fabulous birthday, anniversary or thank you gift that features an added touch of elegance and indulgence? Look no further than Proflowers’ exceptional luxury floral collection. We’ve put together a lavish selection of hand-arranged bouquets and floral arrangements suitable for even the most discerning tastes. When you want a gift that's designed to impress, you can count on us. We’ve partnered with professional neighborhood floral designers throughout the country to create this incredible line of luxurious floral gifts. Whether you’re shopping for a small standout bouquet of roses or an extravagant floral arrangement, you can trust that your selection will arrive freshly arranged and ready to wow its recipient. Even better, our talented florists will hand-deliver your pick. You can expect nothing but the finest in old-fashioned face-to-face delivery with a smile. What better way to give a beautiful premium floral gift?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Luxury delivered. When you want incredible flowers there’s only one place to turn. Proflowers is your ultimate shopping destination for the most amazing contemporary collection of bouquets and blooms. For a gift with plenty of style and sophistication check out our amazing sunflower bouquets, or if all-out romance is what you’re looking for, shop our same-day anniversary flowers selection."
+    },
+    {
+      "type": "paragraph",
+      "text": "There’s simply no easier way to shop and send luxury flowers online. We offer all the benefits of online flower delivery combined with all the attention-to-detail and personalized customer service of a local florist. Browse our entire luxury gift boutique, select your items, and we’ll take care of the rest, including finding the best local florist to fulfill your order. Shopping in a hurry? Because we use neighborhood florists we can help you get incredible bouquets delivered quickly and easily. And we offer convenient next-day and same-day delivery options. Proflowers makes sending luxury flowers with same day delivery a snap."
+    }
+  ],
+  "productIds": [
+    "luxury-flowers-1",
+    "luxury-flowers-2",
+    "luxury-flowers-3",
+    "luxury-flowers-4",
+    "luxury-flowers-5",
+    "luxury-flowers-6",
+    "luxury-flowers-7",
+    "luxury-flowers-8",
+    "luxury-flowers-9",
+    "luxury-flowers-10",
+    "luxury-flowers-11",
+    "luxury-flowers-12",
+    "luxury-flowers-13",
+    "luxury-flowers-14",
+    "luxury-flowers-15",
+    "luxury-flowers-16",
+    "luxury-flowers-17",
+    "luxury-flowers-18"
+  ]
+}

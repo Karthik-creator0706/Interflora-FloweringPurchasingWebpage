@@ -1,0 +1,106 @@
+{
+  "slug": "memorial-plants",
+  "file": "Memorial Plants.html",
+  "template": "category",
+  "title": "Memorial Plants",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "Memorial Plants",
+      "href": null
+    }
+  ],
+  "heading": "Memorial Plants",
+  "intro": "At Proflowers, we understand the importance of commemorating the lives of those who have passed on. Our selection of memorial plants for sale is thoughtfully chosen to provide a serene and lasting tribute to your loved ones. Each plant carries its own symbolism, offering a unique way to express your love and remembrance.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Commitment to Quality and Meaningful Memorials"
+    },
+    {
+      "type": "paragraph",
+      "text": "With our commitment to quality and customer satisfaction, you can trust that each memorial plant you purchase from us is nurtured with care and attention to detail. We understand the significance of these living memorials, and we take pride in providing not just plants, but meaningful symbols of comfort and remembrance. Explore our selection today and find a fitting tribute to celebrate the lives of your loved ones."
+    }
+  ],
+  "productIds": [
+    "memorial-plants-1",
+    "memorial-plants-2",
+    "memorial-plants-3",
+    "memorial-plants-4",
+    "memorial-plants-5",
+    "memorial-plants-6",
+    "memorial-plants-7",
+    "memorial-plants-8",
+    "memorial-plants-9",
+    "memorial-plants-10",
+    "memorial-plants-11",
+    "memorial-plants-12",
+    "memorial-plants-13",
+    "memorial-plants-14",
+    "memorial-plants-15",
+    "memorial-plants-16",
+    "memorial-plants-17",
+    "memorial-plants-18",
+    "memorial-plants-19",
+    "memorial-plants-20"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "best-selling-gifts",
+  "file": "Best Selling Gifts.html",
+  "template": "category",
+  "title": "Best Selling Gifts",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Best Selling Gifts",
+      "href": null
+    }
+  ],
+  "heading": "Best Selling Gifts",
+  "intro": "It's no wonder these gifts are best sellers! Loved by all, our most popular gifts are perfect for every special person in your life. With gorgeous flowers and delicious treats, our collection of best selling gifts are curated to delight for any occasion.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Make Their Day With a Gift"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flowers, gifts, and goodies! Check out the gifts that have reached our 'best seller' status. When picking out a gift for your loved ones, our collection of the most popular items on our website are perfect for celebrating all of their special occasions. From birthdays, just because and everything in between, our selection of best selling gifts is guaranteed to delight. We carefully curated each item to offer you a wide variety of best selling gifts online for an smooth shopping experience. Our floral bouquets are always one-of-a-kind, so it's a fantastic choice to send a message of love. Whether they are cut fresh at the farm or designed by an expert local florist, your bouquet always has freshness and quality in mind. Pair your beauty of a bouquet with a basket or box of chocolate to make the sentiment memorable."
+    },
+    {
+      "type": "subheading",
+      "text": "Best Selling Gifts Delivered"
+    },
+    {
+      "type": "paragraph",
+      "text": "From flowers to baskets of treats, pick the product that you're loving, and we have the rest covered. Flowers are designed with your special moments in mind, as our goal is to inspire meaningful connections and delight your gift recipients. When selecting what type of delectable treats to offer, we choose only the best berries and baskets for your loved ones. Best selling gifts delivered come right from our florists, farm or suppliers, and shipped with care right to their doorstep. With Proflowers, you can count on us to make their occasion or day even more memorable with our collection of best sellers."
+    }
+  ],
+  "productIds": [
+    "best-selling-gifts-1",
+    "best-selling-gifts-2",
+    "best-selling-gifts-3",
+    "best-selling-gifts-4",
+    "best-selling-gifts-5",
+    "best-selling-gifts-6",
+    "best-selling-gifts-7",
+    "best-selling-gifts-8",
+    "best-selling-gifts-9",
+    "best-selling-gifts-10",
+    "best-selling-gifts-11",
+    "best-selling-gifts-12",
+    "best-selling-gifts-13",
+    "best-selling-gifts-14",
+    "best-selling-gifts-15",
+    "best-selling-gifts-16",
+    "best-selling-gifts-17",
+    "best-selling-gifts-18",
+    "best-selling-gifts-19",
+    "best-selling-gifts-20",
+    "best-selling-gifts-21",
+    "best-selling-gifts-22",
+    "best-selling-gifts-23",
+    "best-selling-gifts-24"
+  ]
+}

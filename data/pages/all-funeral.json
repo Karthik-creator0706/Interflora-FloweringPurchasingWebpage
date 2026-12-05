@@ -1,0 +1,170 @@
+{
+  "slug": "all-funeral",
+  "file": "All Funeral.html",
+  "template": "category",
+  "title": "All Funeral and Memorial",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Sympathy",
+      "href": "All Sympathy.html"
+    },
+    {
+      "label": "All Funeral",
+      "href": null
+    }
+  ],
+  "heading": "All Funeral and Memorial",
+  "intro": "Welcome to Proflowers, your trusted source for beautiful and meaningful funeral and memorial flowers, plants, flower baskets, wreaths, and sprays. We understand that choosing the right floral arrangements for a funeral or memorial service can be a difficult task, and we are here to help make the process easier for you. Our commitment to providing high-quality products and exceptional customer service sets us apart. When you choose our funeral and memorial flowers, you can trust that you are receiving only the freshest flowers and the most stunning arrangements. Whether you're looking for a traditional bouquet, a personalized flower basket, a comforting wreath, or a heartfelt spray, we have a wide selection to choose from. Each arrangement is carefully crafted with attention to detail and designed to convey your deepest sympathies.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Why Choose Our Funeral and Memorial Flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to honoring the memory of a loved one, selecting the perfect funeral and memorial flowers is a meaningful gesture. At Proflowers, we understand the importance of finding the right floral arrangements to convey your condolences and pay tribute to the departed. Here's why you should choose our funeral and memorial flowers:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wide Selection of Funeral and Memorial Flowers: We offer a wide variety of floral options to suit different preferences and styles. From elegant bouquets to serene flower baskets, we have an extensive collection to choose from. Our range includes funeral wreaths, sprays, plants, and more, allowing you to find the perfect arrangement that reflects the personality and spirit of your loved one."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fresh and High-Quality Arrangements: We pride ourselves on providing only the freshest and highest-quality flowers for our funeral and memorial arrangements. Our skilled florists carefully select each bloom and ensure that every arrangement is crafted with utmost care and attention to detail. We understand the importance of delivering flowers that are not only beautiful but also long-lasting, so you can trust that your chosen arrangement will bring comfort and solace to those in mourning."
+    },
+    {
+      "type": "paragraph",
+      "text": "Expertly Designed Sympathy Flower Baskets: Our sympathy flower baskets are thoughtfully designed to convey your deepest sympathies. Each basket is expertly arranged with a combination of soothing flowers and greenery, creating a serene and comforting display. Whether you prefer classic white blooms or a mix of vibrant colors, our sympathy flower baskets are a heartfelt way to express your condolences."
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we strive to provide exceptional funeral and memorial flowers that truly honor the memory of your loved ones. With our wide selection, fresh arrangements, and expertly designed sympathy flower baskets, you can trust us to help you find the perfect tribute that captures the essence of your loved one's life."
+    },
+    {
+      "type": "subheading",
+      "text": "The Importance of Funeral Flowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Funeral flowers play a significant role in expressing condolences and honoring the memory of a loved one. They serve as a heartfelt gesture to comfort and support grieving family and friends during a difficult time. At Proflowers, we understand the importance of funeral flowers and offer a wide range of arrangements to help you convey your heartfelt sympathies."
+    },
+    {
+      "type": "paragraph",
+      "text": "Expressing Condolences with Funeral Flowers:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Funeral flowers provide a tangible way to express condolences when words are simply not enough. Sending a beautiful arrangement or bouquet is a thoughtful way to show your support and let the bereaved know that you are there for them. From elegant sprays and wreaths to delicate flower baskets and plants, our collection of funeral flowers offers a variety of options to suit different preferences and budgets."
+    },
+    {
+      "type": "paragraph",
+      "text": "Symbolism and Meaning of Different Flowers:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each flower holds a symbolic meaning, making them even more meaningful when chosen for a funeral arrangement. For example, lilies are often associated with purity and innocence, while roses symbolize love and respect. Our knowledgeable florists can help you select the perfect flowers that convey the right sentiment and pay tribute to the deceased."
+    },
+    {
+      "type": "paragraph",
+      "text": "Creating a Meaningful Tribute with Flower Arrangements:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flower arrangements can be personalized to create a meaningful tribute to the departed. Whether you choose a traditional display or a customized design, the arrangement can reflect the personality, interests, or favorite colors of the deceased. Our talented florists will work with you to create a unique arrangement that captures the essence of your loved one's life, ensuring a beautiful and heartfelt tribute."
+    },
+    {
+      "type": "subheading",
+      "text": "Delivering Sympathy and Funeral Flowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to expressing your condolences and honoring a loved one, Proflowers understands the importance of prompt and reliable delivery services. We strive to provide a seamless experience during such a difficult time, ensuring that your funeral and memorial flowers, plants, flower baskets, wreaths, and sprays are delivered with care and precision."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our commitment to delivering sympathy and funeral flowers is evident through our same-day delivery options. We understand that time is of the essence, and we are dedicated to getting your arrangement to its destination promptly. Whether you need to send your condolences to a funeral home or a service location, we have you covered."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our florists work closely with funeral homes and services to ensure smooth and efficient deliveries. We understand the sensitivity of these occasions and take great care in coordinating with the appropriate parties. Our delivery team will handle every detail, making sure that your arrangement arrives at the designated location on time and in pristine condition."
+    }
+  ],
+  "productIds": [
+    "all-funeral-1",
+    "all-funeral-2",
+    "all-funeral-3",
+    "all-funeral-4",
+    "all-funeral-5",
+    "all-funeral-6",
+    "all-funeral-7",
+    "all-funeral-8",
+    "all-funeral-9",
+    "all-funeral-10",
+    "all-funeral-11",
+    "all-funeral-12",
+    "all-funeral-13",
+    "all-funeral-14",
+    "all-funeral-15",
+    "all-funeral-16",
+    "all-funeral-17",
+    "all-funeral-18",
+    "all-funeral-19",
+    "all-funeral-20"
+  ]
+}

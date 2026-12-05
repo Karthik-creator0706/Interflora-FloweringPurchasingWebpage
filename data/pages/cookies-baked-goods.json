@@ -1,0 +1,131 @@
+{
+  "slug": "cookies-baked-goods",
+  "file": "Cookies Baked Goods.html",
+  "template": "category",
+  "title": "Baked Goods & Cookie Delivery",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Gifts",
+      "href": "All Gifts.html"
+    },
+    {
+      "label": "Baked Goods",
+      "href": null
+    }
+  ],
+  "heading": "Baked Goods & Cookie Delivery",
+  "intro": "Make their day even sweeter with our selection of baked goods. Each product is made by artisans, so they are unique and gourmet. With treats like cookies, chocolate dipped confections and more, delight for any occasion or no occasion at all by sending them baked goods.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Delicious Online Baked Goods"
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite the name, Proflowers has quite the collection of baked goods like brownies, cookies, and more. From selections of baskets brimming with delectable to gourmet goodies that come directly from artisan bakers, an entire online bakery is a right at your fingertips! We understand that while flowers are always a great choice to gift to your loved ones, sometimes the key to their heart is through sweet treats."
+    },
+    {
+      "type": "subheading",
+      "text": "Send Your Loved Ones a Gift"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everyone can agree that there's nothing better than being surprised by a gift. When a unique assortment arrives that they weren't expecting, their face will light up. As soon as our desserts delivered to their home, they open the box to discover the best treats. Not sure what baked goods you should send? No matter their taste, one of our gifts is an excellent choice to send. For chocolate lovers, brownies and fresh-baked cookies are classic picks that will satisfy their sweet tooth. To make their day, strawberries and other treats dipped in chocolate are always a guaranteed way to wow them. For the ones who love classic gifts, we offer a full selection of Mrs. Fields® baked goods to send. Each assortment of her iconic cookies and treats comes specially packaged in a tin, so they're perfect for any occasion!"
+    },
+    {
+      "type": "subheading",
+      "text": "Send Baked Goods Right to their Door"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wherever you are, our selection of online desserts is perfect for adding some sweetness to their day. Our gifts come directly from expert and artisan bakers, so they always come unique. Getting baked goods delivered is an excellent way to remind loved ones how much you appreciate them if you can't be there in person. Our gifts are perfect for sharing with friends and families alike or just keeping them all to yourself. For a coworker's birthday or sending a gift to the office, our baked goods are a great gift to send. Each gift arrives right to their doorstep, so it's a one-of-a-kind surprise anywhere you send it."
+    },
+    {
+      "type": "subheading",
+      "text": "Baked Goods Online from Proflowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "For desserts delivered, look no further than Proflowers. Our complete assortment of treats for your loved ones makes gifting for all your special occasions easy. An array of our gifts come personalized for each occasion, making your gift meaningful and memorable. Whether it's for birthdays, just because and everything in between, we have everything you need to make their day."
+    }
+  ],
+  "productIds": [
+    "cookies-baked-goods-1",
+    "cookies-baked-goods-2",
+    "cookies-baked-goods-3",
+    "cookies-baked-goods-4",
+    "cookies-baked-goods-5",
+    "cookies-baked-goods-6",
+    "cookies-baked-goods-7",
+    "cookies-baked-goods-8",
+    "cookies-baked-goods-9",
+    "cookies-baked-goods-10",
+    "cookies-baked-goods-11",
+    "cookies-baked-goods-12",
+    "cookies-baked-goods-13",
+    "cookies-baked-goods-14",
+    "cookies-baked-goods-15",
+    "cookies-baked-goods-16",
+    "cookies-baked-goods-17",
+    "cookies-baked-goods-18",
+    "cookies-baked-goods-19",
+    "cookies-baked-goods-20",
+    "cookies-baked-goods-21"
+  ]
+}

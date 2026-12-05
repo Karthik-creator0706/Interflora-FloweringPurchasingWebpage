@@ -1,0 +1,179 @@
+{
+  "slug": "all-flowers",
+  "file": "All Flowers.html",
+  "template": "category",
+  "title": "Send Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Send Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Send Flowers",
+  "intro": "Shop with Proflowers, and send flowers online in just a few simple steps! Find elaborate arrangements, birthday bouquets and more when you send flowers online with Proflowers. You can even send same-day flower bouquets if you order in time. Shop with us, and give the gift of flowers for any occasion.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Send Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "What gifts can I send along with flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you order flowers online with Proflowers, you have the option to add on any number of tasty treats and generous gift baskets from our selection. To select the perfect present to accompany your order, just think about the gift recipient’s personal taste and passions. If they can’t leave the house without a hot cup of java, a coffee-themed gift basket would be a great gift. And if they’ve got a green thumb, a potted plant would be the perfect long-term present to add to their collection. We’ve also got a wide range of spa gift baskets to help pamper someone special in your life, making a fantastic choice for anniversaries, Mother’s Day, birthdays, or just for spoiling the special lady in your life."
+    },
+    {
+      "type": "subheading",
+      "text": "How long does it take to send flowers online?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Want to order flowers online but worried that your last-minute gift won’t arrive on time? Worry not! Proflowers has your procrastination presents covered. Shop our selection of same day flowers and order before 2 pm in the recipient’s time zone for weekday orders, and before 1 pm for Saturday and Sunday deliveries. Whether you want to send just because flowers or a special floral arrangement for a birthday or anniversary, you’ll find tons of thoughtful, gorgeous gifts within our selection -- no planning necessary."
+    },
+    {
+      "type": "subheading",
+      "text": "Will my flowers get delivered safely and on time?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Absolutely! The team at Proflowers is committed to sending flowers to your loved ones at the height of their freshness. Not only do we pay special attention to the timeliness of your delivery, but we’ll also carefully package your order of flowers so they’re ready to display the moment they arrive on the doorstep!"
+    },
+    {
+      "type": "subheading",
+      "text": "How much does it cost to send flowers to someone?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Depending on the bouquet of flowers you choose and the day you need them, the price of sending flowers can vary significantly. Proflowers strives to make online flower ordering and delivery affordable for every budget. We often have sales on many of our bouquets, meaning you can score high-quality flower arrangements for $50 or less! Need to order birthday flowers last-minute for a celebration that slipped your mind? Proflowers offers same day delivery so you can send flowers today, and they’ll never know the difference."
+    },
+    {
+      "type": "subheading",
+      "text": "What occasions should I send flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is truly no limit to the occasions in which you could send flowers. However, some of the most popular reasons to send flowers include anniversaries, graduations, and birthdays. A thoughtfully selected bouquet is a great way to say \"congratulations,\" as well as send your love to someone who is grieving. However, you don’t always need a reason to send flowers to someone. After all, there’s something to be said for just because gifts. Whatever the occasion, we have the perfect bouquet for your needs! From bright and beautiful sunflowers to romantic red roses, our floral arrangements always make the right impression."
+    },
+    {
+      "type": "subheading",
+      "text": "What sort of flowers should I buy online?"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we have a vast selection of stunning floral arrangements available to buy and send, no matter the occasion. If you’re unsure what type of flowers to send as a gift, we recommend trying to find out the recipient’s favorite flower or color to help personalize your arrangement and show how much you care. Suppose you’re looking to send something with extra special meaning. In that case, doing some quick online research is worthwhile to discover the hidden meanings or symbolism behind sending certain types of flowers. In Europe and Asia, the language and symbolism of flowers have long been recognized and featured in various literature and folklore."
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, sending someone a bouquet featuring pink camellias can signify that you’re longing for them. At the same time, carnations can represent female love, making them an excellent choice for Mother’s Day. Sending daffodils can express that you hold someone in high regard, while gardenias can embody a secret love. No matter what you want to say when sending your flowers, at Proflowers, we have plenty of options for you to choose from."
+    },
+    {
+      "type": "subheading",
+      "text": "Where can I send online flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Proflowers, we’re proud to work with locally-based florists nationwide. We use their experience and locally-sourced flowers to ensure you receive the freshest flower delivery with excellent local customer service. In addition, we can arrange delivery to homes, businesses, or anywhere you need your flowers sent."
+    },
+    {
+      "type": "paragraph",
+      "text": "Because many of the florists we partner with have been in their local community for years, they’ve established relationships with many local businesses, including hospitals, nursing homes, and funeral parlors, to ensure your flowers get delivered on time to the correct location. So, whether you need a special rose delivery for Valentine’s Day, or sympathy flowers at a time of loss or grief, Proflowers can help."
+    },
+    {
+      "type": "subheading",
+      "text": "How to send flowers to someone?"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can send flowers to virtually anyone with Proflowers’ easy online ordering process; your friends, family, and even your boss will appreciate a beautiful bouquet. When looking at flowers online, keep in mind the person you’re sending them to and why. You want to choose something that matches their personality and is also best suited for the circumstances. What are you waiting for? Show that special someone you’re thinking of them by ordering flowers online now! Shop all flowers and arrange your flower delivery today!"
+    }
+  ],
+  "productIds": [
+    "all-flowers-1",
+    "all-flowers-2",
+    "all-flowers-3",
+    "all-flowers-4",
+    "all-flowers-5",
+    "all-flowers-6",
+    "all-flowers-7",
+    "all-flowers-8",
+    "all-flowers-9",
+    "all-flowers-10",
+    "all-flowers-11",
+    "all-flowers-12",
+    "all-flowers-13",
+    "all-flowers-14",
+    "all-flowers-15",
+    "all-flowers-16",
+    "all-flowers-17",
+    "all-flowers-18",
+    "all-flowers-19",
+    "all-flowers-20",
+    "all-flowers-21",
+    "all-flowers-22",
+    "all-flowers-23",
+    "all-flowers-24"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "farmers-market-inspired",
+  "file": "Farmers Market Inspired.html",
+  "template": "category",
+  "title": "Farm Fresh Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Flowers",
+      "href": "All Flowers.html"
+    },
+    {
+      "label": "Farm Fresh Flowers",
+      "href": null
+    }
+  ],
+  "heading": "Farm Fresh Flowers",
+  "intro": "At Proflowers, we know how important it is to have the freshest flowers in every arrangement you order. When you order with Proflowers, you can rest well knowing that many of our flowers are delivered straight from the farm to your door. Our flowers are picked at the peak of their beauty and health, and they are given tons of love until the moment they are harvested. So, what are you waiting for? Shop our best-selling flowers for farm fresh flowers delivery today, and receive same-day flower delivery on your orders!",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Order Farm Fresh Flowers with Proflowers Today"
+    },
+    {
+      "type": "paragraph",
+      "text": "There's nothing like flowers to bring joy to any person or special event. If you send flower bouquets with Proflowers, you can guarantee farm fresh flowers delivered at top quality. Browse all roses or our full bouquet collection here. Check out our best-selling flowers to inspire your next gift or home décor, and even receive same-day shipping on your order. When it comes to flowers, farm fresh arrangements from Proflowers are the most vibrant you'll find."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Farm Fresh Flowers FAQs"
+    },
+    {
+      "type": "subheading",
+      "text": "How to harvest and care for farm fresh cut flowers"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is important to harvest fresh farm flowers at the optimal moment. This will vary between different flower varieties. For instance, daisy type flowers require harvesting when bulbs are fully open, while some other farm fresh flowers require harvesting at an earlier stage."
+    },
+    {
+      "type": "paragraph",
+      "text": "Once harvested, it's crucial that flowers and green plants are well taken of. Flowers love their water, so replenishing it often is a must. Completely changing the water every few days will also ensure the water your farm fresh flowers delivery stays healthy for a long time. You can also trim a bit off the ends of the stems to make sure the flowers can absorb water efficiently. If you are taking on repurposing a vase from a previous arrangement, wash the vase with soap and water to eliminate bacteria that has built up. Finally, keep your flowers out of hot light, and don't place them right next to fruits and vegetables (to avoid ethylene poisoning)."
+    },
+    {
+      "type": "subheading",
+      "text": "What are farm fresh flowers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you order our farm fresh flowers for delivery, you are getting flowers directly from the flower farms — cut by the farmers themselves, handled with great care, and harvested at the peak of their health and beauty. We have a personally-selected network of floral farms that we choose from to ensure top quality on every farm fresh flowers delivery. We guarantee flowers straight from the farm will brighten up anyone’s day. Everyone loves flowers, and we love farm fresh ones the most."
+    }
+  ],
+  "productIds": [
+    "farmers-market-inspired-1",
+    "farmers-market-inspired-2",
+    "farmers-market-inspired-3",
+    "farmers-market-inspired-4",
+    "farmers-market-inspired-5",
+    "farmers-market-inspired-6",
+    "farmers-market-inspired-7",
+    "farmers-market-inspired-8",
+    "farmers-market-inspired-9",
+    "farmers-market-inspired-10",
+    "farmers-market-inspired-11",
+    "farmers-market-inspired-12",
+    "farmers-market-inspired-13",
+    "farmers-market-inspired-14",
+    "farmers-market-inspired-15",
+    "farmers-market-inspired-16",
+    "farmers-market-inspired-17",
+    "farmers-market-inspired-18",
+    "farmers-market-inspired-19",
+    "farmers-market-inspired-20",
+    "farmers-market-inspired-21",
+    "farmers-market-inspired-22",
+    "farmers-market-inspired-23",
+    "farmers-market-inspired-24"
+  ]
+}

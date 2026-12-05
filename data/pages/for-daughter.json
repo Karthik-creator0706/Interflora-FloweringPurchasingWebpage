@@ -1,0 +1,134 @@
+{
+  "slug": "for-daughter",
+  "file": "For Daughter.html",
+  "template": "category",
+  "title": "Daughters Birthday Flowers",
+  "breadcrumb": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Birthday",
+      "href": "Birthday.html"
+    },
+    {
+      "label": "Birthday Flowers for Daughter",
+      "href": null
+    }
+  ],
+  "heading": "Daughters Birthday Flowers",
+  "intro": "You’d give your daughter the world if you could, but our beautiful blooms make a wonderful second choice. Find birthday flowers for your daughter and help her celebrate turning another year older. Proflowers offers beautiful floral arrangements that will make her birthday festivities that much sweeter.",
+  "filters": [
+    {
+      "label": "Sort",
+      "options": [
+        "Relevance",
+        "Lowest Price",
+        "Highest Price"
+      ]
+    },
+    {
+      "label": "Occasion",
+      "options": [
+        "Birthday",
+        "Sympathy",
+        "Anniversary",
+        "Get Well",
+        "Congratulations",
+        "Thinking Of You"
+      ]
+    },
+    {
+      "label": "Flower Type",
+      "options": [
+        "Rose",
+        "Lily",
+        "Sunflower",
+        "Daisy",
+        "Hydrangea",
+        "Mixed"
+      ]
+    },
+    {
+      "label": "Color",
+      "options": [
+        "White",
+        "Pink",
+        "Purple",
+        "Red",
+        "Yellow",
+        "Multi-color"
+      ]
+    },
+    {
+      "label": "Price Range",
+      "options": [
+        "Rs.450-600",
+        "Rs.600-700",
+        "Rs.750-900",
+        "Above Rs.1000"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "subheading",
+      "text": "Birthday Flowers for Daughters"
+    },
+    {
+      "type": "paragraph",
+      "text": "It seems like just yesterday you were holding your baby daughter in your arms, but oh how the time flies! Whether she’s entering her teen years, heading to college, or is already a mother to her own daughter, she’ll always be your little girl. Celebrate the bond between parent and child with some beautiful happy birthday flowers for your daughter."
+    },
+    {
+      "type": "subheading",
+      "text": "Birthday Flowers and Sweet Treats"
+    },
+    {
+      "type": "paragraph",
+      "text": "The birthday fun doesn’t stop at flowers. A sweet girl deserves a sweet treat, and we can help you deliver treats she’ll love. Choose from a variety of happy birthday daughter flowers and add a basket of Mrs. Fields cookies and other brownie concoctions. You can also select from fancy dipped strawberries and birthday cakes, or stick to savory with our boxes filled with treats and salty snacks."
+    },
+    {
+      "type": "subheading",
+      "text": "Christmas Flowers for Daughters"
+    },
+    {
+      "type": "paragraph",
+      "text": "If your daughter’s birthday falls during the holiday season, lift her spirits further with a surprise delivery of Christmas-colored birthday flowers for daughters. She’ll delight in our colorful collection; browse deep red roses, fragrant stargazer lilies, or a beautiful tulip bouquet. Add a plush teddy bear or other sweet treats to your gift for an extra special surprise."
+    },
+    {
+      "type": "subheading",
+      "text": "Personalized Happy Birthday Daughter Gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "We also offer customizable gifts that will become treasured keepsakes she can cherish for years to come. If your daughter lives across the country, give her a reminder of the love you have for her with a Close At Heart Square Wood Plaque. If you want something that offers even more personalization, you can inscribe any message of your choosing on one of our elegant birthday glass blocks."
+    }
+  ],
+  "productIds": [
+    "for-daughter-1",
+    "for-daughter-2",
+    "for-daughter-3",
+    "for-daughter-4",
+    "for-daughter-5",
+    "for-daughter-6",
+    "for-daughter-7",
+    "for-daughter-8",
+    "for-daughter-9",
+    "for-daughter-10",
+    "for-daughter-11",
+    "for-daughter-12",
+    "for-daughter-13",
+    "for-daughter-14",
+    "for-daughter-15",
+    "for-daughter-16",
+    "for-daughter-17",
+    "for-daughter-18",
+    "for-daughter-19",
+    "for-daughter-20",
+    "for-daughter-21",
+    "for-daughter-22",
+    "for-daughter-23",
+    "for-daughter-24"
+  ]
+}
