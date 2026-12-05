@@ -263,7 +263,7 @@ a, .btn-link { transition: color .15s; }
 }
 .slide-title { font-family: var(--serif); font-size: clamp(2.1rem, 1.2rem + 3.4vw, 3.9rem); line-height: 1.05; margin-bottom: 1rem; }
 .slide-lead { font-size: clamp(1rem, .9rem + .4vw, 1.25rem); opacity: .92; margin-bottom: 1.75rem; }
-.slides .carousel-indicators { bottom: 3.65rem; }
+.slides .carousel-indicators { bottom: 3.65rem; margin-bottom: .5rem; }
 .slides .carousel-indicators [data-bs-target] { width: 14px; height: 2px; border-radius: 2px; border: 0; transition: width .3s, opacity .3s; }
 .slides .carousel-indicators .active { width: 26px; }
 .slides .carousel-control-prev, .slides .carousel-control-next { width: 6%; }
