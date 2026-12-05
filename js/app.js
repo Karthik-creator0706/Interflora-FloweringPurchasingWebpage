@@ -193,7 +193,11 @@ function setupLiveSearch() {
     }, 200);
   });
   input.addEventListener('blur', () => setTimeout(() => box.classList.add('d-none'), 150));
-  input.addEventListener('keydown', e => { if (e.key === 'Escape') box.classList.add('d-none'); });
+  input.addEventListener('keydown', e => { if (e.key === 'Escape') { box.classList.add('d-none'); input.blur(); } });
+  // Press "/" anywhere (when not typing in a box) to jump into the search bar.
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && !e.target.closest('input, textarea, select')) { e.preventDefault(); input.focus(); }
+  });
 }
 
 // ---------- footer newsletter (practice: the email is only kept in this browser) ----------

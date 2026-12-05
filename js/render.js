@@ -66,6 +66,17 @@ function renderHeader(site) {
           </ul>
         </div>`;
     }
+    // Search: a rounded search bar on desktops (press "/" to jump into it), just the icon on phones.
+    if (l.href === 'search.html') {
+      return `
+        <form class="header-search d-none d-lg-flex" role="search" action="search.html" autocomplete="off">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" name="q" id="headerSearch" placeholder="${t('searchPlaceholder')}" aria-label="${esc(l.label)}">
+          <kbd title="Press / to search">/</kbd>
+          <div class="list-group shadow search-suggest d-none" id="searchSuggest"></div>
+        </form>
+        <span class="d-lg-none">${button({ ...l, desktopOnly: false }, l.label)}</span>`;
+    }
     const badge = l.id === 'cart' || l.id === 'wishlist'
       ? `<span class="count badge rounded-pill" data-count="${l.id}"></span>` : '';
     // The cart button opens the slide-in drawer instead of leaving the page.
@@ -108,11 +119,6 @@ function renderHeader(site) {
         <div class="container">
           <div class="collapse navbar-collapse" id="mainNav">
             <ul class="navbar-nav mx-auto">${menu}${mobileExtras}</ul>
-            <form class="header-search position-relative my-2 my-lg-0" role="search" action="search.html" autocomplete="off">
-              <i class="fa-solid fa-magnifying-glass"></i>
-              <input class="form-control form-control-sm" type="search" name="q" id="headerSearch" placeholder="${t('searchPlaceholder')}" aria-label="Search">
-              <div class="list-group shadow search-suggest d-none" id="searchSuggest"></div>
-            </form>
           </div>
         </div>
       </nav>
