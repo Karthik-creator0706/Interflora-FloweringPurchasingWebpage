@@ -421,11 +421,13 @@ function recentlyViewed(heading, skipId) {
 // Search products + collections. Used by search.html AND the header suggestions.
 function searchProducts(q) {
   const words = q.toLowerCase().split(/\s+/).filter(Boolean).map(w => w.replace(/s$/, ''));
-  const hits = text => words.every(w => text.toLowerCase().includes(w));
+  // Each word must match the START of a word, so "red" finds "Red Roses" but not "covered".
+  const safe = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); // treat symbols like "&" as plain text
+  const hits = text => words.every(w => new RegExp(`\\b${safe(w)}`).test(text.toLowerCase()));
   const pages = PAGES.filter(p => p.productCount && hits(`${p.title} ${p.file}`));
   const seen = new Set();
   const products = PRODUCTS.filter(p => {
-    const key = p.name + p.image; // the same bouquet is listed on many pages
+    const key = `${p.name}|${p.price}`; // the same bouquet is listed on many pages - show it once
     if (seen.has(key) || !hits(`${p.name} ${p.description} ${p.category.replace(/-/g, ' ')}`)) return false;
     seen.add(key);
     return true;
@@ -440,8 +442,12 @@ function matchesFilter(p, label, option) {
     return /above/i.test(option) ? p.price >= nums[0] : p.price >= nums[0] && p.price <= nums[1];
   }
   const text = `${p.name} ${p.description} ${p.category.replace(/-/g, ' ')}`.toLowerCase();
-  const words = /multi|mixed/i.test(option) ? ['mix', 'multi'] : [option.toLowerCase().replace(/(ies|s)$/, '')];
-  return words.some(w => text.includes(w));
+  // "Mixed" / "Multi-color" means a bouquet with many colours.
+  if (/multi|mixed/i.test(option)) return /\b(mixed|multi|seasonal|rainbow)\b/.test(text);
+  // Match whole words only, so "Red" does not match "covered" and "Lily" does not match "Lilac".
+  // The ending is optional, so "Daisy" also finds "daisies" and "Rose" finds "roses".
+  const stem = option.toLowerCase().replace(/(ies|y|s)$/, '');
+  return new RegExp(`\\b${stem}(s|es|ies|y)?\\b`).test(text);
 }
 
 // Pretend progress for practice orders, based on the delivery date.

@@ -270,3 +270,40 @@ EXERCISE
  12) Add a 4th card to the "actions" list in data/pages/help.json:
      { "icon": "fa-envelope", "title": "Email us", "text": "We reply within a day.",
        "href": "mailto:help@example.com" }
+
+
+12. UPDATE: EVERY PRODUCT HAS ITS OWN NAME AND PRICE
+----------------------------------------------------
+  Before: about 1,670 products were called "Luckylily Bouquet",
+  "Luminous Bouquet", "Picnic Tulips" or "Freespirit Bouquet", all with
+  the same price. A red rose photo could be called "Picnic Tulips".
+
+  Now: tools/name-products.js gave each one a name that fits its photo:
+    red roses           -> "Ruby Bouquet", "Scarlet Radiance Bouquet"
+    a green plant       -> "Evergreen Retreat Plant"
+    a food hamper       -> "Classic Gift Hamper"
+    funeral / sympathy  -> calm names, e.g. "Peaceful Grace Bouquet"
+
+  How did a script "see" the photos? tools/image-colours.json holds
+  numbers measured from each photo: how much of it is red, pink, green...
+  and whether the background is see-through (product cut-out) or not
+  (a styled food photo). Open the file: each line is one photo.
+  describePhoto() in name-products.js turns those numbers into
+  "bouquet / plant / gift" and the main colours.
+
+  Ideas to look up in the code:
+    hash()     turns text into a number. Same photo -> same number ->
+               same name on every page. (Many photos are copies with
+               different file names; samePicture() finds them.)
+    ??=        "set this only if it is still empty".
+    RegExp \b  "start of a word". The colour filter and search use it,
+               so "red" finds "Red Roses" but no longer "covered".
+
+  You can now change any name by hand in data/products.json. The script
+  only touches the 4 old placeholder names, so running it again is safe.
+
+EXERCISE
+ 13) Search for "pink" on search.html. Then open data/products.json,
+     rename one of the results, save, and refresh the search.
+ 14) On Roses.html tick Color -> Yellow. Which word in the product
+     description makes it match? (Hint: matchesFilter() in js/pages.js)
