@@ -373,7 +373,8 @@ const BLOCKS = {
   paragraph: b => `<p class="${b.lead ? 'lead text-center text-secondary mx-auto readable-narrow' : ''}">${esc(b.text)}</p>`,
   list: b => `<ul>${each(b.items, i => `<li class="mb-1">${esc(i)}</li>`)}</ul>`,
   image: b => `<img src="${href(b.src)}" alt="${esc(b.alt)}" class="content-img reveal" loading="lazy">`,
-  button: b => `<div class="text-center my-4"><a class="btn btn-dark btn-lg px-5" href="${href(b.href)}">${esc(b.text)}</a></div>`,
+  // "Shop Summer" style link under a product row: a pill with an arrow circle, thin lines either side
+  button: b => `<div class="section-cta"><a class="btn-cta" href="${href(b.href)}"><span>${esc(b.text)}</span><span class="btn-cta-arrow"><i class="fa-solid fa-arrow-right"></i></span></a></div>`,
   links: b => `<ul class="link-columns mb-4">${each(b.items, l => `<li><a href="${href(l.href)}" ${newTab(l.href)}>${esc(l.label)}</a></li>`)}</ul>`,
   linkCards: b => `<div class="link-cards mb-4">${each(b.groups, g => `
     <div class="card border-0 bg-body-tertiary reveal"><div class="card-body">
