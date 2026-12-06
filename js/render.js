@@ -141,9 +141,8 @@ function renderFooter(site) {
     </div>`;
   const n = f.newsletter;
   return `
-    <footer class="site-footer mt-5">
-      <div class="footer-main">
-      ${n ? `<div class="container pt-4 pt-lg-5">
+    <footer class="site-footer ${n ? 'has-newsletter' : ''} mt-5">
+      ${n ? `<div class="footer-nl"><div class="container">
         <div class="newsletter">
           <span class="newsletter-icon"><i class="fa-regular fa-envelope-open"></i></span>
           <div class="newsletter-copy">
@@ -156,7 +155,8 @@ function renderFooter(site) {
             <button class="btn">${esc(n.button)}<i class="fa-solid fa-paper-plane ms-2"></i></button>
           </form>
         </div>
-      </div>` : ''}
+      </div></div>` : ''}
+      <div class="footer-main">
       <div class="container py-4 py-lg-5">
         <div class="row g-4 g-lg-5">
           <div class="col-lg-4">
