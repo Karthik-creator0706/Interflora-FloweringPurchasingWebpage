@@ -131,7 +131,7 @@ function renderFooter(site) {
   // Each link group: a plain heading on desktops, a tap-to-open button on phones.
   const group = (g, i) => `
     <div class="col-lg-3 footer-group">
-      <h6 class="d-none d-lg-block">${esc(g.title)}</h6>
+      <h6 class="footer-heading d-none d-lg-block">${esc(g.title)}</h6>
       <button class="footer-toggle d-lg-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#footGroup${i}" aria-expanded="false">
         ${esc(g.title)} <i class="fa-solid fa-chevron-down"></i>
       </button>
@@ -156,28 +156,36 @@ function renderFooter(site) {
           </div>
         </div>
       </div></div>` : ''}
+      <div class="footer-main">
       <div class="container py-4 py-lg-5">
         <div class="row g-4 g-lg-5">
           <div class="col-lg-4">
             <a href="index.html" class="brand brand-footer">${esc(site.brand)}</a>
-            <p class="small mt-2 mb-3 text-white-50">${esc(site.tagline)}</p>
-            <a class="footer-phone" href="tel:${esc(f.contact.phone.replace(/\D/g, ''))}"><i class="fa-solid fa-phone me-2"></i>${esc(f.contact.phone)}</a>
-            <p class="small text-white-50 mb-3">${esc(f.contact.note)}</p>
-            <div class="social d-flex gap-2">
-              ${each(f.social, s => `<a href="${href(s.href)}" ${newTab(s.href)} aria-label="${esc(s.network)}"><i class="fa-brands fa-${esc(s.network)}"></i></a>`)}
+            <p class="footer-tagline">${esc(site.tagline)}</p>
+            <a class="footer-contact" href="tel:${esc(f.contact.phone.replace(/\D/g, ''))}">
+              <span class="footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <span>
+                <strong>${esc(f.contact.phone)}</strong>
+                <small>${esc(f.contact.note)}</small>
+              </span>
+            </a>
+            <div class="social">
+              ${each(f.social, s => `<a href="${href(s.href)}" ${newTab(s.href)} aria-label="${esc(s.network)}" title="${esc(s.network)}"><i class="fa-brands fa-${esc(s.network)}"></i></a>`)}
             </div>
           </div>
           <div class="col-lg-8"><div class="row g-0 g-lg-4">${each(f.groups, group)}</div></div>
         </div>
       </div>
+      <div class="footer-signature" aria-hidden="true">${esc(site.brand)}</div>
+      </div>
       <div class="footer-bottom">
-        <div class="container d-flex flex-column flex-md-row justify-content-between gap-1 py-3 small">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2 py-3 small">
           <span>${esc(f.copyright)}</span>
-          <span>${f.legal.map(esc).join(' &middot; ')}</span>
+          <ul class="footer-legal">${each(f.legal, l => `<li>${esc(l)}</li>`)}</ul>
         </div>
       </div>
     </footer>
-    <button class="btn btn-dark rounded-circle shadow back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>`;
+    <button class="btn back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>`;
 }
 
 // ---------- products ----------
