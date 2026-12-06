@@ -22,7 +22,10 @@ http.createServer((req, res) => {
   const file = path.join(ROOT, urlPath);
   if (!file.startsWith(ROOT)) { res.writeHead(403); return res.end('Forbidden'); }
   fs.readFile(file, (err, data) => {
-    if (err) { res.writeHead(404); return res.end('Not found: ' + urlPath); }
+    if (err) {   // like GitHub Pages: unknown address -> 404.html (it forwards old links to pages/)
+      res.writeHead(404, { 'Content-Type': 'text/html' });
+      return fs.createReadStream(path.join(ROOT, '404.html')).pipe(res);
+    }
     // no-store = always send the newest file, so your edits show up on refresh
     res.writeHead(200, { 'Content-Type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'Cache-Control': 'no-store' });
     res.end(data);

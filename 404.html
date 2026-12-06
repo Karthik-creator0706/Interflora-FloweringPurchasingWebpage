@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page moved | Interflora</title>
+    <script>
+      // GitHub Pages shows this file for any address that does not exist.
+      // Pages moved into the "pages/" folder, so an old link like /Cart.html is sent to /pages/Cart.html.
+      (function () {
+        var path = location.pathname;
+        var file = path.slice(path.lastIndexOf('/') + 1);
+        var folder = path.slice(0, path.lastIndexOf('/') + 1);
+        var isOldPage = /\.html$/i.test(file) && !/\/pages\/$/.test(folder) && !/^(index|404)\.html$/i.test(file);
+        if (isOldPage) location.replace(folder + 'pages/' + file + location.search + location.hash);   // anything else: show the message below
+      })();
+    </script>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 3rem;">
+    <p>This page has moved. <a href="index.html">Go to the home page</a>.</p>
+</body>
+</html>
