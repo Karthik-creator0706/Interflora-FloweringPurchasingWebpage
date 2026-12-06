@@ -414,21 +414,38 @@ const BLOCKS = {
         </div>`)}
     </div>`;
   },
+  // "Start Here": one joined search bar (where + when + button), quick date chips and a same-day countdown
   hero: b => `<section class="hero p-4 p-md-5 mb-4">
-    <h2 class="h3 mb-1 page-title">${esc(b.heading)}</h2>
-    <p class="text-secondary">${esc(b.text)}</p>
-    <form id="heroForm" class="row g-3 align-items-end" novalidate>
-      <div class="col-sm-6 col-md-5">
-        <label class="form-label" for="heroZip">${esc(b.zipLabel)}</label>
-        <input class="form-control form-control-lg" id="heroZip" name="zip" placeholder="${esc(b.zipPlaceholder)}" inputmode="numeric" pattern="[0-9]{5,6}" title="5 or 6 digits">
-        <div class="invalid-feedback">${t('zipError')}</div>
+    <div class="hero-head">
+      <div>
+        ${b.kicker ? `<span class="hero-kicker"><span class="hero-dot"></span>${esc(b.kicker)}</span>` : ''}
+        <h2 class="h3 mb-1 page-title">${esc(b.heading)}</h2>
+        <p class="text-secondary mb-0">${esc(b.text)}</p>
       </div>
-      <div class="col-sm-6 col-md-4">
-        <label class="form-label" for="heroDate">${esc(b.dateLabel)}</label>
-        <input class="form-control form-control-lg" id="heroDate" name="date" type="date">
+      ${b.cutoffText ? `<div class="hero-cutoff" id="heroCutoff"><i class="fa-regular fa-clock"></i><span></span></div>` : ''}
+    </div>
+    <form id="heroForm" class="hero-bar" novalidate>
+      <div class="hero-field">
+        <span class="hero-field-icon"><i class="fa-solid fa-location-dot"></i></span>
+        <div class="hero-field-body">
+          <label for="heroZip">${esc(b.zipLabel)}</label>
+          <input class="hero-input" id="heroZip" name="zip" placeholder="${esc(b.zipPlaceholder)}" inputmode="numeric" maxlength="6" autocomplete="postal-code" pattern="[0-9]{5,6}" title="5 or 6 digits">
+          <div class="invalid-feedback">${t('zipError')}</div>
+        </div>
       </div>
-      <div class="col-md-3"><button class="btn btn-dark btn-lg w-100">${esc(b.button.text)}</button></div>
+      <div class="hero-field">
+        <span class="hero-field-icon"><i class="fa-regular fa-calendar"></i></span>
+        <div class="hero-field-body">
+          <label for="heroDate">${esc(b.dateLabel)}</label>
+          <input class="hero-input" id="heroDate" name="date" type="date">
+        </div>
+      </div>
+      <button class="btn hero-btn">${esc(b.button.text)}<i class="fa-solid fa-arrow-right"></i></button>
     </form>
+    ${b.quickDates ? `<div class="hero-quick">
+      <span class="hero-quick-label">${esc(b.quickLabel)}</span>
+      ${each(b.quickDates, q => `<button type="button" class="hero-chip" data-days="${esc(String(q.days))}">${esc(q.text)}</button>`)}
+    </div>` : ''}
   </section>`
 };
 const renderBlock = b => (BLOCKS[b.type] ? BLOCKS[b.type](b) : '');

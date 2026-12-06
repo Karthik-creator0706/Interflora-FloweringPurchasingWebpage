@@ -57,11 +57,21 @@
     },
     {
       "type": "hero",
+      "kicker": "Same-day delivery available",
       "heading": "Start Here",
       "text": "Tell us where and when - we will show you what can be delivered.",
       "zipLabel": "Sending to",
       "zipPlaceholder": "Delivery Pin / Zip Code",
       "dateLabel": "Delivery Date",
+      "cutoffHour": 14,
+      "cutoffText": "Order within {time} for delivery today",
+      "cutoffPassedText": "Order now for delivery tomorrow",
+      "quickLabel": "Quick pick",
+      "quickDates": [
+        { "text": "Today", "days": 0 },
+        { "text": "Tomorrow", "days": 1 },
+        { "text": "This weekend", "days": "weekend" }
+      ],
       "button": {
         "text": "SHOP NOW",
         "href": "Shop All.html"

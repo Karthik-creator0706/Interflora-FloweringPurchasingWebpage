@@ -16,9 +16,46 @@ const Templates = {
     if (!form) return;
     const hero = page.blocks.find(b => b.type === 'hero');
     const saved = Store.delivery();
+    const today = localISO(new Date());
     form.zip.value = saved.zip || '';
-    form.date.value = saved.date || '';
-    form.date.min = todayISO();
+    form.date.min = today;
+    // An old saved date in the past is no use: start on the first day we can still deliver.
+    const firstDay = () => localISO(addDays(new Date(), pastCutoff(hero) ? 1 : 0));
+    form.date.value = saved.date && saved.date >= today ? saved.date : firstDay();
+
+    // Only digits in the pin / zip box
+    form.zip.addEventListener('input', () => { form.zip.value = form.zip.value.replace(/\D/g, '').slice(0, 6); });
+
+    // Quick pick chips (Today / Tomorrow / This weekend) fill the date; the matching chip lights up.
+    const chips = [...document.querySelectorAll('.hero-chip')];
+    const chipDate = days => {
+      if (days !== 'weekend') return localISO(addDays(new Date(), Number(days)));
+      // first Saturday or Sunday we can still deliver on
+      let d = new Date(firstDay() + 'T00:00');
+      while (d.getDay() !== 6 && d.getDay() !== 0) d = addDays(d, 1);
+      return localISO(d);
+    };
+    const markChip = () => chips.forEach(c => c.classList.toggle('active', chipDate(c.dataset.days) === form.date.value));
+    chips.forEach(c => c.addEventListener('click', () => { form.date.value = chipDate(c.dataset.days); markChip(); }));
+    form.date.addEventListener('change', markChip);
+    markChip();
+
+    // Same-day countdown, updated every 30 seconds
+    const cutoff = document.querySelector('#heroCutoff span');
+    if (cutoff) {
+      const tick = () => {
+        const end = new Date(); end.setHours(hero.cutoffHour, 0, 0, 0);
+        const mins = Math.ceil((end - new Date()) / 60000);
+        const todayChip = chips.find(c => c.dataset.days === '0');
+        if (todayChip) todayChip.disabled = mins <= 0;
+        if (mins <= 0) { cutoff.textContent = hero.cutoffPassedText; return; }
+        const time = (mins >= 60 ? `${Math.floor(mins / 60)}h ` : '') + `${mins % 60}m`;
+        cutoff.innerHTML = esc(hero.cutoffText).replace('{time}', `<strong>${time}</strong>`);
+      };
+      tick();
+      setInterval(tick, 30000);
+    }
+
     onValidSubmit(form, () => {
       Store.setDelivery({ zip: form.zip.value, date: form.date.value });
       location.href = encodeURI(hero.button.href);
@@ -341,6 +378,10 @@ const Templates = {
 // =====================================================================
 
 const todayISO = () => new Date().toISOString().slice(0, 10);
+// yyyy-mm-dd in the shopper's own time zone (toISOString uses UTC, which can be a day off)
+const localISO = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const pastCutoff = hero => hero.cutoffHour != null && new Date().getHours() >= hero.cutoffHour;
 
 // Run `fn` only when every field of the form is valid; otherwise show Bootstrap's red messages.
 function onValidSubmit(form, fn) {
