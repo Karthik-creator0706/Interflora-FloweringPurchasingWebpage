@@ -211,6 +211,19 @@ a, .btn-link { transition: color .15s; }
 .price del { color: #999; font-weight: 400; margin-right: .35rem; }
 .btn-add.added { animation: pop .3s var(--ease); }
 
+/* Quick view popup: round close button that always sits on top (the grid row used to cover the old X) */
+#quickView .modal-content { position: relative; border: 0; border-radius: 1.25rem; overflow: hidden; }
+.qv-close {
+  position: absolute; top: .85rem; right: .85rem; z-index: 5; width: 2.5rem; height: 2.5rem; padding: 0;
+  display: flex; align-items: center; justify-content: center; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, .95); color: var(--brand-dark); font-size: 1.1rem;
+  box-shadow: 0 .25rem .8rem rgba(0, 0, 0, .15); transition: background .2s, color .2s, transform .25s var(--ease);
+}
+.qv-close:hover, .qv-close:focus-visible { background: var(--brand-logo); color: #fff; transform: rotate(90deg); }
+.qv-close:focus-visible { outline: 2px solid var(--brand-logo-2); outline-offset: 2px; }
+@media (min-width: 768px) { #quickView .row > :last-child { padding-right: 3.25rem; } }   /* long names stay clear of the X */
+@media (max-width: 575.98px) { #quickView .modal-content { border-radius: 0; } }
+
 /* product page photo zoom */
 .zoom { overflow: hidden; background: var(--brand-cream); cursor: zoom-in; }
 .zoom img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: transform .3s var(--ease); display: block; }

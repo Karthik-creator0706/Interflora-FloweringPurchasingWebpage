@@ -118,8 +118,8 @@ function openQuickView(id) {
   const p = PRODUCTS_BY_ID[id];
   const body = document.getElementById('quickViewBody');
   body.innerHTML = `
-    <div class="modal-header border-0 pb-0"><button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button></div>
-    <div class="modal-body pt-0"><div class="row g-4">
+    <button type="button" class="qv-close" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-body p-3 p-md-4"><div class="row g-4">
       <div class="col-md-6"><img src="${href(p.image)}" alt="${esc(p.name)}" class="img-fluid rounded-4 w-100 object-fit-cover" style="aspect-ratio: 1/1"></div>
       <div class="col-md-6">${productBuyBox(p, 'qv', false)}</div>
     </div></div>`;
