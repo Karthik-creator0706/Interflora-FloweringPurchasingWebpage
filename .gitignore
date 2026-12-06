@@ -1,0 +1,11 @@
+# Never upload these
+.env
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# AI assistant files
+CLAUDE.md
+.claude/

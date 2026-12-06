@@ -11,10 +11,18 @@ function esc(value) {
   return String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-// href() turns a file name like "All Flowers.html" into a safe link ("All%20Flowers.html").
+// All shop pages live in the "pages/" folder; only index.html stays in the main folder.
+// pagePath("All Flowers.html") -> "pages/All Flowers.html". Every page has <base href="../">,
+// so links, images and data always start from the main folder.
+function pagePath(link) {
+  if (!link || /^(https?:|tel:|mailto:|#|pages\/|index\.html)/.test(link)) return link;
+  return /\.html([?#]|$)/.test(link) ? `pages/${link}` : link;
+}
+
+// href() turns a file name like "All Flowers.html" into a safe link ("pages/All%20Flowers.html").
 function href(link) {
   if (!link) return '#';
-  return esc(/^(https?:|tel:|mailto:)/.test(link) ? link : encodeURI(link));
+  return esc(/^(https?:|tel:|mailto:)/.test(link) ? link : encodeURI(pagePath(link)));
 }
 const isExternal = link => /^https?:/.test(link || '');
 const newTab = link => (isExternal(link) ? 'target="_blank" rel="noopener"' : '');
@@ -26,7 +34,7 @@ const money = amount => SITE.currency + Number(amount).toLocaleString('en-IN');
 const percentOff = p => (p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0);
 
 // Link to a product's own page.
-const productUrl = id => `ProductDetails.html?id=${encodeURIComponent(id)}`;
+const productUrl = id => `pages/ProductDetails.html?id=${encodeURIComponent(id)}`;
 
 // t('cartTitle') -> "Your Cart". All words shown on screen live in data/site.json "text".
 // Words in {curly} are filled in: t('seeAllResults', { count: 5 }) -> "See all 5 results".
@@ -69,7 +77,7 @@ function renderHeader(site) {
     // Search: a rounded search bar on desktops (press "/" to jump into it), just the icon on phones.
     if (l.href === 'search.html') {
       return `
-        <form class="header-search d-none d-lg-flex" role="search" action="search.html" autocomplete="off">
+        <form class="header-search d-none d-lg-flex" role="search" action="pages/search.html" autocomplete="off">
           <i class="fa-solid fa-magnifying-glass"></i>
           <input type="search" name="q" id="headerSearch" placeholder="${t('searchPlaceholder')}" aria-label="${esc(l.label)}">
           <kbd title="Press / to search">/</kbd>

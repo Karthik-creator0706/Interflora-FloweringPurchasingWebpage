@@ -75,7 +75,7 @@ function drawCartDrawer() {
     <div class="flex-grow-1 overflow-auto">${cartLines(summary, true)}</div>
     <div class="border-top p-3 bg-body-tertiary">
       ${cartTotals(summary)}
-      <a class="btn btn-dark btn-lg w-100 mt-3" href="Cart.html">${t('goToCart')}</a>
+      <a class="btn btn-dark btn-lg w-100 mt-3" href="pages/Cart.html">${t('goToCart')}</a>
     </div>` : emptyState({ icon: 'fa-bag-shopping', title: t('cartEmpty'), cls: 'my-auto mx-3',
       buttons: `<button class="btn btn-dark" data-bs-dismiss="offcanvas">${t('continueShopping')}</button>` });
 }
@@ -148,7 +148,7 @@ const CLICKS = {
   },
   '[data-quick]': btn => openQuickView(btn.dataset.quick),
   '[data-share]': async btn => {
-    const url = new URL(btn.dataset.share, location.href).href;
+    const url = new URL(btn.dataset.share, document.baseURI).href;
     if (navigator.share) navigator.share({ title: btn.dataset.name, url }).catch(() => {});
     else { await navigator.clipboard?.writeText(url); showToast(SITE.text.linkCopied); }
   },
@@ -194,7 +194,7 @@ function setupLiveSearch() {
         <a class="list-group-item list-group-item-action d-flex align-items-center gap-2" href="${esc(productUrl(p.id))}">
           <img src="${href(p.image)}" alt="" width="40" height="40" class="rounded object-fit-cover">
           <span class="flex-grow-1 text-truncate">${esc(p.name)}</span><small class="price">${money(p.price)}</small>
-        </a>`) + `<a class="list-group-item list-group-item-action small text-center" href="search.html?q=${encodeURIComponent(q)}">${t('seeAllResults', { count: products.length })}</a>`
+        </a>`) + `<a class="list-group-item list-group-item-action small text-center" href="pages/search.html?q=${encodeURIComponent(q)}">${t('seeAllResults', { count: products.length })}</a>`
         : `<div class="list-group-item small text-secondary">${t('noMatches')} "${esc(q)}"</div>`;
       box.classList.remove('d-none');
     }, 200);

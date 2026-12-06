@@ -58,7 +58,7 @@ const Templates = {
 
     onValidSubmit(form, () => {
       Store.setDelivery({ zip: form.zip.value, date: form.date.value });
-      location.href = encodeURI(hero.button.href);
+      location.href = encodeURI(pagePath(hero.button.href));
     });
   },
 
@@ -178,7 +178,7 @@ const Templates = {
     const p = PRODUCTS_BY_ID[new URLSearchParams(location.search).get('id')];
     if (!p) {
       main.innerHTML = emptyState({ icon: 'fa-magnifying-glass', title: esc(page.notFound), cls: 'my-4',
-        buttons: `<a class="btn btn-dark" href="Shop%20All.html">${t('shopAll')}</a>` });
+        buttons: `<a class="btn btn-dark" href="pages/Shop%20All.html">${t('shopAll')}</a>` });
       return;
     }
     document.title = `${p.name} | ${SITE.brand}`;
@@ -290,7 +290,7 @@ const Templates = {
       if (Store.findUser(email)) return showError(page.emailTaken);
       Store.addUser({ firstName: form.firstName.value.trim(), lastName: form.lastName.value.trim(), email, password: form.password.value });
       showToast(page.created);
-      setTimeout(() => { location.href = encodeURI(page.signinLink.href); }, 1200);
+      setTimeout(() => { location.href = encodeURI(pagePath(page.signinLink.href)); }, 1200);
     });
   },
 
@@ -299,7 +299,7 @@ const Templates = {
     const q = new URLSearchParams(location.search).get('q') || '';
     main.innerHTML = `
       ${pageTitle(page.heading, 'mb-3')}
-      <form class="input-group input-group-lg mb-4" action="search.html">
+      <form class="input-group input-group-lg mb-4" action="pages/search.html">
         <input class="form-control" type="search" name="q" value="${esc(q)}" placeholder="${esc(page.placeholder)}" autofocus>
         <button class="btn btn-dark" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
       </form>
@@ -529,7 +529,7 @@ function setupBuyBox(root, p, prefix) {
   }));
   root.querySelectorAll('[data-buy]').forEach(btn => btn.addEventListener('click', () => {
     Store.addToCart(p.id, qty(), size().label, size().extra);
-    if (btn.dataset.buy === 'now') { location.href = 'Cart.html'; return; }
+    if (btn.dataset.buy === 'now') { location.href = 'pages/Cart.html'; return; }
     flashAdded(btn);
     showToast(`${p.name} ${SITE.text.addedToCart}`, 'Cart.html');
   }));
@@ -638,7 +638,7 @@ function setupCheckout(c, summary) {
         <i class="fa-solid fa-circle-check text-success display-4 pop"></i>
         <p class="mt-3">${esc(c.success)}</p>
         <p class="fs-3 fw-bold">${esc(order.id)}</p>
-        <a class="btn btn-outline-dark" href="Track%20Your%20Order.html">${t('trackOrder')}</a>
+        <a class="btn btn-outline-dark" href="pages/Track%20Your%20Order.html">${t('trackOrder')}</a>
       </div>`;
     form.querySelector('.modal-footer').remove();
     document.getElementById('checkoutModal').addEventListener('hidden.bs.modal', () => location.reload());
