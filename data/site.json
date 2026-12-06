@@ -840,6 +840,7 @@
     "view": "View",
     "added": "Added",
     "addToCart": "Add To Cart",
+    "save": "Save {amount}",
     "buyNow": "Buy Now",
     "addedToCart": "added to cart",
     "wishAdded": "Saved to your wishlist",

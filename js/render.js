@@ -199,13 +199,17 @@ function productCard(p) {
             <button class="btn" data-share="${esc(url)}" data-name="${esc(p.name)}" aria-label="${t('share')}" title="${t('share')}"><i class="fa-solid fa-share-nodes"></i></button>
           </div>
         </div>
-        <div class="card-body px-1 pb-2">
+        <div class="card-body px-1 pt-3 pb-2">
           <h3 class="card-title"><a href="${esc(url)}">${esc(p.name)}</a></h3>
-          <p class="small text-secondary mb-1 text-truncate">${esc(p.description)}</p>
-          <div class="price">${priceTag(p)}</div>
+          <p class="card-desc text-truncate">${esc(p.description)}</p>
         </div>
-        <div class="px-1 pb-2 mt-auto">
-          <button class="btn btn-dark btn-sm w-100 btn-add" data-add="${esc(p.id)}"><i class="fa-solid fa-bag-shopping me-1"></i> ${t('addToCart')}</button>
+        <div class="card-foot px-1 pb-1 mt-auto">
+          <div class="card-price">
+            <span class="price-now">${money(p.price)}</span>
+            ${p.oldPrice ? `<del>${money(p.oldPrice)}</del>` : ''}
+            ${p.oldPrice > p.price ? `<span class="price-save">${t('save', { amount: money(p.oldPrice - p.price) })}</span>` : ''}
+          </div>
+          <button class="btn btn-add w-100" data-add="${esc(p.id)}"><span class="btn-add-icon"><i class="fa-solid fa-bag-shopping"></i></span><span>${t('addToCart')}</span></button>
         </div>
       </div>
     </div>`;

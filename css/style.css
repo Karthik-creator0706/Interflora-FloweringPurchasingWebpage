@@ -151,7 +151,47 @@ a, .btn-link { transition: color .15s; }
 .product-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: transform .4s var(--ease); }
 .product-card:hover img { transform: scale(1.06); }
 .product-card .badge-off { position: absolute; top: .5rem; left: .5rem; }
-.product-card .card-title { font-size: 1rem; margin-bottom: .15rem; }
+.product-card .card-title { font-size: 1.02rem; font-weight: 600; margin-bottom: .2rem; line-height: 1.3; }
+.product-card .card-title a { color: var(--brand-dark); text-decoration: none; transition: color .2s; }
+.product-card .card-title a:hover { color: var(--brand-logo); }
+.product-card .card-desc { margin: 0; font-size: .85rem; color: #8a7d78; }
+
+/* price line: big current price, crossed-out old price, small "Save" pill */
+.card-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .5rem; margin-bottom: .75rem; }
+.price-now { font-size: 1.2rem; font-weight: 700; color: var(--brand-logo); letter-spacing: -.01em; }
+.card-price del { font-size: .85rem; color: #a9a09c; }
+.price-save {
+  margin-left: auto; padding: .15rem .55rem; border-radius: 2rem; align-self: center;
+  background: #e9f6ee; color: #1e7b45; font-size: .72rem; font-weight: 600; white-space: nowrap;
+}
+
+/* Add To Cart: soft cream pill that fills with wine colour on hover */
+.product-card .btn-add {
+  position: relative; display: flex; align-items: center; justify-content: center; gap: .6rem; overflow: hidden;
+  padding: .3rem .3rem .3rem .3rem; border: 1px solid #eadcd5; border-radius: 2rem;
+  background: var(--brand-cream); color: var(--brand-logo); font-weight: 600; font-size: .9rem; letter-spacing: .02em;
+  transition: color .25s, border-color .25s, box-shadow .25s;
+}
+.product-card .btn-add::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit;
+  background: linear-gradient(120deg, var(--brand-logo), var(--brand-logo-2));
+  transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease);
+}
+.product-card .btn-add > * { position: relative; z-index: 1; }
+.btn-add-icon {
+  width: 2rem; height: 2rem; flex-shrink: 0; margin-right: auto; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: #fff; color: var(--brand-logo); font-size: .85rem; box-shadow: 0 .15rem .4rem rgba(123, 30, 58, .12);
+  transition: transform .35s var(--ease);
+}
+.product-card .btn-add > span:last-child { margin-right: auto; padding-right: 2rem; }
+.product-card .btn-add:hover, .product-card .btn-add:focus-visible { color: #fff; border-color: transparent; box-shadow: 0 .5rem 1rem rgba(123, 30, 58, .25); }
+.product-card .btn-add:hover::before, .product-card .btn-add:focus-visible::before { transform: scaleX(1); }
+.product-card .btn-add:hover .btn-add-icon { transform: rotate(-12deg) scale(1.08); }
+.product-card .btn-add:active { transform: scale(.98); }
+/* after adding: solid green with a tick for 1.5 seconds */
+.product-card .btn-add.added { color: #fff; border-color: transparent; background: #1e7b45; }
+.product-card .btn-add.added::before { transform: scaleX(0); }
+.product-card .btn-add.added .btn-add-icon { color: #1e7b45; }
 
 /* round action buttons on the photo: heart / quick view / share */
 .card-actions { position: absolute; top: .5rem; right: .5rem; display: flex; flex-direction: column; gap: .4rem; }
@@ -534,7 +574,11 @@ a, .btn-link { transition: color .15s; }
   .brand { letter-spacing: .15em; }
   .announcement { font-size: .8rem; }
   .product-card .card-title { font-size: .9rem; }
-  .product-card .btn-add { font-size: .8rem; padding: .3rem .25rem; }
+  .product-card .btn-add { font-size: .8rem; gap: .35rem; padding: .22rem; }
+  .btn-add-icon { width: 1.7rem; height: 1.7rem; font-size: .75rem; }
+  .product-card .btn-add > span:last-child { padding-right: 1.7rem; }
+  .price-now { font-size: 1.05rem; }
+  .price-save { display: none; }   /* phones: the % OFF badge on the photo already shows the saving */
   .card-actions .btn { width: 2rem; height: 2rem; font-size: .85rem; }
   .cart-line { grid-template-columns: 64px 1fr; }
   .cart-line .text-end { grid-column: 2; text-align: left !important; display: flex; justify-content: space-between; align-items: center; }

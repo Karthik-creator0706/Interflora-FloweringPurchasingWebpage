@@ -105,7 +105,9 @@ function showToast(message, link) {
 // Turn an "Add To Cart" button into "Added ✓" for a moment.
 function flashAdded(btn) {
   if (btn.dataset.label === undefined) btn.dataset.label = btn.innerHTML;
-  btn.innerHTML = `<i class="fa-solid fa-check me-1"></i> ${t('added')}`;
+  btn.innerHTML = btn.querySelector('.btn-add-icon')
+    ? `<span class="btn-add-icon"><i class="fa-solid fa-check"></i></span><span>${t('added')}</span>`   // product card button
+    : `<i class="fa-solid fa-check me-1"></i> ${t('added')}`;
   btn.classList.add('btn-success', 'added');
   clearTimeout(btn._timer);
   btn._timer = setTimeout(() => { btn.innerHTML = btn.dataset.label; btn.classList.remove('btn-success', 'added'); }, 1500);
