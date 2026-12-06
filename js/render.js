@@ -504,7 +504,9 @@ function formField(f, value = '', inRow = false) {
     `class="form-control" id="f_${esc(f.name)}" name="${esc(f.name)}"`,
     f.autocomplete && `autocomplete="${esc(f.autocomplete)}"`,
     f.required && 'required',
-    f.pattern && `pattern="${esc(f.pattern)}"`
+    f.pattern && `pattern="${esc(f.pattern)}"`,
+    f.maxlength && `maxlength="${esc(f.maxlength)}"`,
+    f.placeholder && `placeholder="${esc(f.placeholder)}"`
   ].filter(Boolean).join(' ');
   const input = f.type === 'textarea'
     ? `<textarea ${attrs} rows="2">${esc(value)}</textarea>`
@@ -514,7 +516,7 @@ function formField(f, value = '', inRow = false) {
   const field = f.type === 'password'
     ? `<div class="input-group has-validation">${input}<button class="btn btn-outline-secondary" type="button" data-toggle-password="f_${esc(f.name)}" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>${feedback}</div>`
     : input + feedback;
-  return `<div class="mb-3${inRow ? ` col-12${f.half ? ' col-sm-6' : ''}` : ''}">
+  return `<div class="mb-3${inRow ? (f.half ? ' col-6' : ' col-12') : ''}">
     <label class="form-label" for="f_${esc(f.name)}">${esc(f.label)}</label>
     ${field}
     ${f.help ? `<div class="form-text">${esc(f.help)}</div>` : ''}

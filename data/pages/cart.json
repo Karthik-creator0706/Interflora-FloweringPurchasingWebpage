@@ -9,17 +9,43 @@
   "wishlistHeading": "Your Wishlist",
   "wishlistEmpty": "No favourites yet - tap the heart on any product to save it here.",
   "checkout": {
-    "heading": "Checkout",
+    "heading": "Secure Checkout",
+    "subheading": "A few details and your flowers are on their way.",
+    "progressText": "{done} of {total} details done",
+    "sections": [
+      { "title": "Who are the flowers for?", "icon": "fa-user", "fields": ["name", "lastName"] },
+      { "title": "Where should we deliver?", "icon": "fa-location-dot", "fields": ["address", "zip", "phone"] },
+      { "title": "When should they arrive?", "icon": "fa-calendar-days", "fields": ["date"] },
+      { "title": "Add a gift message", "icon": "fa-envelope-open-text", "fields": ["message"] }
+    ],
     "fields": [
       { "name": "name", "label": "Recipient first name", "type": "text", "required": true, "half": true, "autocomplete": "given-name" },
       { "name": "lastName", "label": "Recipient last name", "type": "text", "required": true, "half": true, "autocomplete": "family-name" },
-      { "name": "address", "label": "Delivery address", "type": "textarea", "required": true, "autocomplete": "street-address" },
-      { "name": "phone", "label": "Phone number", "type": "tel", "required": true, "pattern": "[0-9 ]{8,15}", "half": true, "autocomplete": "tel" },
+      { "name": "address", "label": "Delivery address", "type": "textarea", "required": true, "autocomplete": "street-address", "placeholder": "House no., street, area, city" },
       { "name": "zip", "label": "Pin / Zip code", "type": "text", "required": true, "pattern": "[0-9]{5,6}", "half": true, "autocomplete": "postal-code" },
+      { "name": "phone", "label": "Recipient phone", "type": "tel", "required": true, "pattern": "[0-9 ]{8,15}", "half": true, "autocomplete": "tel" },
       { "name": "date", "label": "Delivery date", "type": "date", "required": true },
-      { "name": "message", "label": "Gift message (optional)", "type": "textarea", "required": false }
+      { "name": "message", "label": "Your message (optional)", "type": "textarea", "required": false, "maxlength": 200, "placeholder": "Write a few words for the card..." }
+    ],
+    "sameDayCutoffHour": 14,
+    "dateLabels": { "today": "Today", "tomorrow": "Tomorrow", "closed": "Closed", "other": "Pick another date" },
+    "messageIdeas": ["Happy Birthday! Wishing you a wonderful year.", "Thinking of you today and always.", "Congratulations on your big news!", "Thank you for everything.", "With all my love."],
+    "summaryToggle": "Show order summary",
+    "trust": [
+      { "icon": "fa-lock", "text": "Secure checkout" },
+      { "icon": "fa-seedling", "text": "Hand-arranged fresh by local florists" },
+      { "icon": "fa-truck-fast", "text": "Same-day delivery before 2 PM" }
     ],
     "button": "Place Order",
-    "success": "Thank you! Your order has been placed. Save this order number to track it:"
+    "success": {
+      "title": "Order placed!",
+      "text": "Thank you! We have started preparing your flowers.",
+      "numberLabel": "Your order number",
+      "copy": "Copy",
+      "copied": "Copied",
+      "deliveryTo": "Delivering to {name} on {date}",
+      "track": "Track Your Order",
+      "continue": "Continue Shopping"
+    }
   }
 }

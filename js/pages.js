@@ -224,7 +224,7 @@ const Templates = {
 
         <h2 class="section-title" id="wishlist">${esc(page.wishlistHeading)}</h2>
         ${wished.length ? productGrid(wished) : `<p class="text-center text-secondary">${esc(page.wishlistEmpty)}</p>`}
-        ${checkoutModal(page.checkout)}`;
+        ${checkoutModal(page.checkout, summary)}`;
 
       if (summary.lines.length) setupCheckout(page.checkout, summary);
       revealOnScroll();
@@ -602,18 +602,75 @@ function showError(message) {
   box.classList.remove('shake'); void box.offsetWidth; box.classList.add('shake'); // restart the animation
 }
 
-function checkoutModal(c) {
+// ---------- Checkout popup ----------
+// Left: the form in numbered sections (from data/pages/cart.json "sections").
+// Right: the order summary with the Place Order button. On phones the summary folds up at the top.
+function checkoutModal(c, summary) {
   const saved = Store.delivery();
   const user = Store.currentUser();
-  const prefill = { zip: saved.zip, date: saved.date, name: user?.firstName, lastName: user?.lastName };
+  const prefill = { zip: saved.zip, name: user?.firstName, lastName: user?.lastName };
+  const fieldsByName = Object.fromEntries(c.fields.map(f => [f.name, f]));
+  const count = summary.lines.reduce((n, l) => n + l.qty, 0);
+  const placeBtn = extra => `<button class="btn co-place ${extra}"><span>${esc(c.button)}</span><span class="co-place-total">${money(summary.total)}</span></button>`;
+
+  const sectionBody = sec => {
+    if (sec.fields.includes('date')) return `
+      <div class="co-dates" id="coDates" role="radiogroup" aria-label="${esc(sec.title)}"></div>
+      <div class="co-other-date">
+        <label class="form-label small mb-1" for="f_date">${esc(c.dateLabels.other)}</label>
+        <input type="date" class="form-control" id="f_date" name="date" required>
+        <div class="invalid-feedback">${t('fillIn')} ${esc(fieldsByName.date.label.toLowerCase())}.</div>
+      </div>`;
+    if (sec.fields.includes('message')) return `
+      <div class="co-ideas">${each(c.messageIdeas, m => `<button type="button" class="co-idea" data-idea="${esc(m)}">${esc(m)}</button>`)}</div>
+      ${formField(fieldsByName.message)}
+      <div class="co-count" id="coCount">0 / ${fieldsByName.message.maxlength}</div>`;
+    return `<div class="row gx-3">${each(sec.fields, n => formField(fieldsByName[n], prefill[n] || '', true))}</div>`;
+  };
+
   return `
     <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
-      <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-sm-down"><div class="modal-content">
+      <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-md-down co-dialog"><div class="modal-content">
         <form novalidate id="checkoutForm" class="checkout-form">
-          <div class="modal-header"><h2 class="modal-title h5" id="checkoutTitle">${esc(c.heading)}</h2>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
-          <div class="modal-body"><div class="row gx-3">${each(c.fields, f => formField(f, prefill[f.name] || '', true))}</div></div>
-          <div class="modal-footer"><button class="btn btn-dark btn-lg w-100">${esc(c.button)}</button></div>
+          <div class="modal-header co-header">
+            <div class="co-head-text">
+              <h2 class="modal-title" id="checkoutTitle"><i class="fa-solid fa-lock"></i>${esc(c.heading)}</h2>
+              <p class="mb-0">${esc(c.subheading)}</p>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div class="co-progress" aria-hidden="true"><span id="coBar"></span></div>
+          </div>
+          <div class="modal-body p-0">
+            <div class="co-grid">
+              <aside class="co-side">
+                <button class="co-toggle d-lg-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#coSummary" aria-expanded="false">
+                  <span><i class="fa-solid fa-bag-shopping"></i>${esc(c.summaryToggle)} (${count})</span>
+                  <span class="fw-bold">${money(summary.total)} <i class="fa-solid fa-chevron-down co-chev"></i></span>
+                </button>
+                <div class="collapse co-summary" id="coSummary">
+                  <h3 class="co-side-title d-none d-lg-block">${t('orderSummary')} <span>${count} ${t('items')}</span></h3>
+                  <ul class="co-items">${each(summary.lines, l => `
+                    <li>
+                      <span class="co-thumb"><img src="${href(l.product.image)}" alt=""><b>${l.qty}</b></span>
+                      <span class="min-w-0"><span class="co-item-name">${esc(l.product.name)}</span><small>${esc(l.size)}</small></span>
+                      <span class="co-item-price">${money(l.unit * l.qty)}</span>
+                    </li>`)}</ul>
+                  <div class="co-totals">${cartTotals(summary)}</div>
+                </div>
+                ${placeBtn('d-none d-lg-flex')}
+                <p class="co-status small mb-0" id="coStatus"></p>
+                <ul class="co-trust">${each(c.trust, x => `<li><i class="fa-solid ${esc(x.icon)}"></i>${esc(x.text)}</li>`)}</ul>
+              </aside>
+              <div class="co-main">
+                ${each(c.sections, (sec, i) => `
+                  <section class="co-section" data-section="${i}">
+                    <h3 class="co-section-title"><span class="co-num">${i + 1}</span><i class="fa-solid ${esc(sec.icon)}"></i>${esc(sec.title)}</h3>
+                    ${sectionBody(sec)}
+                  </section>`)}
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer co-footer d-lg-none">${placeBtn('w-100')}</div>
         </form>
       </div></div>
     </div>`;
@@ -621,7 +678,62 @@ function checkoutModal(c) {
 
 function setupCheckout(c, summary) {
   const form = document.getElementById('checkoutForm');
-  form.date.min = todayISO();
+  const dateInput = form.date;
+  const today = new Date();
+  dateInput.min = localISO(today);
+
+  // Quick date cards: today (until the same-day cut-off), then the next days.
+  const closedToday = c.sameDayCutoffHour != null && today.getHours() >= c.sameDayCutoffHour;
+  const dayName = (d, i) => (i === 0 ? c.dateLabels.today : i === 1 ? c.dateLabels.tomorrow : d.toLocaleDateString('en-IN', { weekday: 'short' }));
+  document.getElementById('coDates').innerHTML = each([0, 1, 2, 3, 4], i => {
+    const d = addDays(today, i);
+    const off = i === 0 && closedToday;
+    return `<button type="button" class="co-date" role="radio" aria-checked="false" data-date="${localISO(d)}" ${off ? 'disabled' : ''}>
+      <span class="co-date-day">${esc(dayName(d, i))}</span>
+      <span class="co-date-num">${d.getDate()}</span>
+      <span class="co-date-month">${off ? esc(c.dateLabels.closed) : d.toLocaleDateString('en-IN', { month: 'short' })}</span>
+    </button>`;
+  });
+  const dateCards = [...form.querySelectorAll('.co-date')];
+  const markDate = () => dateCards.forEach(b => {
+    const on = b.dataset.date === dateInput.value;
+    b.classList.toggle('active', on); b.setAttribute('aria-checked', on);
+  });
+  dateCards.forEach(b => b.addEventListener('click', () => { dateInput.value = b.dataset.date; markDate(); update(); }));
+  dateInput.addEventListener('change', markDate);
+  const savedDate = Store.delivery().date;
+  dateInput.value = savedDate && savedDate >= dateInput.min ? savedDate : (dateCards.find(b => !b.disabled)?.dataset.date || '');
+  markDate();
+
+  // Gift message: one-tap ideas + a live character count.
+  const msg = form.message, counter = document.getElementById('coCount');
+  const countMsg = () => { counter.textContent = `${msg.value.length} / ${msg.maxLength}`; };
+  form.querySelectorAll('[data-idea]').forEach(b => b.addEventListener('click', () => {
+    msg.value = b.dataset.idea; countMsg(); msg.focus();
+    form.querySelectorAll('[data-idea]').forEach(x => x.classList.toggle('active', x === b));
+  }));
+  msg.addEventListener('input', countMsg);
+
+  // Progress bar in the header + a tick on each finished section.
+  const required = [...form.querySelectorAll('[required]')];
+  const bar = document.getElementById('coBar'), status = document.getElementById('coStatus');
+  function update() {
+    const done = required.filter(el => el.checkValidity()).length;
+    bar.style.width = `${(done / required.length) * 100}%`;
+    status.textContent = c.progressText.replace('{done}', done).replace('{total}', required.length);
+    form.querySelectorAll('.co-section').forEach(sec => {
+      const need = [...sec.querySelectorAll('[required]')];
+      sec.classList.toggle('done', need.length > 0 && need.every(el => el.checkValidity()));
+    });
+  }
+  form.addEventListener('input', update);
+  update();
+
+  // On a failed submit, scroll to the first field that still needs filling in.
+  form.addEventListener('submit', () => {
+    if (!form.checkValidity()) form.querySelector(':invalid')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
   onValidSubmit(form, () => {
     const order = {
       id: 'IF' + String(Date.now()).slice(-7),
@@ -633,14 +745,31 @@ function setupCheckout(c, summary) {
     };
     Store.addOrder(order);
     Store.clearCart();
-    form.querySelector('.modal-body').innerHTML = `
-      <div class="text-center py-3 fade-in">
-        <i class="fa-solid fa-circle-check text-success display-4 pop"></i>
-        <p class="mt-3">${esc(c.success)}</p>
-        <p class="fs-3 fw-bold">${esc(order.id)}</p>
-        <a class="btn btn-outline-dark" href="pages/Track%20Your%20Order.html">${t('trackOrder')}</a>
+    const s = c.success;
+    const when = new Date(`${order.date}T00:00`).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
+    form.closest('.modal-dialog').classList.add('co-done');
+    form.innerHTML = `
+      <button type="button" class="btn-close co-done-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="co-success">
+        <div class="co-check"><i class="fa-solid fa-check"></i></div>
+        <h2 class="co-success-title">${esc(s.title)}</h2>
+        <p class="text-secondary mb-4">${esc(s.text)}</p>
+        <div class="co-ticket">
+          <span class="co-ticket-label">${esc(s.numberLabel)}</span>
+          <span class="co-ticket-row"><strong id="coOrderId">${esc(order.id)}</strong>
+            <button type="button" class="btn btn-sm co-copy" id="coCopy"><i class="fa-regular fa-copy"></i> ${esc(s.copy)}</button></span>
+          <span class="co-ticket-meta"><i class="fa-solid fa-truck"></i>${esc(s.deliveryTo.replace('{name}', `${order.name} ${order.lastName}`).replace('{date}', when))}</span>
+          <span class="co-ticket-meta"><i class="fa-solid fa-receipt"></i>${order.items.length} ${t('items')} &middot; ${money(order.total)}</span>
+        </div>
+        <div class="co-success-btns">
+          <a class="btn btn-dark btn-lg" href="pages/Track%20Your%20Order.html">${esc(s.track)}</a>
+          <a class="btn btn-outline-dark btn-lg" href="index.html">${esc(s.continue)}</a>
+        </div>
       </div>`;
-    form.querySelector('.modal-footer').remove();
+    document.getElementById('coCopy').addEventListener('click', e => {
+      navigator.clipboard?.writeText(order.id);
+      e.currentTarget.innerHTML = `<i class="fa-solid fa-check"></i> ${esc(s.copied)}`;
+    });
     document.getElementById('checkoutModal').addEventListener('hidden.bs.modal', () => location.reload());
   });
 }
