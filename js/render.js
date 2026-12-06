@@ -142,21 +142,21 @@ function renderFooter(site) {
   const n = f.newsletter;
   return `
     <footer class="site-footer mt-5">
-      ${n ? `<div class="newsletter"><div class="container py-4 py-lg-5">
-        <div class="row g-3 align-items-center">
-          <div class="col-lg-6">
-            <h2 class="newsletter-title"><i class="fa-regular fa-envelope-open me-2"></i>${esc(n.heading)}</h2>
-            <p class="mb-0 text-white-50">${esc(n.text)}</p>
-          </div>
-          <div class="col-lg-6">
-            <form class="newsletter-form" id="newsletterForm" novalidate data-thanks="${esc(n.thanks)}">
-              <input class="form-control form-control-lg" type="email" name="email" required placeholder="${esc(n.placeholder)}" aria-label="${esc(n.placeholder)}">
-              <button class="btn btn-light btn-lg px-4">${esc(n.button)}</button>
-            </form>
-          </div>
-        </div>
-      </div></div>` : ''}
       <div class="footer-main">
+      ${n ? `<div class="container pt-4 pt-lg-5">
+        <div class="newsletter">
+          <span class="newsletter-icon"><i class="fa-regular fa-envelope-open"></i></span>
+          <div class="newsletter-copy">
+            <h2 class="newsletter-title">${esc(n.heading)}</h2>
+            <p class="mb-0">${esc(n.text)}</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate data-thanks="${esc(n.thanks)}">
+            <i class="fa-regular fa-envelope newsletter-form-icon"></i>
+            <input type="email" name="email" required placeholder="${esc(n.placeholder)}" aria-label="${esc(n.placeholder)}">
+            <button class="btn">${esc(n.button)}<i class="fa-solid fa-paper-plane ms-2"></i></button>
+          </form>
+        </div>
+      </div>` : ''}
       <div class="container py-4 py-lg-5">
         <div class="row g-4 g-lg-5">
           <div class="col-lg-4">
