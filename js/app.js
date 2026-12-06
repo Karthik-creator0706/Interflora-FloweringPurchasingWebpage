@@ -119,11 +119,16 @@ function openQuickView(id) {
   const body = document.getElementById('quickViewBody');
   body.innerHTML = `
     <button type="button" class="qv-close" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-    <div class="modal-body p-3 p-md-4"><div class="row g-4">
-      <div class="col-md-6"><img src="${href(p.image)}" alt="${esc(p.name)}" class="img-fluid rounded-4 w-100 object-fit-cover" style="aspect-ratio: 1/1"></div>
-      <div class="col-md-6">${productBuyBox(p, 'qv', false)}</div>
-    </div></div>`;
+    <div class="qv-grid">
+      <div class="qv-media zoom" id="qvZoom">
+        <img src="${href(p.image)}" alt="${esc(p.name)}">
+        ${percentOff(p) ? `<span class="qv-off">${percentOff(p)}% OFF</span>` : ''}
+        <span class="qv-hint"><i class="fa-solid fa-magnifying-glass-plus"></i>${t('hoverZoom')}</span>
+      </div>
+      <div class="qv-info">${productBuyBox(p, 'qv', false)}</div>
+    </div>`;
   setupBuyBox(body, p, 'qv');
+  setupZoom(document.getElementById('qvZoom'));
   bootstrap.Modal.getOrCreateInstance(document.getElementById('quickView')).show();
 }
 

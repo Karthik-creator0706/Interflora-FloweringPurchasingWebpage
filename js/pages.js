@@ -199,13 +199,7 @@ const Templates = {
 
     setupBuyBox(main, p, 'pd');
 
-    // Move the mouse over the photo to zoom into that spot.
-    const zoom = document.getElementById('zoom');
-    const img = zoom.querySelector('img');
-    zoom.addEventListener('mousemove', e => {
-      const r = zoom.getBoundingClientRect();
-      img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
-    });
+    setupZoom(document.getElementById('zoom'));
   },
 
   // ---------- Cart + wishlist + checkout ----------
@@ -510,6 +504,15 @@ function productBuyBox(p, prefix, full) {
       ? trustStrip(true)
       : `<a class="buy-more" href="${esc(productUrl(p.id))}">${esc(SITE.text.fullDetails.replace(/\s*→$/, ''))}<i class="fa-solid fa-arrow-right"></i></a>`}
   </div>`;
+}
+
+// Move the mouse over the photo to zoom into that spot (product page AND quick view).
+function setupZoom(zoom) {
+  const img = zoom.querySelector('img');
+  zoom.addEventListener('mousemove', e => {
+    const r = zoom.getBoundingClientRect();
+    img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
+  });
 }
 
 // Wire up the buy box inside `root` (price follows the chosen size, buttons add to cart).
