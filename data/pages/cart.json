@@ -11,11 +11,11 @@
   "checkout": {
     "heading": "Checkout",
     "fields": [
-      { "name": "name", "label": "Recipient full name", "type": "text", "required": true },
-      { "name": "lastName", "label": "Recipient last name", "type": "text", "required": true },
-      { "name": "phone", "label": "Phone number", "type": "tel", "required": true, "pattern": "[0-9 ]{8,15}" },
-      { "name": "address", "label": "Delivery address", "type": "textarea", "required": true },
-      { "name": "zip", "label": "Pin / Zip code", "type": "text", "required": true, "pattern": "[0-9]{5,6}" },
+      { "name": "name", "label": "Recipient first name", "type": "text", "required": true, "half": true, "autocomplete": "given-name" },
+      { "name": "lastName", "label": "Recipient last name", "type": "text", "required": true, "half": true, "autocomplete": "family-name" },
+      { "name": "address", "label": "Delivery address", "type": "textarea", "required": true, "autocomplete": "street-address" },
+      { "name": "phone", "label": "Phone number", "type": "tel", "required": true, "pattern": "[0-9 ]{8,15}", "half": true, "autocomplete": "tel" },
+      { "name": "zip", "label": "Pin / Zip code", "type": "text", "required": true, "pattern": "[0-9]{5,6}", "half": true, "autocomplete": "postal-code" },
       { "name": "date", "label": "Delivery date", "type": "date", "required": true },
       { "name": "message", "label": "Gift message (optional)", "type": "textarea", "required": false }
     ],

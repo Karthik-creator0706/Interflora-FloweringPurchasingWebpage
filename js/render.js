@@ -498,7 +498,8 @@ function renderBreadcrumb(items) {
 }
 
 // One Bootstrap form field from JSON: { name, label, type, required, pattern, help, autocomplete }
-function formField(f, value = '') {
+// inRow = true when the fields sit in a Bootstrap .row: fields marked "half" then share a line on wider screens.
+function formField(f, value = '', inRow = false) {
   const attrs = [
     `class="form-control" id="f_${esc(f.name)}" name="${esc(f.name)}"`,
     f.autocomplete && `autocomplete="${esc(f.autocomplete)}"`,
@@ -513,7 +514,7 @@ function formField(f, value = '') {
   const field = f.type === 'password'
     ? `<div class="input-group has-validation">${input}<button class="btn btn-outline-secondary" type="button" data-toggle-password="f_${esc(f.name)}" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>${feedback}</div>`
     : input + feedback;
-  return `<div class="mb-3">
+  return `<div class="mb-3${inRow ? ` col-12${f.half ? ' col-sm-6' : ''}` : ''}">
     <label class="form-label" for="f_${esc(f.name)}">${esc(f.label)}</label>
     ${field}
     ${f.help ? `<div class="form-text">${esc(f.help)}</div>` : ''}

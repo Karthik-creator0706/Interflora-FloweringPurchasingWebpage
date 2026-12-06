@@ -860,3 +860,11 @@ a, .btn-link { transition: color .15s; }
   .action-card h3 { margin-top: 0 !important; }
   .row:has(> .col > .action-card) { --bs-gutter-y: .6rem; }
 }
+
+/* Checkout popup: the <form> sits between .modal-content and .modal-body, so pass the height down.
+   Then only the fields scroll, and the title + Place Order button always stay in view. */
+.checkout-form { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.checkout-form .modal-body { overflow-y: auto; }
+#checkoutModal .modal-content { border: 0; border-radius: 1.25rem; overflow: hidden; }
+#checkoutModal .modal-footer { border-top: 1px solid rgba(0, 0, 0, .08); box-shadow: 0 -.5rem 1rem rgba(0, 0, 0, .04); }
+@media (max-width: 575.98px) { #checkoutModal .modal-content { border-radius: 0; } }

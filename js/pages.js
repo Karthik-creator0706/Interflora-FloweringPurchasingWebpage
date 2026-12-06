@@ -353,7 +353,7 @@ const Templates = {
       const step = orderStep(order);
       box.innerHTML = `<div class="card fade-in"><div class="card-body">
         <h3 class="h6">Order ${esc(order.id)} &middot; ${money(order.total)}</h3>
-        <p class="small text-secondary mb-3">Delivery on ${esc(order.date)} to ${esc(order.name)}</p>
+        <p class="small text-secondary mb-3">Delivery on ${esc(order.date)} to ${esc([order.name, order.lastName].filter(Boolean).join(' '))}</p>
         <div class="progress mb-3" style="height: 6px"><div class="progress-bar bg-success" style="width: ${(step / 3) * 100}%"></div></div>
         <div class="d-flex order-steps">${each(page.statuses, (s, i) => `<div class="step ${i <= step ? 'done' : ''}"><i class="fa-solid ${icons[i]}"></i>${esc(s)}</div>`)}</div>
       </div></div>`;
@@ -605,14 +605,14 @@ function showError(message) {
 function checkoutModal(c) {
   const saved = Store.delivery();
   const user = Store.currentUser();
-  const prefill = { zip: saved.zip, date: saved.date, name: user ? `${user.firstName} ${user.lastName}` : '', lastName: user?.lastName };
+  const prefill = { zip: saved.zip, date: saved.date, name: user?.firstName, lastName: user?.lastName };
   return `
     <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
       <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-sm-down"><div class="modal-content">
-        <form novalidate id="checkoutForm" class="d-flex flex-column h-100">
+        <form novalidate id="checkoutForm" class="checkout-form">
           <div class="modal-header"><h2 class="modal-title h5" id="checkoutTitle">${esc(c.heading)}</h2>
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
-          <div class="modal-body">${each(c.fields, f => formField(f, prefill[f.name] || ''))}</div>
+          <div class="modal-body"><div class="row gx-3">${each(c.fields, f => formField(f, prefill[f.name] || '', true))}</div></div>
           <div class="modal-footer"><button class="btn btn-dark btn-lg w-100">${esc(c.button)}</button></div>
         </form>
       </div></div>
