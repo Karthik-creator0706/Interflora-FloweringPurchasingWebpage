@@ -397,7 +397,7 @@ const BLOCKS = {
     <div class="col-md-6 p-4 p-lg-5 text-center">
       <h2 class="banner-title mb-3">${esc(b.heading)}</h2>
       ${b.text ? `<p class="lead">${esc(b.text)}</p>` : ''}
-      ${b.button ? `<a class="btn btn-dark btn-lg px-5" href="${href(b.button.href)}">${esc(b.button.text)}</a>` : ''}
+      ${b.button ? `<a class="btn-cta btn-cta-dark" href="${href(b.button.href)}"><span>${esc(b.button.text)}</span><span class="btn-cta-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>` : ''}
     </div>
   </section>`,
   cards: b => `<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-${Math.min(b.items.length, 3)} g-4 mb-4">

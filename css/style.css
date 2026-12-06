@@ -294,6 +294,18 @@ a, .btn-link { transition: color .15s; }
 .btn-cta:hover::before, .btn-cta:focus-visible::before { transform: none; }
 .btn-cta:hover .btn-cta-arrow, .btn-cta:focus-visible .btn-cta-arrow { background: #fff; color: var(--brand-logo); transform: rotate(-45deg); }
 .btn-cta:focus-visible { outline: 2px solid var(--brand-logo-2); outline-offset: 3px; }
+/* Dark version (banners): same shape, keeps the black look; a soft shine runs across on hover */
+.btn-cta-dark { border-color: var(--brand-dark); background: var(--brand-dark); color: #fff; box-shadow: 0 .6rem 1.4rem rgba(0, 0, 0, .18); }
+.btn-cta-dark::before {
+  z-index: 0; inset: 0 auto 0 0; width: 45%; transform: translateX(-120%) skewX(-20deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .18), transparent);
+  transition: none;   /* shine only runs forward, on hover */
+}
+.btn-cta-dark > * { position: relative; z-index: 1; }
+.btn-cta-dark .btn-cta-arrow { background: #fff; color: var(--brand-dark); }
+.btn-cta-dark:hover, .btn-cta-dark:focus-visible { color: #fff; box-shadow: 0 .9rem 1.8rem rgba(0, 0, 0, .25); }
+.btn-cta-dark:hover::before, .btn-cta-dark:focus-visible::before { transform: translateX(320%) skewX(-20deg); transition: transform .8s var(--ease); }
+.btn-cta-dark:hover .btn-cta-arrow, .btn-cta-dark:focus-visible .btn-cta-arrow { background: linear-gradient(120deg, var(--brand-logo), var(--brand-logo-2)); color: #fff; transform: rotate(-45deg); }
 @media (max-width: 575.98px) {
   .section-cta { gap: .75rem; margin: 1.75rem 0 2rem; }
   .btn-cta { font-size: .95rem; padding-left: 1.4rem; gap: .75rem; }
