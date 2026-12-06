@@ -865,6 +865,8 @@
     "items": "item(s)",
     "taxes": "Inclusive of all taxes",
     "chooseSize": "Choose a size",
+    "quantity": "Quantity",
+    "included": "Included",
     "fullDetails": "See full details →",
     "recentlyViewed": "Recently Viewed",
     "myOrders": "My Orders",

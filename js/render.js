@@ -219,18 +219,22 @@ const productGrid = products =>
   `<div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-sm-3 g-md-4">${each(products, productCard)}</div>`;
 
 // Size choices + quantity stepper, used by the product page AND the quick-view popup.
+// Sizes are 3 equal cards: name on top, extra cost (or "Included") underneath.
 function sizePicker(sizes, prefix) {
-  return `<div class="d-flex flex-wrap gap-2 mb-3" role="radiogroup" aria-label="Size">
+  return `<div class="size-grid" role="radiogroup" aria-label="Size">
     ${each(sizes, (s, i) => `
       <input type="radio" class="btn-check" name="${prefix}size" id="${prefix}size${i}" value="${i}" ${i === 0 ? 'checked' : ''}>
-      <label class="btn btn-outline-dark btn-sm" for="${prefix}size${i}">${esc(s.label)}${s.extra ? ` <small>(+${money(s.extra)})</small>` : ''}</label>`)}
+      <label class="size-card" for="${prefix}size${i}">
+        <span class="size-name">${esc(s.label)}</span>
+        <span class="size-extra">${s.extra ? `+${money(s.extra)}` : t('included')}</span>
+      </label>`)}
   </div>`;
 }
 function qtyStepper(id, value = 1) {
-  return `<div class="input-group qty-stepper" data-stepper>
-    <button class="btn btn-outline-dark" type="button" data-step="-1" aria-label="Less">-</button>
-    <input type="number" class="form-control qty-input" id="${id}" value="${value}" min="1" max="20" aria-label="Quantity">
-    <button class="btn btn-outline-dark" type="button" data-step="1" aria-label="More">+</button>
+  return `<div class="qty-stepper" data-stepper>
+    <button type="button" data-step="-1" aria-label="Less"><i class="fa-solid fa-minus"></i></button>
+    <input type="number" class="qty-input" id="${id}" value="${value}" min="1" max="20" aria-label="Quantity">
+    <button type="button" data-step="1" aria-label="More"><i class="fa-solid fa-plus"></i></button>
   </div>`;
 }
 

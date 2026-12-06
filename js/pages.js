@@ -485,22 +485,31 @@ const emptyCart = page => emptyState({ icon: 'fa-bag-shopping', title: esc(page.
 // Name, price, size, quantity and buttons - used by the product page AND quick view.
 function productBuyBox(p, prefix, full) {
   const { sizes } = SITE.productOptions;
-  return `
-    <h1 class="page-title ${full ? '' : 'h3'}">${esc(p.name)}</h1>
-    <p class="text-secondary">${esc(p.description)}</p>
-    <p class="fs-3 price mb-1"><span data-price>${money(p.price)}</span>
-      ${p.oldPrice ? `<del class="fs-5">${money(p.oldPrice)}</del> ${offBadge(p, 'fs-6')}` : ''}</p>
-    <p class="small text-success">${t('taxes')}</p>
-    <h2 class="h6 mt-3">${t('chooseSize')}</h2>
+  return `<div class="buy-box">
+    <h1 class="page-title buy-title ${full ? '' : 'h3'}">${esc(p.name)}</h1>
+    <p class="buy-desc">${esc(p.description)}</p>
+    <div class="buy-price">
+      <div class="buy-price-row">
+        <span class="buy-price-now" data-price>${money(p.price)}</span>
+        ${p.oldPrice ? `<del data-old>${money(p.oldPrice)}</del><span class="buy-off">${percentOff(p)}% OFF</span>` : ''}
+      </div>
+      <div class="buy-price-note">
+        ${p.oldPrice > p.price ? `<span class="buy-save"><i class="fa-solid fa-tag"></i>${t('youSave')} ${money(p.oldPrice - p.price)}</span>` : ''}
+        <span><i class="fa-solid fa-circle-check"></i>${t('taxes')}</span>
+      </div>
+    </div>
+    <div class="buy-label">${t('chooseSize')}</div>
     ${sizePicker(sizes, prefix)}
-    <div class="d-flex gap-2 align-items-center mb-3">${qtyStepper(prefix + 'qty')}${wishButton(p, 'btn-outline-dark')}</div>
-    <div class="d-grid gap-2 d-sm-flex">
-      <button class="btn btn-dark btn-lg flex-fill" data-buy="add"><i class="fa-solid fa-bag-shopping me-2"></i>${t('addToCart')}</button>
-      <button class="btn btn-outline-dark btn-lg flex-fill" data-buy="now">${t('buyNow')}</button>
+    <div class="buy-label">${t('quantity')}</div>
+    <div class="buy-qty">${qtyStepper(prefix + 'qty')}${wishButton(p, 'buy-wish')}</div>
+    <div class="buy-actions">
+      <button class="btn buy-add" data-buy="add"><i class="fa-solid fa-bag-shopping me-2"></i>${t('addToCart')}</button>
+      <button class="btn buy-now" data-buy="now">${t('buyNow')}<i class="fa-solid fa-bolt ms-2"></i></button>
     </div>
     ${full
       ? trustStrip(true)
-      : `<a class="d-inline-block mt-3" href="${esc(productUrl(p.id))}">${t('fullDetails')}</a>`}`;
+      : `<a class="buy-more" href="${esc(productUrl(p.id))}">${esc(SITE.text.fullDetails.replace(/\s*→$/, ''))}<i class="fa-solid fa-arrow-right"></i></a>`}
+  </div>`;
 }
 
 // Wire up the buy box inside `root` (price follows the chosen size, buttons add to cart).
@@ -509,7 +518,11 @@ function setupBuyBox(root, p, prefix) {
   const size = () => sizes[root.querySelector(`[name=${prefix}size]:checked`).value];
   const qty = () => Math.min(20, Math.max(1, parseInt(root.querySelector(`#${prefix}qty`).value, 10) || 1));
   root.querySelectorAll(`[name=${prefix}size]`).forEach(r => r.addEventListener('change', () => {
-    root.querySelector('[data-price]').textContent = money(p.price + size().extra);
+    const price = root.querySelector('[data-price]');
+    price.textContent = money(p.price + size().extra);
+    const old = root.querySelector('[data-old]');
+    if (old) old.textContent = money(p.oldPrice + size().extra);
+    price.classList.remove('bump'); void price.offsetWidth; price.classList.add('bump');   // little pop when it changes
   }));
   root.querySelectorAll('[data-buy]').forEach(btn => btn.addEventListener('click', () => {
     Store.addToCart(p.id, qty(), size().label, size().extra);

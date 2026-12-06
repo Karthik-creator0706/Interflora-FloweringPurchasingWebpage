@@ -290,8 +290,78 @@ a, .btn-link { transition: color .15s; }
 .pw-rules li.ok { color: #198754; }
 .pw-rules li.ok::before { content: "\2713"; }
 
-.qty-stepper { width: 9rem; }
-.qty-input { text-align: center; }
+/* ---- Buy box: product page + quick view ---- */
+.buy-title { margin-bottom: .35rem; line-height: 1.1; }
+.buy-desc { color: #8a7d78; margin-bottom: 1.1rem; }
+.buy-price { padding: 1rem 1.15rem; margin-bottom: 1.4rem; border-radius: 1rem; background: var(--brand-cream); }
+.buy-price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .75rem; }
+.buy-price-now { display: inline-block; font-size: 2rem; font-weight: 700; color: var(--brand-logo); line-height: 1; letter-spacing: -.02em; }
+.buy-price-now.bump { animation: pop .35s var(--ease); }
+.buy-price-row del { font-size: 1.05rem; color: #a9a09c; }
+.buy-off {
+  align-self: center; padding: .2rem .6rem; border-radius: 2rem;
+  background: linear-gradient(120deg, var(--brand-logo), var(--brand-logo-2)); color: #fff; font-size: .75rem; font-weight: 700; letter-spacing: .06em;
+}
+.buy-price-note { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin-top: .65rem; font-size: .84rem; color: #6b5d58; }
+.buy-price-note i { margin-right: .35rem; color: #1e7b45; }
+.buy-save { color: #1e7b45; font-weight: 600; }
+
+.buy-label { margin-bottom: .55rem; font-size: .74rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #8a7d78; }
+
+/* size cards */
+.size-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: 1.3rem; }
+.size-card {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .7rem .4rem; margin: 0;
+  border: 1.5px solid #eadfd9; border-radius: .85rem; background: #fff; cursor: pointer; text-align: center;
+  transition: border-color .2s, background .2s, box-shadow .2s, transform .2s var(--ease);
+}
+.size-card:hover { border-color: var(--brand-pink); transform: translateY(-2px); }
+.size-name { font-weight: 600; color: var(--brand-dark); }
+.size-extra { font-size: .78rem; color: #8a7d78; }
+.btn-check:checked + .size-card { border-color: var(--brand-logo); background: #fdf6f8; box-shadow: 0 .4rem 1rem rgba(123, 30, 58, .12); }
+.btn-check:checked + .size-card .size-name { color: var(--brand-logo); }
+.btn-check:checked + .size-card::after {
+  content: "\2713"; font-size: .7rem; font-weight: 700; line-height: 1;
+  position: absolute; top: -.5rem; right: -.5rem; width: 1.3rem; height: 1.3rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; background: var(--brand-logo); color: #fff;
+  border: 2px solid #fff; animation: pop .3s var(--ease);
+}
+.btn-check:focus-visible + .size-card { outline: 2px solid var(--brand-logo-2); outline-offset: 2px; }
+
+/* quantity: one pill with round - and + */
+.buy-qty { display: flex; align-items: center; gap: .6rem; margin-bottom: 1.4rem; }
+.qty-stepper { display: inline-flex; align-items: center; gap: .25rem; padding: .3rem; border: 1.5px solid #eadfd9; border-radius: 2rem; background: #fff; }
+.qty-stepper button {
+  width: 2.3rem; height: 2.3rem; border: 0; border-radius: 50%; background: var(--brand-cream); color: var(--brand-dark);
+  font-size: .8rem; transition: background .2s, color .2s;
+}
+.qty-stepper button:hover { background: var(--brand-logo); color: #fff; }
+.qty-input { width: 3rem; border: 0; text-align: center; font-weight: 600; font-size: 1.05rem; background: transparent; outline: none; -moz-appearance: textfield; }
+.qty-input::-webkit-outer-spin-button, .qty-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.buy-wish {
+  width: 3rem; height: 3rem; padding: 0; border-radius: 50%; border: 1.5px solid #eadfd9; background: #fff; color: #b8aca7;
+  transition: border-color .2s, color .2s, transform .2s var(--ease);
+}
+.buy-wish:hover { border-color: var(--brand-pink); color: #d63384; transform: scale(1.06); }
+.buy-wish.active { border-color: #f6c6d8; background: #fff4f8; }
+
+/* Add To Cart + Buy Now */
+.buy-actions { display: grid; grid-template-columns: 1.4fr 1fr; gap: .7rem; }
+.buy-add, .buy-now { padding: .85rem 1rem; border-radius: 2rem; font-weight: 600; font-size: 1.02rem; letter-spacing: .02em; transition: background-position .4s var(--ease), transform .2s var(--ease), box-shadow .2s, color .2s, border-color .2s; }
+.buy-add {
+  border: 0; color: #fff; background: linear-gradient(120deg, var(--brand-logo), var(--brand-logo-2)); background-size: 160% 100%;
+  box-shadow: 0 .5rem 1.2rem rgba(123, 30, 58, .28);
+}
+.buy-add:hover, .buy-add:focus-visible { color: #fff; background-position: 100% 0; transform: translateY(-2px); box-shadow: 0 .8rem 1.6rem rgba(123, 30, 58, .34); }
+.buy-add.btn-success { background: #1e7b45; box-shadow: 0 .5rem 1.2rem rgba(30, 123, 69, .3); }
+.buy-now { border: 1.5px solid var(--brand-dark); color: var(--brand-dark); background: #fff; }
+.buy-now:hover, .buy-now:focus-visible { background: var(--brand-dark); color: #fff; transform: translateY(-2px); }
+.buy-now i { color: #f0b429; }
+.buy-more { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.1rem; font-weight: 600; color: var(--brand-logo); text-decoration: none; }
+.buy-more i { font-size: .8rem; transition: transform .25s var(--ease); }
+.buy-more:hover { color: var(--brand-logo-2); }
+.buy-more:hover i { transform: translateX(4px); }
+@media (max-width: 400px) { .buy-actions { grid-template-columns: 1fr; } }
 .qty-mini { width: 7.5rem; }
 
 .cart-line { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; }
