@@ -66,6 +66,7 @@
       "cutoffHour": 14,
       "cutoffText": "Order within {time} for delivery today",
       "cutoffPassedText": "Order now for delivery tomorrow",
+      "calendarNote": "Order by 2 PM for same-day delivery",
       "quickLabel": "Quick pick",
       "quickDates": [
         { "text": "Today", "days": 0 },

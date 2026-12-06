@@ -433,12 +433,14 @@ const BLOCKS = {
           <div class="invalid-feedback">${t('zipError')}</div>
         </div>
       </div>
-      <div class="hero-field">
+      <div class="hero-field hero-date" id="heroDate">
         <span class="hero-field-icon"><i class="fa-regular fa-calendar"></i></span>
         <div class="hero-field-body">
-          <label for="heroDate">${esc(b.dateLabel)}</label>
-          <input class="hero-input" id="heroDate" name="date" type="date">
+          <label for="heroDateBtn">${esc(b.dateLabel)}</label>
+          <button type="button" class="hero-input hero-date-btn" id="heroDateBtn" aria-haspopup="dialog" aria-expanded="false"><span></span><i class="fa-solid fa-chevron-down"></i></button>
+          <input type="hidden" name="date">
         </div>
+        <div class="hero-cal" role="dialog" aria-label="${esc(b.dateLabel)}" hidden></div>
       </div>
       <button class="btn hero-btn">${esc(b.button.text)}<i class="fa-solid fa-arrow-right"></i></button>
     </form>

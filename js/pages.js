@@ -18,10 +18,11 @@ const Templates = {
     const saved = Store.delivery();
     const today = localISO(new Date());
     form.zip.value = saved.zip || '';
-    form.date.min = today;
     // An old saved date in the past is no use: start on the first day we can still deliver.
     const firstDay = () => localISO(addDays(new Date(), pastCutoff(hero) ? 1 : 0));
-    form.date.value = saved.date && saved.date >= today ? saved.date : firstDay();
+    // Our own calendar (the browser's built-in one can't be styled)
+    const picker = datePicker(document.getElementById('heroDate'), form.date, { min: firstDay(), note: hero.calendarNote, onPick: () => markChip() });
+    picker.set(saved.date && saved.date >= firstDay() ? saved.date : firstDay());
 
     // Only digits in the pin / zip box
     form.zip.addEventListener('input', () => { form.zip.value = form.zip.value.replace(/\D/g, '').slice(0, 6); });
@@ -36,8 +37,7 @@ const Templates = {
       return localISO(d);
     };
     const markChip = () => chips.forEach(c => c.classList.toggle('active', chipDate(c.dataset.days) === form.date.value));
-    chips.forEach(c => c.addEventListener('click', () => { form.date.value = chipDate(c.dataset.days); markChip(); }));
-    form.date.addEventListener('change', markChip);
+    chips.forEach(c => c.addEventListener('click', () => { picker.set(chipDate(c.dataset.days)); markChip(); }));
     markChip();
 
     // Same-day countdown, updated every 30 seconds
@@ -382,6 +382,81 @@ const todayISO = () => new Date().toISOString().slice(0, 10);
 const localISO = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
 const pastCutoff = hero => hero.cutoffHour != null && new Date().getHours() >= hero.cutoffHour;
+
+// A small pop-up calendar in the site's own style.
+// field = the box that holds the button + .hero-cal panel, input = hidden input that keeps yyyy-mm-dd.
+function datePicker(field, input, { min, note = '', onPick = () => {} }) {
+  const btn = field.querySelector('.hero-date-btn');
+  const panel = field.querySelector('.hero-cal');
+  const today = localISO(new Date());
+  const minMonth = min.slice(0, 7);
+  let view = new Date(min + 'T00:00'); view.setDate(1);   // the month being shown
+
+  const nice = iso => new Date(iso + 'T00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+  const set = iso => {
+    input.value = iso;
+    btn.querySelector('span').textContent = nice(iso);
+    view = new Date(iso + 'T00:00'); view.setDate(1);
+  };
+
+  const draw = () => {
+    const y = view.getFullYear(), m = view.getMonth();
+    const month = `${y}-${String(m + 1).padStart(2, '0')}`;
+    const lead = (new Date(y, m, 1).getDay() + 6) % 7;       // Monday-first week
+    const days = new Date(y, m + 1, 0).getDate();
+    let cells = '<span></span>'.repeat(lead);
+    for (let d = 1; d <= days; d++) {
+      const iso = `${month}-${String(d).padStart(2, '0')}`;
+      const cls = ['hero-cal-day', iso === input.value && 'selected', iso === today && 'today'].filter(Boolean).join(' ');
+      cells += `<button type="button" class="${cls}" data-iso="${iso}" ${iso < min ? 'disabled' : ''} tabindex="-1" aria-label="${nice(iso)}">${d}</button>`;
+    }
+    panel.innerHTML = `
+      <div class="hero-cal-head">
+        <button type="button" class="hero-cal-nav" data-month="-1" aria-label="Previous month" ${month <= minMonth ? 'disabled' : ''}><i class="fa-solid fa-chevron-left"></i></button>
+        <strong>${view.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}</strong>
+        <button type="button" class="hero-cal-nav" data-month="1" aria-label="Next month"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="hero-cal-week">${['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].map(w => `<span>${w}</span>`).join('')}</div>
+      <div class="hero-cal-grid">${cells}</div>
+      ${note ? `<div class="hero-cal-note"><i class="fa-solid fa-truck-fast"></i>${esc(note)}</div>` : ''}`;
+    // one day is reachable with Tab: the selected one, or the first open day
+    const focusDay = panel.querySelector('.hero-cal-day.selected:not(:disabled)') || panel.querySelector('.hero-cal-day:not(:disabled)');
+    if (focusDay) focusDay.tabIndex = 0;
+  };
+
+  const open = () => { draw(); panel.hidden = false; field.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); };
+  const close = () => { panel.hidden = true; field.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+
+  btn.addEventListener('click', () => {
+    if (!panel.hidden) return close();
+    open();
+    (panel.querySelector('[tabindex="0"]') || panel).focus();
+  });
+  panel.addEventListener('click', e => {
+    const nav = e.target.closest('.hero-cal-nav');
+    if (nav) { view.setMonth(view.getMonth() + Number(nav.dataset.month)); draw(); return; }
+    const day = e.target.closest('.hero-cal-day');
+    if (day && !day.disabled) { set(day.dataset.iso); onPick(); close(); btn.focus(); }
+  });
+  // Arrow keys move around the days, Escape closes
+  panel.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { close(); btn.focus(); return; }
+    const day = e.target.closest('.hero-cal-day');
+    const move = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key];
+    if (!day || !move) return;
+    e.preventDefault();
+    const next = localISO(addDays(new Date(day.dataset.iso + 'T00:00'), move));
+    if (next < min) return;
+    if (next.slice(0, 7) !== day.dataset.iso.slice(0, 7)) { view = new Date(next + 'T00:00'); view.setDate(1); draw(); }
+    panel.querySelector(`[data-iso="${next}"]`)?.focus();
+  });
+  // Clicking anywhere else closes it
+  document.addEventListener('click', e => { if (!field.contains(e.target)) close(); });
+  // Clicking the empty part of the field opens it too
+  field.addEventListener('click', e => { if (panel.hidden && !e.target.closest('.hero-date-btn, .hero-cal')) btn.click(); });
+
+  return { set };
+}
 
 // Run `fn` only when every field of the form is valid; otherwise show Bootstrap's red messages.
 function onValidSubmit(form, fn) {
