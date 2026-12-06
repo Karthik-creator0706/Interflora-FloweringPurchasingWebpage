@@ -8,7 +8,7 @@
 let SITE, PAGES, PRODUCTS, PRODUCTS_BY_ID, PAGE;
 
 async function loadJSON(path) {
-  const res = await fetch(path);
+  const res = await fetch(path, { cache: 'no-store' });   // always the newest data
   if (!res.ok) throw new Error(`${path} - ${res.status}`);
   return res.json();
 }

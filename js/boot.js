@@ -4,6 +4,8 @@
 // To upgrade Bootstrap, change the version number here once.
 
 (function () {
+  // Our own files get "?v=<time>" so the browser always loads the newest copy (no old cached CSS/JS).
+  const fresh = src => (src.startsWith('http') ? src : `${src}?v=${Date.now()}`);
   const STYLES = [
     'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css',
     'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css',
@@ -22,7 +24,7 @@
   window.STYLES_READY = Promise.all(STYLES.map(src => new Promise(done => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = src;
+    link.href = fresh(src);
     link.onload = link.onerror = done;
     document.head.appendChild(link);
   })));
@@ -43,7 +45,7 @@
     // 3. Scripts, run in this exact order (async = false keeps the order).
     for (const src of SCRIPTS) {
       const s = document.createElement('script');
-      s.src = src;
+      s.src = fresh(src);
       s.async = false;
       document.body.appendChild(s);
     }

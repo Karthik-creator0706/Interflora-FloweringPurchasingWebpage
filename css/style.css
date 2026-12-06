@@ -719,8 +719,9 @@ a, .btn-link { transition: color .15s; }
 /* Newsletter band at the top of the footer */
 /* a rounded wine card sitting at the top of the dark footer */
 .newsletter {
-  position: relative; overflow: hidden; display: grid; grid-template-columns: auto 1fr minmax(320px, 1fr); align-items: center; gap: 1.25rem 1.75rem;
-  padding: 1.75rem 2rem; border-radius: 1.5rem; color: #fff;
+  position: relative; overflow: hidden; display: grid; grid-template-columns: auto 1fr minmax(300px, 380px); align-items: center; gap: 1.25rem 1.75rem;
+  max-width: 1000px; margin: 0 auto;   /* narrower card, centred at the top of the footer */
+  padding: 1.6rem 1.9rem; border-radius: 1.5rem; color: #fff;
   background: linear-gradient(120deg, var(--brand-logo), #a8325f 55%, var(--brand-logo-2));
   box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .15);
 }
@@ -734,7 +735,7 @@ a, .btn-link { transition: color .15s; }
   background: rgba(255, 255, 255, .15); border: 1px solid rgba(255, 255, 255, .25); font-size: 1.35rem;
 }
 .newsletter-title { font-family: var(--serif); font-size: clamp(1.3rem, 1rem + 1vw, 1.75rem); color: #fff; margin-bottom: .25rem; }
-.newsletter-copy p { color: rgba(255, 255, 255, .82); font-size: .95rem; }
+.newsletter-copy p { color: rgba(255, 255, 255, .82); font-size: .95rem; text-wrap: balance; }
 /* email box + button joined in one white pill */
 .newsletter-form {
   display: flex; align-items: center; gap: .5rem; padding: .35rem .35rem .35rem 1.1rem; border-radius: 3rem; background: #fff;
